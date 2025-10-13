@@ -1,0 +1,29 @@
+.cmp-download {
+
+    &__link {
+        img {
+            height: 50px;
+        }
+    }
+
+    &.disabled {
+
+        cursor: not-allowed;
+
+        .cmp-download__link {
+            opacity: .3;
+            pointer-events: none;
+            position: relative;
+            z-index: -1;
+            display: inline-block;
+        }
+    }
+}
+
+#page-proveedores {
+    .cmp-image {
+        &__image {
+            aspect-ratio: 16/9;
+        }
+    }
+}

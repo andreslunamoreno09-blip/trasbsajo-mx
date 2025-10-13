@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root
+  xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+  xmlns:cq="http://www.day.com/jcr/cq/1.0"
+  xmlns:jcr="http://www.jcp.org/jcr/1.0"
+  xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+  jcr:primaryType="nt:unstructured"
+  jcr:title="Blog"
+  sling:resourceType="cq/gui/components/authoring/dialog">
+  <content
+    jcr:primaryType="nt:unstructured"
+    sling:resourceType="granite/ui/components/coral/foundation/container">
+    <items jcr:primaryType="nt:unstructured">
+      <tabs
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/tabs"
+        maximized="{Boolean}false">
+        <items jcr:primaryType="nt:unstructured">
+          <tab1
+            jcr:primaryType="nt:unstructured"
+            jcr:title="Propriedades"
+            sling:resourceType="granite/ui/components/coral/foundation/container"
+            margin="{Boolean}true">
+            <items jcr:primaryType="nt:unstructured">
+              <columns
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                margin="{Boolean}true">
+                <items jcr:primaryType="nt:unstructured">
+                  <column
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="granite/ui/components/coral/foundation/container">
+                    <items jcr:primaryType="nt:unstructured">
+                      <titleHeader
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Digite un titulo header blog category"
+                        fieldLabel="Título Header"
+                        name="./titleHeader" />
+                      <titleCategorias
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Digite un titulo blog category"
+                        fieldLabel="Título caegorias"
+                        name="./titleCategorias" />
+                      <titleDropdown
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Digite un titulo Desplegable categorias"
+                        fieldLabel="title Dropdown"
+                        name="./titleDropdown" />
+                      <blogHomeUrl
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                        fieldDescription="Ulr quie redirige al home del blog"
+                        fieldLabel="Url to Home Blog"
+                        name="./blogHomeUrl" 
+                        rootPath="/content" />
+                      <titleBlog
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Digite un titulo general blog"
+                        fieldLabel="title Blog"
+                        name="./titleBlog" />
+                      <descriptionBlog
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textarea"
+                        fieldDescription="Digite descripcion blog"
+                        fieldLabel="Description Blog"
+                        name="./descriptionBlog" />
+                      <textResult
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Digite texto resultados"
+                        fieldLabel="Text result pages"
+                        name="./textResult" />
+                      <textSee
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Digite texto ver orden"
+                        fieldLabel="Text see order"
+                        name="./textSee" />
+                      <textPageNew
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Digite texto nuevos primero"
+                        fieldLabel="Text new first"
+                        name="./textPageNew" />
+                      <textPageOld
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="Digite texto antiguos primero"
+                        fieldLabel="Text old first"
+                        name="./textPageOld" />
+                      <endpointSearch
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                        fieldDescription="URL en el jcr del componente"
+                        fieldLabel="Ubicaton component crx"
+                        name="./endpointSearch" />
+                      <structureDepth
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                        fieldDescription="Numero de resultados para paginacion"
+                        fieldLabel="Number default result pagination"
+                        defaultValue="7"
+                        max="100"
+                        min="1"
+                        step="1"
+                        name="./numerPagination" />
+                      <imageDafault
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                        fieldLabel="Image result default"
+                        name="./imageDafault"
+                        rootPath="/content" />
+                    </items>
+                  </column>
+                </items>
+              </columns>
+            </items>
+          </tab1>
+        </items>
+      </tabs>
+    </items>
+  </content>
+</jcr:root>

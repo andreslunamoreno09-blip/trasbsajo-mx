@@ -1,0 +1,94 @@
+.cmp-focus-module {
+    position: relative;
+    display: flex;
+    justify-content: center;
+
+    .-bold-description & {
+        p{
+            font-weight: 700;
+        }
+    }
+
+    @media(max-width: 1023px) {
+        flex-direction: column;   
+    }
+    &__container {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding-right: 25px;
+        @media(max-width: 1023px) {
+            padding: 0 0 60px 0;
+            padding-right: 0; 
+
+        }
+
+        &:last-child{
+            padding: 0;
+        }
+    }
+    &__icon {
+        img {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+        }
+    }
+    &__title {
+        margin-top: 30px;
+        h2, a {
+            font-size: 30px;
+            font-weight: bold;
+            @media(max-width: 428px) {
+                font-size: 22px;   
+            }
+        }
+    }
+    &__description {
+        max-width: 426px;
+        margin-top: 30px;
+        word-break: break-word;
+        text-align: left;
+        @media(max-width: 428px) {
+            width: 100%;
+            max-width: 100%;
+        }
+        p {
+            font-size: 20px;
+            line-height: 28px;
+            @media(max-width: 1023px) {
+                font-size: 16px;
+            }
+        }
+    }
+    &__link {
+        margin-top: 20px;
+        a {
+            position: relative;
+            font-size: 18px;
+            font-weight: 400;
+            color: $color-pink !important;
+
+            @media(max-width: 428px) {
+                font-size: 18px;
+            }
+
+            &:hover{
+                text-decoration: underline!important;
+            }
+
+            &:after {
+                content: '';
+                position: absolute;
+                width: 12px;
+                height: 12px;
+                background-image: url('../resources/images/arrowOutsideLink.svg');
+                background-size: contain;
+                background-repeat: no-repeat;
+                display: block;
+                right: -21px;
+                top: calc(50% - 3.5px);
+            }
+        }
+    }
+}

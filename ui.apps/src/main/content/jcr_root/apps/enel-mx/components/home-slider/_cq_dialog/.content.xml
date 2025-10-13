@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root
+    xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    xmlns:granite="http://www.adobe.com/jcr/granite/1.0"
+    xmlns:cq="http://www.day.com/jcr/cq/1.0"
+    xmlns:jcr="http://www.jcp.org/jcr/1.0"
+    xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Text"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs"
+                maximized="{Boolean}true">
+                <items jcr:primaryType="nt:unstructured">
+                    <properties
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Properties"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        granite:class="cq-RichText-FixedColumn-column"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <multi
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                                aem-nested=""
+                                                fieldLabel="Add Info"
+                                                id="multiSections"
+                                                rel="multi"
+                                                composite="{Boolean}true">
+                                                <field
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/container"
+                                                    name="./itemList">
+                                                    <layout
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/foundation/layouts/fixedcolumns"
+                                                        method="absolute" />
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <column
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/foundation/container">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <title
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="cq/gui/components/authoring/dialog/richtext"
+                                                                    name="./title"
+                                                                    fieldLabel="Title"
+                                                                    useFixedInlineToolbar="{Boolean}true">
+                                                                    <rtePlugins jcr:primaryType="nt:unstructured">
+                                                                        <format
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <justify
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <lists
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <paraformat
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <links
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <image
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <findreplace
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <subsuperscript
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <spellcheck
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <misctools
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*">
+                                                                            <specialCharsConfig jcr:primaryType="nt:unstructured">
+                                                                                <chars jcr:primaryType="nt:unstructured">
+                                                                                    <copyright
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        entity="&amp;#169;" />
+                                                                                    <trademark
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        entity="&amp;#8482;" />
+                                                                                    <registered
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        entity="&amp;#174;" />
+                                                                                    <emDash
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        entity="&amp;#8212;" />
+                                                                                    <pound
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        entity="&amp;#163;" />
+                                                                                    <nbsp
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        entity="&amp;#160;" />
+                                                                                </chars>
+                                                                            </specialCharsConfig>
+                                                                        </misctools>
+                                                                        <styles
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*">
+                                                                            <styles jcr:primaryType="nt:unstructured">
+                                                                                <plainSpan
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    cssName="defaultSpan"
+                                                                                    text="Default (add span tag)" />
+                                                                                <lead
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    cssName="lead"
+                                                                                    text="Lead" />
+                                                                            </styles>
+                                                                        </styles>
+                                                                        <table
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                    </rtePlugins>
+                                                                    <uiSettings jcr:primaryType="nt:unstructured">
+                                                                        <cui jcr:primaryType="nt:unstructured">
+                                                                            <inline
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                toolbar="[format#bold,format#italic,format#underline,#justify,#lists,links#modifylink,links#unlink,#paraformat]">
+                                                                                <popovers jcr:primaryType="nt:unstructured">
+                                                                                    <justify
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        items="[justify#justifyleft,justify#justifycenter,justify#justifyright,justify#justifyjustify]"
+                                                                                        ref="justify" />
+                                                                                    <lists
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        items="[lists#unordered,lists#ordered,lists#outdent,lists#indent]"
+                                                                                        ref="lists" />
+                                                                                    <paraformat
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        items="paraformat:getFormats:paraformat-pulldown"
+                                                                                        ref="paraformat" />
+                                                                                </popovers>
+                                                                            </inline>
+                                                                            <dialogFullScreen
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                toolbar="[format#bold,format#italic,format#underline,#justify,#lists,links#modifylink,links#unlink,#paraformat]"></dialogFullScreen>
+                                                                        </cui>
+                                                                    </uiSettings>
+                                                                </title>
+                                                                <text
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="cq/gui/components/authoring/dialog/richtext"
+                                                                    name="./text"
+                                                                    fieldLabel="Description"
+                                                                    useFixedInlineToolbar="{Boolean}true">
+                                                                    <rtePlugins jcr:primaryType="nt:unstructured">
+                                                                        <format
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <justify
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <lists
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <paraformat
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <links
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <image
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <findreplace
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <subsuperscript
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <spellcheck
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                        <misctools
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*">
+                                                                            <specialCharsConfig jcr:primaryType="nt:unstructured">
+                                                                                <chars jcr:primaryType="nt:unstructured">
+                                                                                    <copyright
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        entity="&amp;#169;" />
+                                                                                    <trademark
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        entity="&amp;#8482;" />
+                                                                                    <registered
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        entity="&amp;#174;" />
+                                                                                    <emDash
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        entity="&amp;#8212;" />
+                                                                                    <pound
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        entity="&amp;#163;" />
+                                                                                    <nbsp
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        entity="&amp;#160;" />
+                                                                                </chars>
+                                                                            </specialCharsConfig>
+                                                                        </misctools>
+                                                                        <styles
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*">
+                                                                            <styles jcr:primaryType="nt:unstructured">
+                                                                                <plainSpan
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    cssName="defaultSpan"
+                                                                                    text="Default (add span tag)" />
+                                                                                <lead
+                                                                                    jcr:primaryType="nt:unstructured"
+                                                                                    cssName="lead"
+                                                                                    text="Lead" />
+                                                                            </styles>
+                                                                        </styles>
+                                                                        <table
+                                                                            jcr:primaryType="nt:unstructured"
+                                                                            features="*" />
+                                                                    </rtePlugins>
+                                                                    <uiSettings jcr:primaryType="nt:unstructured">
+                                                                        <cui jcr:primaryType="nt:unstructured">
+                                                                            <inline
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                toolbar="[format#bold,format#italic,format#underline,#justify,#lists,links#modifylink,links#unlink,#paraformat]">
+                                                                                <popovers jcr:primaryType="nt:unstructured">
+                                                                                    <justify
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        items="[justify#justifyleft,justify#justifycenter,justify#justifyright,justify#justifyjustify]"
+                                                                                        ref="justify" />
+                                                                                    <lists
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        items="[lists#unordered,lists#ordered,lists#outdent,lists#indent]"
+                                                                                        ref="lists" />
+                                                                                    <paraformat
+                                                                                        jcr:primaryType="nt:unstructured"
+                                                                                        items="paraformat:getFormats:paraformat-pulldown"
+                                                                                        ref="paraformat" />
+                                                                                </popovers>
+                                                                            </inline>
+                                                                            <dialogFullScreen
+                                                                                jcr:primaryType="nt:unstructured"
+                                                                                toolbar="[format#bold,format#italic,format#underline,#justify,#lists,links#modifylink,links#unlink,#paraformat]"></dialogFullScreen>
+                                                                        </cui>
+                                                                    </uiSettings>
+                                                                </text>
+                                                                <url
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                                                                    fieldLabel="Page or URL"
+                                                                    name="./url"
+                                                                    rootPath="/content" />
+                                                                <button
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldLabel="Text Button"
+                                                                    name="./button" />
+                                                                <image
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                                                                    fieldLabel="Image"
+                                                                    name="./image"
+                                                                    rootPath="/content" />
+                                                                <textAlt
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                                    fieldLabel="Text Alt imege carosel"
+                                                                    name="./textAlt" />
+                                                                <transparency
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    sling:resourceType="/libs/granite/ui/components/coral/foundation/form/numberfield"
+                                                                    fieldLabel="Image Transparency"
+                                                                    name="./background"
+                                                                    value="Double"
+                                                                    max="1"
+                                                                    min="0"
+                                                                    step="0.1" />
+                                                            </items>
+                                                        </column>
+                                                    </items>
+                                                </field>
+                                            </multi>
+                                            <heightValue
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                fieldLabel="height Value component"
+                                                name="./heightValue" />
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </properties>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

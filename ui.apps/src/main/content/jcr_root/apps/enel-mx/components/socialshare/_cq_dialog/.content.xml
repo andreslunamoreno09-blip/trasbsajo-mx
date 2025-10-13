@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root
+    xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    xmlns:cq="http://www.day.com/jcr/cq/1.0"
+    xmlns:jcr="http://www.jcp.org/jcr/1.0"
+    xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Share social"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/foundation/container"
+                rel="cq-siteadmin-admin-properties-tabs">
+                <layout
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="granite/ui/components/foundation/layouts/tabs"
+                    type="nav" />
+                <items jcr:primaryType="nt:unstructured">
+                    <configuration
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Configuration"
+                        sling:resourceType="granite/ui/components/foundation/section">
+                        <layout
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="granite/ui/components/foundation/layouts/fixedcolumns"
+                            margin="{Boolean}false" />
+                        <items jcr:primaryType="nt:unstructured">
+                            <column
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <labelCopyText
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                    fieldLabel="Label texto copiado"
+                                    name="./labelCopyText" />
+                                    <multi
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                                        aem-nested=""
+                                        fieldLabel="Add Links"
+                                        id="multiSections"
+                                        rel="multi"
+                                        composite="{Boolean}true">
+                                        <field
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/container"
+                                            name="./itemList">
+                                            <layout
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/foundation/layouts/fixedcolumns"
+                                                method="absolute" />
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <column
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/foundation/container">
+                                                    <items jcr:primaryType="nt:unstructured">
+                                                        <image
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                                                            fieldLabel="Image"
+                                                            name="./image"
+                                                            rootPath="/content" />
+                                                        <title
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="title"
+                                                            name="./title" />
+                                                        <altImage
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                            fieldLabel="Alt Image"
+                                                            name="./altImage" />
+                                                        <url
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/coral/foundation/form/pathbrowser"
+                                                            fieldLabel="Page or URL"
+                                                            name="./url"
+                                                            rootPath="/content" />
+                                                        <titleLayout
+                                                            jcr:primaryType="nt:unstructured"
+                                                            sling:resourceType="granite/ui/components/foundation/form/select"
+                                                            class="cq-dialog-dropdown-showhide"
+                                                            cq-dialog-dropdown-showhide-target=".titleLayout"
+                                                            fieldLabel="slect type element"
+                                                            name="./socialSelected"
+                                                            required="{Boolean}true">
+                                                            <items jcr:primaryType="nt:unstructured">
+                                                                <email
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="Share email"
+                                                                    value="email" />
+                                                                <facebook
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="Share Facebook"
+                                                                    value="facebook" />
+                                                                <twitter
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="Share twitter"
+                                                                    value="twitter" />
+                                                                <linkedin
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="Share linkedin"
+                                                                    value="linkedin" />
+                                                                <copyUrl
+                                                                    jcr:primaryType="nt:unstructured"
+                                                                    text="Share url"
+                                                                    value="copyUrl" />
+                                                            </items>
+                                                        </titleLayout>
+                                                    </items>
+                                                </column>
+                                            </items>
+                                        </field>
+                                    </multi>
+                                </items>
+                            </column>
+                        </items>
+                    </configuration>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

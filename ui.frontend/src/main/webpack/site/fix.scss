@@ -1,0 +1,45 @@
+main.container {
+    padding: 0 !important;
+}
+
+
+.xcontainer {
+    max-width: 1440px;
+    padding: 0 8%;
+}
+
+.full-container {
+    max-width: 1200px;
+    margin-right: auto;
+    margin-left: auto;
+    left: 0;
+    right: 0;
+}
+.full-wrapper {
+    @media(min-width: 1200) {
+        max-width: 66%;
+        margin-right: auto;
+        margin-left: auto;
+    }
+}
+.cmp-carousel__actions{
+    display: none;
+}
+
+.cmp-carousel__indicators {
+    justify-content: left;
+    margin-left: 4em;
+    top: -4em;
+    position: relative;
+}
+.cmp-carousel__indicator {
+    background-color: rgba(206, 206, 206, 0.5);
+}
+
+.cmp-carousel__indicator--active {
+    background-color: #FFF;
+}
+
+#consent_blackbar {
+    position: relative!important;
+}

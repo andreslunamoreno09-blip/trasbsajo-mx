@@ -1,0 +1,33 @@
+.cmp-loading {
+    display: flex;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: $color-black;
+    opacity: .7;
+    justify-content: center;
+    align-items: center;
+    &.hide{
+        display: none;
+    }
+    &__spinning-loader {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        border: 5px solid rgba(239, 67, 40,.2);
+        border-left-color: rgb(239, 67, 40);
+        background: transparent;
+        animation: rotate-s-loader 1s linear infinite;
+        margin: 6rem auto;
+        @keyframes rotate-s-loader {
+            from {
+                transform: rotate(0);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    }
+}

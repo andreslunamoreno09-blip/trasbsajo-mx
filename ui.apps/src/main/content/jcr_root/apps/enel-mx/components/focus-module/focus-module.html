@@ -1,0 +1,28 @@
+<sly data-sly-use.model="com.enel.mx.core.models.FocusModuleMultiItemModel"></sly>
+
+<section class="cmp-focus-module full-container" aem-comp="focus-module ${model.focusLayout}">
+	<div class="cmp-label-name" data-sly-test="${wcmmode.edit}">
+		<p>Focus Module Component</p>
+	</div>
+	<div data-aos="fade-up" class="cmp-focus-module__container" data-sly-repeat="${model.itemList}">
+		<div data-sly-test="${item.image}" class="cmp-focus-module__icon">
+			<img  src="${item.image}" alt="historia y visión ícone">
+		</div>
+		<div data-sly-test="${item.title}" class="cmp-focus-module__title">
+			<h2 data-sly-test="${!item.url}">${item.title}</h2>
+			<a data-sly-test="${item.url}" href="${item.url ? item.url : ''}" target="_blank">${item.title}</a>
+		</div>
+		<div data-sly-test="${item.text}" class="cmp-focus-module__description">
+			<p >${item.text @ context="html"}</p>
+		</div>
+		<div data-sly-test="${item.url}" class="cmp-focus-module__link">
+			<a href="${item.url}" target="_blank">${item.button}</a>
+		</div>
+	</div>
+</section>
+
+<script>
+    AOS.init({
+        duration: 1000,
+    });
+</script>

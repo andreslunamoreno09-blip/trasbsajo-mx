@@ -1,0 +1,21 @@
+<div class="full-container" data-date-created-page="${'yyyy-MM-dd HH:mm:ss.SSSXXX' @ format=pageProperties['cq:lastModified']}"></div>
+<script>
+  document.addEventListener("DOMContentLoaded", function (event) {
+    const lang = $('#header-language').find('.cmp-languagenavigation__dropbtn').data('lang') || 'es';
+    $('[data-date-created-page]').each(function (index, element) {
+      const date = $(this).data('date-created-page');
+      const dateFormat = new Date(date).toLocaleDateString(lang + '-GB', { month: 'long', day: 'numeric', year: 'numeric' });
+      $(this).text(dateFormat);
+    });
+  });
+</script>
+
+<style>
+  [data-date-created-page] {
+    font-weight: 300;
+    font-size: 15px;
+    line-height: 18px;
+    color: #808080;
+    padding: 32px 0;
+  }
+</style>

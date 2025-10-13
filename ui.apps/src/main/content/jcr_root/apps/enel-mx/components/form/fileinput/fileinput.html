@@ -1,0 +1,55 @@
+<div class="cmp-label-name" data-sly-test="${wcmmode.edit}">
+  <p>Attachment File Component</p>
+</div>
+<div class="cmp-form-attachment" data-cmp-constraint-message="${properties.constraintMessage}"
+  data-cmp-required-message="${properties.requiredMessage}">
+  <p data-sly-test="${!properties.placeholder && properties.helpMessage}" class="cmp-form-text__help-block">
+    ${properties.helpMessage}</p>
+
+  <div class="cmp-form-text" data-cmp-required-message="Este campo es obligatorio.">
+    <label for="${properties.id}">${properties.Label}</label>
+  </div>
+  <div class="cmp-container">
+    <div class="button">
+
+      <button type="button" onclick="document.getElementById('getFile').click()" class="cmp-form-button secondary">
+        <span>${properties.LabelButton}</span>
+      </button>
+      <input name="attached_file" type='file' id="getFile" style="display:none" accept=".pdf,.ppt,.pptx,.doc,.docx"
+        required>
+      <label for="file" data-empty-file="${properties.LabelFileEmpty}"
+        data-size-file-exceded="${properties.LabelFileErrorSize}">${properties.LabelFileEmpty}</label><br>
+    </div>
+
+  </div>
+  <span data-sly-test="${properties.errorGeneral}" class="error-input"
+    style="display: none">${properties.errorGeneral}</span>
+  <span data-sly-test="${properties.errorLength}" class="error-input-length"
+    style="display: none">${properties.errorLength}</span>
+</div>
+
+<style>
+  .cmp-form .cmp-form-attachment .cmp-container {
+    .button {
+      border-radius: unset;
+      border: 1px solid #c2cddd;
+      padding: 16px;
+      margin-bottom: 8px;
+      justify-content: left;
+      gap: 16px;
+
+      label {
+        align-content: center;
+      }
+
+      .cmp-form-button.secondary {
+        background: transparent !important;
+        color: #d3135a !important;
+        border: 1px solid #d3135a !important;
+        font-size: 1pc;
+        font-weight: normal;
+        width: auto;
+      }
+    }
+  }
+</style>

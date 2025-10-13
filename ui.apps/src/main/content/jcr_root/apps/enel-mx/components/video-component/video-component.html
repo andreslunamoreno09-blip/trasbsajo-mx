@@ -1,0 +1,26 @@
+<section
+    data-sly-use.placeholderTemplate="core/wcm/components/commons/v1/templates.html"
+    class="cmp-video-component"
+    data-cmp-is="video-component">
+    <div class="cmp-label-name" data-sly-test="${wcmmode.edit}">
+        <p>Video Component</p>
+    </div>
+    <div class="container">
+        <div class="col-md-12 cmp-video-component__content">
+            <div data-aos="fade-up" class="cmp-video-component__title">
+                <h1>${properties.titleVideo}</h1>
+            </div>
+            <div data-aos="fade-up" class="cmp-video-component__description">
+                <p>${properties.descriptionVideo}</p>
+            </div>
+            <div data-aos="fade-up" class="cmp-video-component__iframe" data-sly-test="${properties.videoUrl}">
+                <iframe src="https://youtube.com/embed/${properties.videoUrl}" frameborder="0" allow="autoplay; encrypted-media"></iframe>
+            </div>
+    </div>
+</section>
+
+<script>
+    AOS.init({
+        duration: 1000,
+    });
+</script>

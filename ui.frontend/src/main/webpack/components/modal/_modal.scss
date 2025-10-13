@@ -1,0 +1,56 @@
+.cmp-modal-popup {
+  .container-dialog {
+    border: none;
+
+    @media(min-width: 768px) {
+      max-width: 660px;
+    }
+
+    html:has(&[open]) {
+      overflow: hidden;
+    }
+
+    &::backdrop {
+      background-color: #000000bf;
+    }
+
+    .close {
+      cursor: pointer;
+      outline: none;
+    }
+
+    .cmp-modal-content {
+      background-color: white;
+      border-radius: 0.5em;
+      max-width: 900px;
+      padding: 1em;
+      margin: auto;
+
+      .cmp-modal-content-footer {
+        display: flex;
+        gap: 24px;
+        justify-content: center;
+
+        button {
+          font-size: 18px;
+          color: #fff;
+          background-color: #d3135a !important;
+          border-radius: 6px;
+          cursor: pointer;
+          width: 100%;
+          margin-top: 0px;
+          border: 2px;
+          font-weight: bold;
+          min-height: 40px;
+          height: auto;
+          min-width: 295px;
+
+          @media(max-width: 420px) {
+            font-size: 16px;
+            min-width: 200px;
+          }
+        }
+      }
+    }
+  }
+}

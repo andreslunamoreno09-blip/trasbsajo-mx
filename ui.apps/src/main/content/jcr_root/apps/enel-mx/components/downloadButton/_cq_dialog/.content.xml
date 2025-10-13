@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root
+    xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    xmlns:granite="http://www.adobe.com/jcr/granite/1.0"
+    xmlns:cq="http://www.day.com/jcr/cq/1.0"
+    xmlns:jcr="http://www.jcp.org/jcr/1.0"
+    xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Download Button"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content jcr:primaryType="nt:unstructured">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs jcr:primaryType="nt:unstructured">
+                <items jcr:primaryType="nt:unstructured">
+                    <text
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Config"
+                        sling:orderBefore="asset"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <disabled
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/switch"
+                                                fieldLabel="habilitar descarga de documento"
+                                                fieldDescription="Deshabilitado se usa para proveedores, cuando se completa el formulario son activados"
+                                                uncheckedValue="false"
+                                                value="{Boolean}true"
+                                                name="./disabled" />
+
+                                            <image
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                                                fieldLabel="Path Icon Download"
+                                                name="./image" />
+                                            <altImage
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/foundation/form/textfield"
+                                                fieldLabel="Alt Image"
+                                                name="./altImage" />
+                                            <checkbox
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                fieldDescription="Select Checkbox"
+                                                name="./animation"
+                                                text="Select for animation"
+                                                value="true"
+                                                defaultChecked="{Boolean}false"
+                                                uncheckedValue="false" />
+                                                <target
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType = "granite/ui/components/coral/foundation/form/select"
+                                                fieldLabel="Target"
+                                                name="./target">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <currentWindow
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Current Window"
+                                                        value="_self"/>
+                                                    <newWindow
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="New Window"
+                                                        value="_blank"/>
+                                                </items>
+                                            </target>
+
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </text>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

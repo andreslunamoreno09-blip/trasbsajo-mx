@@ -1,0 +1,21 @@
+<template data-sly-template.group="${@ items='The language navigation items for the current level'}" data-sly-use.itemTemplate="item.html">
+
+    <sly data-sly-list.item="${items}">
+        <div class="cmp-languagenavigation__thumbnail fa-${item.language}" data-sly-test="${item.active}"></div>
+        <a class="cmp-languagenavigation__dropbtn" data-lang="${item.language}" data-sly-test="${item.active}">${properties.id ? item.language : item.title}
+            <svg class="chevron" fill="#667790" width="12" height="12" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Capa_1" x="0px" y="0px" viewBox="0 0 256 256" style="enable-background:new 0 0 256 256;" xml:space="preserve">
+                <g>
+                    <g>
+                        <polygon points="225.813,48.907 128,146.72 30.187,48.907 0,79.093 128,207.093 256,79.093   "/>
+                    </g>
+                </g>
+            </svg>
+        </a>
+    </sly>
+    <div class="cmp-languagenavigation__group--container" >
+        <li class="cmp-languagenavigation__group--container--label">${ 'Elige tu idioma' @ i18n}</li>
+        <ul class="cmp-languagenavigation__group" data-sly-list.item="${items}">
+            <sly data-sly-call="${itemTemplate.item @ item = item}"></sly>
+        </ul>
+    </div>
+</template>

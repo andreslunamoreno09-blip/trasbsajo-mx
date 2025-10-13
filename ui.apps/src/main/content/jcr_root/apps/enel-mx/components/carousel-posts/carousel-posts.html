@@ -1,0 +1,12 @@
+<div class="cmp-carousel-posts_all">
+    <p>${properties.title @ context="text"}</p>
+</div>
+<div class="cmp-carousel-posts"
+	aem-comp="partners-component ${model.focusLayout}"
+	data-cmp-is="partners-component"
+	data-endpoint-service="${properties.endpointSearch}"
+	data-news-length="${properties.numberNews}">
+
+	<div class="cmp-carousel-posts__container">
+	</div>
+</div>

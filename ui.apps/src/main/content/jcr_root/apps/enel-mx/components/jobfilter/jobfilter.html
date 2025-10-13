@@ -1,0 +1,47 @@
+<!-- <section class="cmp-jobfilter">
+    <div class="cmp-jobfilter__container full-container">
+        <div class="cmp-jobfilter__input">
+            <select class="cmp-jobfilter__input--select" name="jobtitle">
+                <option selected="true" disabled="disabled">Áreas profesionales</option>   
+                <option value="all">Todos</option>
+            </select>
+        </div>
+        <span class="cmp-jobfilter__result">
+           0 resultado
+        </span>
+    </div>
+</section> -->
+
+<section class="cmp-jobfilter">
+    <div class="cmp-jobfilter__container full-container">
+        <div class="cmp-jobfilter__input">
+            <div class="cmp-jobfilter__input--label">
+                <span>${'Filtrar por:'  @ i18n} </span>
+            </div>
+            <div class="cmp-jobfilter__input--select">
+                <div class="cmp-jobfilter__input--select-span">
+                    <span>${'Áreas Profesionales' @ i18n}</span>
+                </div>
+                <div class="cmp-jobfilter__input--select-icon">
+                    <i class="fa fa-chevron-down"></i>
+                </div>
+            </div>
+        </div>
+        <span class="cmp-jobfilter__result">
+            0 resultado
+         </span>
+        <div class="cmp-jobfilter__filter-wrapper hidewrapper">
+            <ul class="cmp-jobfilter__filter-list" role="radiogroup">
+                <!-- Listra de jobfilter venindo de JS -->
+            </ul>
+            <div class="cmp-jobfilter__filter-buttons">
+                <a href="#" class="cmp-jobfilter__filter-button restart">
+                    ${'Reiniciar' @ i18n}
+                </a>
+                <a href="#" class="cmp-jobfilter__filter-button apply">
+                    ${'Aplicar' @ i18n}
+                </a>
+            </div>
+        </div>
+    </div>
+</section>

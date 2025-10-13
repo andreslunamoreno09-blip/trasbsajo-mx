@@ -1,0 +1,11 @@
+<div class="cmp-back-button">
+    <div class="cmp-label-name" data-sly-test="${wcmmode.edit}">
+        <p>Back Button Component</p>
+    </div>
+    <sly data-sly-test="${properties.anchorId}">
+        <a class="cmp-back-button__continue"
+           id="${properties.anchorId}"
+           href="${properties.returnUrl @ extension='html'}#${properties.anchorId}"
+           data-section="${properties.sectionHide }" >${properties.anchorLabel}</a>
+    </sly>
+</div>

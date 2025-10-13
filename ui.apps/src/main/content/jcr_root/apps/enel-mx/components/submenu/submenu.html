@@ -1,0 +1,11 @@
+<sly data-sly-use.model="com.enel.mx.core.models.SubMenuMultiItemModel"></sly>
+
+<div class="cmp-submenu ${properties.select ? 'cmp-submenu-anchor' : ''}" data-cmp-is="submenu">
+   <div class="cmp-submenu__container full-container">
+       <ul class="cmp-submenu__list">
+            <li data-anchor="${properties.select ? item.anchorId : ''}"  class="cmp-submenu__item" data-sly-repeat="${model.itemList}" data-name="${item.linkName}">
+                <a data-select="${properties.select}" href="${properties.select ? item.anchorId : item.url}">${item.linkName}</a>
+            </li>
+       </ul>
+   </div>
+</div>

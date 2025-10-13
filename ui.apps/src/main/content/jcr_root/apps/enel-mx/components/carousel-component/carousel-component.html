@@ -1,0 +1,22 @@
+
+<div class="cmp-label-name xcontainer" data-sly-test="${wcmmode.edit}">
+	<p>Socios comerciales</p>
+</div>
+<div class="cmp-carousel-component"
+			aem-comp="partners-component ${model.focusLayout}"
+			data-cmp-is="partners-component"
+			data-sly-list.itemListMultfield="${resource.getChildren}">
+	<div class="cmp-carousel-component__container" data-sly-list.itemList="${itemListMultfield.getChildren}">
+		<div onclick="location.href=`${itemList.url @ context='uri'}`" class="cmp-carousel-component__item">
+			<div data-sly-test="${itemList.image}" class="cmp-carousel-component__image">
+				<img  src="${itemList.image}" alt="${itemList.altImage}">
+			</div>
+			<div class="cmp-carousel-component__title">
+				<h2>${itemList.title}</h2>
+			</div>
+			<div class="cmp-carousel-component__link">
+				<span>Más información</span>
+			</div>
+		</div>
+	</div>
+</div>

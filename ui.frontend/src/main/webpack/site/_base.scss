@@ -1,0 +1,85 @@
+//== Base
+
+html,
+body {
+    -webkit-font-smooth: antialiased;
+    margin: 0;
+    font-size:   $font-size;
+    font-family: $font-family;
+    line-height: $font-height;
+    overflow-x: hidden;
+    &.overflow {
+        overflow: hidden;
+        &:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+            background-color: $color-black;
+            opacity: .5;
+            z-index: 8;
+        }
+    }
+    &.overlay-active {
+        position: relative;
+        &:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+            background-color: $color-black;
+            opacity: .5;
+            z-index: 8;
+        }
+    }
+    &.overlay-search {
+        position: relative;
+        overflow: hidden;
+        &:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+            background-color: $color-black;
+            opacity: .5;
+            z-index: 19;
+        }
+    }
+}
+
+* {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+
+
+h1,h2,h3,h4,h5,p,a,i,b {
+    margin: 0;
+    padding: 0;
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+    font: inherit;
+}
+
+a, a:hover, a:visited, a:active {
+    color: inherit;
+    text-decoration: none;
+   }

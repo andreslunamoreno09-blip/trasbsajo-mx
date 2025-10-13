@@ -1,0 +1,11 @@
+<div data-sly-use.placeholderTemplate="core/wcm/components/commons/v1/templates.html">
+    <div class="share-module" data-sly-list.itemsMultifield="${resource.getChildren}">
+        <sly data-sly-list.itemsSocialShare="${itemsMultifield.getChildren}">
+            <div class="share-module__icon">
+                <a href="${itemsSocialShare.urlSocial || '#'}" target="_blank">
+                    <img src="${itemsSocialShare.iconSocial}" alt="${itemsSocialShare.ariaLabel}">
+                </a>
+            </div>
+        </sly>
+    </div>
+</div>

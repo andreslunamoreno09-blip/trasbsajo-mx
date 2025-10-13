@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root
+    xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    xmlns:cq="http://www.day.com/jcr/cq/1.0"
+    xmlns:jcr="http://www.jcp.org/jcr/1.0"
+    xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:template="/conf/enel-mx/settings/wcm/templates/page-blog-texto-video"
+        jcr:primaryType="cq:PageContent"
+        sling:resourceType="enel-mx/components/page">
+        <root
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="enel-mx/components/container"
+            layout="responsiveGrid">
+            <container
+                jcr:lastModified="{Date}2021-02-26T06:08:17.721-05:00"
+                jcr:lastModifiedBy="admin"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="enel-mx/components/container">
+                <container
+                    jcr:created="{Date}2021-02-26T05:29:26.580-05:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2021-02-26T05:29:26.580-05:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="enel-mx/components/container"></container>
+            </container>
+            <container_1343883433
+                jcr:created="{Date}2021-02-26T05:54:44.016-05:00"
+                jcr:createdBy="admin"
+                jcr:lastModified="{Date}2021-02-26T05:55:11.244-05:00"
+                jcr:lastModifiedBy="admin"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="enel-mx/components/container">
+                <breadcrumb
+                    jcr:created="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="enel-mx/components/breadcrumb"
+                    jcr:title="Editar titulo noticia"
+                    disableShadowing="false"
+                    hideCurrent="false"
+                    showHidden="false"
+                    startLevel="4" />
+                <spacer_component_45711014
+                    jcr:created="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="enel-mx/components/spacer-component"
+                    spacerDesktop="48"
+                    spacerMobile="48" />
+                <datepage
+                    jcr:created="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="enel-mx/components/datePage" />
+                <title
+                    jcr:created="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="enel-mx/components/title"
+                    jcr:title="Editar titulo noticia"
+                    titleLayout="--left"
+                    type="h1"
+                    fullContainer="full-container" />
+                <text
+                    jcr:created="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="enel-mx/components/text"
+                    text="&lt;p&gt;Editar descripcion&lt;/p&gt;"
+                    textIsRich="true" />
+                <spacer_component
+                    jcr:created="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="enel-mx/components/spacer-component"
+                    spacerDesktop="48"
+                    spacerMobile="48" />
+                <socialshare
+                    jcr:created="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="enel-mx/components/socialshare">
+                    <itemList jcr:primaryType="nt:unstructured">
+                        <item0
+                            jcr:primaryType="nt:unstructured"
+                            altImage="Correo"
+                            image="/content/dam/enel-mx/redes-sociales/correo.svg"
+                            socialSelected="email"
+                            title="Correo"
+                            url="/content/enel-mx/mx/es/blog-de-enel" />
+                        <item1
+                            jcr:primaryType="nt:unstructured"
+                            altImage="Facebook"
+                            image="/content/dam/enel-mx/redes-sociales/facebook.svg"
+                            socialSelected="facebook"
+                            title="Facebook"
+                            url="/content/enel-mx/mx/es/blog-de-enel" />
+                        <item2
+                            jcr:primaryType="nt:unstructured"
+                            altImage="twitter"
+                            image="/content/dam/enel-mx/redes-sociales/twitter.svg"
+                            socialSelected="twitter"
+                            title="twitter"
+                            url="https://twitter.com/intent/tweet?url=" />
+                        <item3
+                            jcr:primaryType="nt:unstructured"
+                            altImage="linkedin"
+                            image="/content/dam/enel-mx/redes-sociales/linkedin.svg"
+                            socialSelected="linkedin"
+                            title="linkedin"
+                            url="https://www.linkedin.com/sharing/share-offsite/?url=" />
+                        <item4
+                            jcr:primaryType="nt:unstructured"
+                            altImage="copy link"
+                            image="/content/dam/enel-mx/redes-sociales/copylink.svg"
+                            socialSelected="copyUrl"
+                            title="copy link"
+                            url="#" />
+                    </itemList>
+                </socialshare>
+                <spacer_component_286203762
+                    jcr:created="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="enel-mx/components/spacer-component"
+                    spacerDesktop="48"
+                    spacerMobile="48" />
+                <video
+                    jcr:created="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="enel-mx/components/video-component" />
+                <text_1240063383
+                    jcr:created="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="enel-mx/components/text"
+                    text="&lt;h1&gt;Editar Titulo&lt;/h1&gt;&lt;p&gt;Texto descriptivo&lt;/p&gt;&lt;h1&gt;Editar Titulo&lt;/h1&gt;&lt;p&gt;Texto descriptivo&lt;/p&gt;"
+                    textIsRich="true" />
+                <carousel_posts
+                    jcr:created="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2021-02-26T06:08:42.966-05:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="enel-mx/components/carousel-posts" />
+            </container_1343883433>
+        </root>
+    </jcr:content>
+</jcr:root>
+ 

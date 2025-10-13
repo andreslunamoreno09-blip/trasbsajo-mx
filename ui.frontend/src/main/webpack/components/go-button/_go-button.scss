@@ -1,0 +1,22 @@
+
+.cpm-div-button{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.cpm-button-blog{
+    margin: 60px;
+    a {
+        background-color: #DE007B;
+        border-radius: 15px;
+        padding: 10px;
+        font-size: 20px;
+        font-weight: 100;
+        color: #FFFFFF;
+    }&hover{
+        color: #FFFFFF;
+    }
+}

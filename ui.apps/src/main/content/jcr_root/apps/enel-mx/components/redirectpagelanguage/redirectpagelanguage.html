@@ -1,0 +1,16 @@
+<div data-sly-test="${wcmmode.edit}">
+  ${properties.oppositeUrl ? 'URL version' : 'Configurar URL version '} <span class="tex-language"> </span>:
+  <p>${properties.oppositeUrl}</p>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function (event) {
+    const oppositeUrl = "${properties.oppositeUrl @ context='scriptString'}".replace("/content/enel-mx/mx", "");
+    const elementLanguage = $('.cmp-languagenavigation__item').not('.cmp-languagenavigation__item--active').find('a');
+    const otherLanguage = elementLanguage.attr('lang');
+    if (oppositeUrl) {
+      $('.tex-language').text(otherLanguage.toUpperCase());
+      elementLanguage.attr('href', oppositeUrl)
+    }
+  });
+</script>

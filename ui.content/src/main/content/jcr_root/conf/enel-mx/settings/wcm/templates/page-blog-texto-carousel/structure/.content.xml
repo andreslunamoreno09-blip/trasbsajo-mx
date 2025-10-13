@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root
+    xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    xmlns:cq="http://www.day.com/jcr/cq/1.0"
+    xmlns:jcr="http://www.jcp.org/jcr/1.0"
+    xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:deviceGroups="[mobile/groups/responsive]"
+        cq:lastModified="{Date}2021-02-26T06:08:42.976-05:00"
+        cq:lastModifiedBy="admin"
+        cq:template="/conf/enel-mx/settings/wcm/templates/page-blog-texto-carousel"
+        jcr:primaryType="cq:PageContent"
+        sling:resourceType="enel-mx/components/page">
+        <root
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="enel-mx/components/container"
+            layout="responsiveGrid">
+            <container
+                jcr:lastModified="{Date}2021-02-26T06:08:17.721-05:00"
+                jcr:lastModifiedBy="admin"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="enel-mx/components/container">
+                <container
+                    jcr:created="{Date}2021-02-26T05:29:26.580-05:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2021-02-26T05:29:26.580-05:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="enel-mx/components/container">
+                    <experiencefragment
+                        jcr:created="{Date}2021-02-26T06:08:42.966-05:00"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2021-02-26T06:08:42.966-05:00"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="enel-mx/components/experiencefragment"
+                        fragmentVariationPath="/content/experience-fragments/enel-mx/mx/en/site/newheader/master" />
+                </container>
+            </container>
+            <container_1343883433
+                jcr:created="{Date}2021-02-26T05:54:44.016-05:00"
+                jcr:createdBy="admin"
+                jcr:lastModified="{Date}2021-02-26T05:54:44.016-05:00"
+                jcr:lastModifiedBy="admin"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="enel-mx/components/container"
+                editable="{Boolean}true" />
+            <experiencefragment
+                jcr:created="{Date}2021-02-25T17:17:39.647-05:00"
+                jcr:createdBy="admin"
+                jcr:lastModified="{Date}2021-02-25T17:17:39.647-05:00"
+                jcr:lastModifiedBy="admin"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="enel-mx/components/experiencefragment"
+                fragmentVariationPath="/content/experience-fragments/enel-mx/mx/es/site/footer/master"
+                text="Quiénes somos Grupo Enel Historia y visión Enel en el mundo Nuestro compromiso Enel México Nuestra historia Socios comerciales Productos Enel Energía Nuestro modelo de negocios Conoce MEM Soluciones energéticas Representación Contratos Renovables Enel Green Power Conoce el Sello Verde Contáctanos Datos de contacto Acércate a nosotros Únete a nosotros Ofertas de empleo Enel Blog Enel Blog Otros sitios de Enel Grupo Enel Enel Green Power Enel Global Trading Aviso de privacidad Aviso de cookies Legales Choose your language Español English © 2021 Enel México" />
+        </root>
+        <cq:responsive jcr:primaryType="nt:unstructured">
+            <breakpoints jcr:primaryType="nt:unstructured">
+                <phone
+                    jcr:primaryType="nt:unstructured"
+                    title="Smaller Screen"
+                    width="{Long}768" />
+                <tablet
+                    jcr:primaryType="nt:unstructured"
+                    title="Tablet"
+                    width="{Long}1200" />
+            </breakpoints>
+        </cq:responsive>
+    </jcr:content>
+</jcr:root>

@@ -1,0 +1,175 @@
+.cmp-jobresult {
+    &__list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+    &__item {
+        margin-bottom: 50px;
+        display: flex;
+        @media(max-width: 428px) {
+            flex-direction: column;
+            width: 100%;
+        }
+        @media(max-width: 1023px) {
+            margin-bottom: 40px;
+        }
+    }
+    &__category {
+        margin-bottom: 10px;
+        @media(max-width: 428px) {
+            margin-bottom: 5px;
+        }
+        span {
+            font-size: 16px;
+            font-weight: 400;
+            color: $color-pink;
+        }
+    }
+    &__title {
+        margin-bottom: 10px;
+        @media(max-width: 428px) {
+            margin-bottom: 5px;
+        }
+        h2 {
+            @media(max-width: 428px) {
+                line-height: 15px;
+            }
+            a {
+                font-size: 16px;
+                font-weight: bold;
+                color: $color-black;
+            }
+        }
+    }
+    &__description {
+        margin-bottom: 10px;
+        @media(max-width: 428px) {
+            margin-bottom: 5px;
+        }
+        p {
+            font-size: 16px;
+            font-weight: 400;
+        }
+    }
+    &__date {
+        span {
+            font-size: 16px;
+            font-weight: 400;
+            color: $color-nobel;
+        }
+    }
+    &__link {
+        margin-top: 30px;
+        padding-left: 25px;
+        display: flex;
+        align-items: center;
+        @media(max-width: 428px) {
+          padding-left: unset;
+          margin-top: 15px;
+        }
+        a {
+            position: relative;
+            font-size: 18px;
+            font-weight: 400;
+            color: $color-pink !important;
+            // &:after {
+            //     content: '';
+            //     position: absolute;
+            //     width: 12px;
+            //     height: 12px;
+            //     background-image: url('../resources/images/arrowOutsideLink.svg');
+            //     background-size: contain;
+            //     background-repeat: no-repeat;
+            //     display: block;
+            //     right: -21px;
+            //     top: calc(50% - 3.5px);
+            // }
+        }
+        &-icon {
+            background-image: url('../../resources/images/arrowOutsideLink.svg');
+            width: 12px;
+            height: 12px;
+            background-image: url('../resources/images/arrowOutsideLink.svg');
+            background-size: contain;
+            background-repeat: no-repeat;
+            display: block;
+            margin-left: 10px;
+        }
+    }
+    &__seemore {
+        margin-bottom: 30px;
+        text-align: center;
+        a {
+            font-size: 18px;
+            color: $color-pink;
+            font-weight: 400;
+        }
+    }
+    &__no-results {
+        max-width: 500px;
+        display: none;
+        @media(max-width: 1023px) {
+            max-width: 100%;
+        }
+        h2 {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 16px;
+            font-weight: 400;
+            margin-bottom: 10px;
+            a {
+                color: $color-pink;
+                position: relative;
+                &:after {
+                    content: '';
+                    position: absolute;
+                    width: 12px;
+                    height: 12px;
+                    background-image: url('../resources/images/arrowOutsideLink.svg');
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                    display: block;
+                    right: -21px;
+                    top: calc(50% - 6px);
+                }
+            }
+        }
+    }
+    &__morejobs {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 50px;
+        border-top: 1px solid $color-gray-light;
+        @media(max-width: 1023px) {
+            text-align: center;
+        }
+        p {
+            font-size: 16px;
+            font-weight: 400;
+            a {
+                position: relative;
+                color: $color-pink !important;
+              &:hover {
+                  color: $color-black;
+              }
+              &:after {
+                content: '';
+                position: absolute;
+                width: 10px;
+                height: 10px;
+                background-image: url('../resources/images/arrowOutsideLink.svg');
+                background-size: contain;
+                background-repeat: no-repeat;
+                display: block;
+                right: -15px;
+                top: calc(50% - 5px);
+              }
+            }
+        }
+    }
+}

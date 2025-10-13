@@ -1,0 +1,22 @@
+<section class="cmp-search-result" role="listbox" data-cmp-is="search-result" data-path="${resource.path}" 
+data-image-default="${properties.imageDafault}">
+     <div class="cmp-search-result__container">
+          <div class="cmp-search-result__searchbar">
+               <div data-sly-resource="${'search' @ resourceType='enel-mx/components/search'}"></div>
+          </div>
+          <div class="cmp-search-result__result">
+               <span></span>
+          </div>
+          <ul class="cmp-search-result__list">
+               <!-- List -->
+          </ul>
+
+          <div class="cmp-search-result__noresult hide">
+               <h3>${ 'No se encontraron resultados.' @ i18n}</h3>
+          </div>
+
+          <div class="cmp-search-result__seemore">
+               <button class="cmp-search-result__seemore-button" title="ver más">${"Ver más" @ i18n}</button>
+          </div>
+     </div>
+</section>

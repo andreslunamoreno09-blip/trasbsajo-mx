@@ -1,0 +1,23 @@
+<!--  Social media Card -->
+<meta data-sly-test.languag="${properties['jcr:language']}" property="og:locale" content="${languag}">
+<meta property="og:url" content="${properties.canonicalLink}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Enel">
+<meta property="og:title" content="${currentPage.title}">
+<meta data-sly-test.description="${properties['jcr:description']}" property="og:description" content="${description}">
+<meta property="og:image" content="${request.scheme}://${request.serverName}${pageProperties['image/fileReference']}">
+<meta property="og:image:url" content="${request.scheme}://${request.serverName}${pageProperties['image/fileReference']}">
+<meta property="og:image:secure" content="${request.scheme}://${request.serverName}${pageProperties['image/fileReference']}">
+<meta property="og:image:secure_url" content="${request.scheme}://${request.serverName}${pageProperties['image/fileReference']}">
+<meta property="og:image:alt" content="${currentPage.title}">
+<!-- End Social media Card -->
+
+<!--  Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@enelgreenpower">
+<meta name="twitter:creator" content="@enelgreenpower">
+<meta name="twitter:title" content="${currentPage.title}">
+<meta data-sly-test.description="${properties['jcr:description']}" name="twitter:description" content="${description}">
+<meta name="twitter:image" content="${request.scheme}://${request.serverName}${pageProperties['image/fileReference']}">
+<meta name="twitter:image:alt" content="${currentPage.title}">
+<!--  End Twitter Card -->

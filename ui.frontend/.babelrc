@@ -1,0 +1,10 @@
+{
+    "presets": [
+        "@babel/typescript",
+        ["es2015"]
+    ],
+    "plugins": [
+        "@babel/plugin-proposal-class-properties",
+        "@babel/plugin-proposal-object-rest-spread"
+    ]
+}

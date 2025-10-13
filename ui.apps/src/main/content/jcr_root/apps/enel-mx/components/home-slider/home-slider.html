@@ -1,0 +1,41 @@
+<sly data-sly-use.model="com.enel.mx.core.models.MultiItemModel"></sly>
+<section data-cmp-is="home-slider" aem-comp="HomeSlider" class="cmp-home-slider" 
+style="height: ${properties.heightValue @ context='styleString'};">
+	<div class="slide" data-sly-repeat="${model.itemList}">
+		<div class="overlay" data-background="${item.background ? item.background : 0 }"></div>
+		<img class="cmp-home-slider__image" src="${item.image}" alt="${item.textAlt}">
+		<div class="cmp-home-slider__text full-container">
+			<div class="cmp-home-slider__text-title">${item.title @ context='html' }</div>
+			<div class="cmp-home-slider__text-info">${item.text @ context='html' }</div>
+			<a href="${item.url}" class="cmp-home-slider__text-button" data-sly-test="${item.button}">
+				${item.button}
+			</a>
+		</div>
+	</div>
+	<ul class="cmp-home-slider__controls full-container">
+		<li data-sly-repeat="${model.itemList}">
+			<button class="dot">
+				<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="10" height="10">
+					<circle class="circle" cx="5" cy="5" r="4" stroke="white" stroke-width="1" fill="none" />
+				</svg>
+			</button>
+		</li>
+		<li>
+			<button class="cmp-home-slider__pause">
+				<svg class="pause" fill="white" xmlns="http://www.w3.org/2000/svg" height="10" viewBox="-30 0 327 327" width="10">
+					<path d="m158 0h71c4.417969 0 8 3.582031 8 8v311c0 4.417969-3.582031 8-8 8h-31c-4.417969 0-8-3.582031-8-8v-311c0-4.417969 3.582031-8 8-8zm0 0"/>
+					<path d="m8 0h71c4.417969 0 8 3.582031 8 8v311c0 4.417969-3.582031 8-8 8h-31c-4.417969 0-8-3.582031-8-8v-311c0-4.417969 3.582031-8 8-8zm0 0"/>
+				</svg>
+				<svg class="play hide" fill="#FFFFFF" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="10" width="10" version="1.1" id="Capa_1" x="0px" y="0px" viewBox="0 0 320.001 320.001" style="enable-background:new 0 0 320.001 320.001;" xml:space="preserve">
+					<path d="M295.84,146.049l-256-144c-4.96-2.784-11.008-2.72-15.904,0.128C19.008,5.057,16,10.305,16,16.001v288  c0,5.696,3.008,10.944,7.936,13.824c2.496,1.44,5.28,2.176,8.064,2.176c2.688,0,5.408-0.672,7.84-2.048l256-144  c5.024-2.848,8.16-8.16,8.16-13.952S300.864,148.897,295.84,146.049z"/>
+				</svg>
+			</button>
+		</li>
+	</ul>
+	<a class="cmp-home-slider__prev">
+		<img src="/content/dam/enel-mx/conoce-enel-mx/arrow-left.png">
+	</a>
+	<a class="cmp-home-slider__next">
+		<img src="/content/dam/enel-mx/conoce-enel-mx/arrow-right.png">
+	</a>
+</section>

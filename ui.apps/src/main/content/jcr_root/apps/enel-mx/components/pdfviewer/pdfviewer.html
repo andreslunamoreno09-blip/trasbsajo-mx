@@ -1,0 +1,35 @@
+<div id="adobe-dc-view" class="cmp-pdfviewer" style="height: 80vh;"
+    data-sly-use.info="com.enel.mx.core.configurations.PdfViewerConfigService"></div>
+<script src="https://documentservices.adobe.com/view-sdk/viewer.js"></script>
+<script type="text/javascript">
+
+    document.addEventListener("adobe_dc_view_sdk.ready", function () {
+        const langSelect = document.documentElement.lang === 'es' ? "es-ES" : "en-US";
+        const fileNameOptional = decodeURI("${properties.documentPath @ context='uri'}").split('/').pop();
+        let fileName = "${properties.titleFile @ context='text' }";
+        fileName = fileName || fileNameOptional;
+        var adobeDCView = new AdobeDC.View(
+            {
+                clientId: "${info.clientID  @ context='text'}",
+                divId: "adobe-dc-view",
+                locale: langSelect,
+            });
+        adobeDCView.previewFile(
+            {
+                content: {
+                    location: {
+                        url: "${properties.documentPath @ context='uri'}"
+                    }
+                },
+                metaData: { fileName }
+            },
+            {
+            embedMode: "${properties.type @ context='scriptString'}",
+            defaultViewMode: "${properties.defaultViewMode @ context='scriptString'}",
+            showDownloadPDF: ${properties.showDownloadPdf @ context='scriptString'}, 
+            showAnnotationTools: ${properties.showAnnotationTools @ context='scriptString'},
+            showFullScreen: ${properties.showFullScreen @ context='scriptString'},
+            showPrintPDF: ${properties.showPrintPdf @ context='scriptString'} 
+        });
+    });
+</script>

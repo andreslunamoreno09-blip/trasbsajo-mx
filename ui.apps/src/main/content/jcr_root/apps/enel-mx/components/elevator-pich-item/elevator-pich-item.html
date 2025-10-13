@@ -1,0 +1,36 @@
+<section class="cmp-elevator-pich-item" id="${properties.idAnchor}" data-anchor="${properties.idAnchor}" data-cmp-is="elevator-pich-item" style="background-color: ${properties.backgroundColor @ context='styleToken'}; background-image: url(${properties.image @ context='uri'});">
+    <div class="cmp-label-name" data-sly-test="${wcmmode.edit}">
+        <p>Elevator Pich Item Component</p>
+    </div>
+    <div class="cmp-elevator-pich-item__container xcontainer">
+       <div class="cmp-elevator-pich-item__number" style="color: ${properties.textColor @ context='styleToken'};">
+           <span>${properties.numberSection}.</span>
+       </div>
+       <div class="cmp-elevator-pich-item__category" data-aos="fade-up" style="color: ${properties.textColor @ context='styleToken'};">
+           <span>${properties.categorySection}</span>
+       </div>
+       <div class="cmp-elevator-pich-item__text" data-aos="fade-up">
+            <div class="cmp-elevator-pich-item__text--wrapper">
+                <div class="cmp-elevator-pich-item__title" style="color: ${properties.textColor @ context='styleToken'};">
+                    <h2>${properties.title}</h2>
+                </div>
+                <div class="cmp-elevator-pich-item__description" style="color: ${properties.textColor @ context='styleToken'};">
+                    ${properties.description @ context='html'}
+                </div>
+                <div class="cmp-elevator-pich-item__container" data-sly-resource="${'container' @ resourceType='enel-mx/components/container'}"></div>
+                <div class="cmp-elevator-pich-item__seemore" data-sly-test="${properties.seeMore}" style="color: ${properties.textColor @ context='styleToken'};">
+                    <a href="${properties.seeMore}">ver más</a>
+                </div>
+            </div>
+       </div>
+       <div class="cmp-elevator-pich-item__legal-text" data-aos="fade-up">
+          ${properties.legalText @ context='html'}
+       </div>
+    </div>
+</section>
+
+<script>
+    AOS.init({
+        duration: 1000,
+    });
+</script>

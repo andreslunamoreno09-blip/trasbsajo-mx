@@ -1,0 +1,36 @@
+<header class="cmp-main-navigation" id="header-container">
+    <div class="full-container" id="header-container__wrapper">
+        <div class="cmp-main-navigation__button button">
+            <!-- BTN Menu -->
+            <a id="btnMenu" href="#" title="Toggle menu" role="button" aria-controls="main-navigation-menu-mobile"
+                aria-expanded="false" class="toggler"><span class="tw-menu-container"><span
+                class="tw-menu-icon"></span></span></a>
+            <!-- Btn Menu -->
+        </div>
+        <div class="cmp-main-navigation__logo">
+            <!-- Logo -->
+            <!-- <a href="${properties.rootPath}" id="header-logo" class="cmp-main-navigation__logo-desktop"
+                data-sly-resource="${'image' @ resourceType='enel-mx/components/image'}"></a> -->
+
+            <a href="${properties.rootPath}" id="header-logo" class="cmp-main-navigation__logo-desktop">
+                <img src="${properties.imageLogo}" alt="ImageLogo" loading="lazy">
+            </a>
+            
+            <a href="${properties.rootPath}"  class="cmp-image colorful-logo">
+                <img src="${properties.imageLogoForScroll || properties.imageLogo}" alt="ImageLogo" loading="lazy">
+            </a>
+        </div>
+        <div class="cmp-main-navigation__navigation navigation">
+            <!-- Navigation -->
+            <div data-sly-resource="${'navigation' @ resourceType='enel-mx/components/navigation'}"></div>
+        </div>
+        <div class="cmp-main-navigation__languagenavigation languagenavigation">
+            <!--Language -->
+            <div data-sly-resource="${'languagenavigation' @ resourceType='enel-mx/components/languagenavigation'}"></div>
+        </div>
+        <div class="cmp-main-navigation__search search">
+            <!-- Search -->
+            <div data-sly-resource="${'search' @ resourceType='enel-mx/components/search'}"></div>
+        </div>
+    </div>
+</header>

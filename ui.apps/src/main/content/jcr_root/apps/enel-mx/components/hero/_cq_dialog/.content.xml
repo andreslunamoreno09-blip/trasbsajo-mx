@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Hero"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs"
+                maximized="{Boolean}false">
+                <items jcr:primaryType="nt:unstructured">
+                    <properties
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Properties"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <heroLayout
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/foundation/form/select"
+                                                class="cq-dialog-dropdown-showhide"
+                                                cq-dialog-dropdown-showhide-target=".heroLayout"
+                                                fieldLabel="Layout"
+                                                name="./heroLayout"
+                                                required="{Boolean}true">
+                                                
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <textCentered
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Text Centered"
+                                                        value="--center"/>
+                                                    <textLeft
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Text Left"
+                                                        value="--left"/>
+                                                    <textRight
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Text Right"
+                                                        value="--right"/>
+                                                </items>
+                                            </heroLayout>
+                                            <image 
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                                                emptyText="Background Image URL."
+                                                fieldLabel="Background Image URL."
+                                                name="./image"/>
+                                            <textColor
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                                showDefaultColors="{Boolean}false"
+                                                fieldLabel="Text Color"
+                                                fieldDescription="Escoja un color para alterar el texto"
+                                                name="./textColor"
+                                                showProperties="{Boolean}true"
+                                                showSwatches="{Boolean}true"
+                                                autogenerateColors="off">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <transparent jcr:primaryType="nt:unstructured" value="transparent"/>
+                                                    <purple jcr:primaryType="nt:unstructured" value="#660099"/>
+                                                    <burnt-orange jcr:primaryType="nt:unstructured" value="#fa6423"/>
+                                                    <violet-red jcr:primaryType="nt:unstructured" value="#eb3c7d"/>
+                                                    <chateau-green jcr:primaryType="nt:unstructured" value="#32a04b"/>
+                                                    <dark-blue jcr:primaryType="nt:unstructured" value="#0e141a"/>
+                                                    <black jcr:primaryType="nt:unstructured" value="#000000"/>
+                                                    <nero jcr:primaryType="nt:unstructured" value="#262626"/>
+                                                    <matterhorn jcr:primaryType="nt:unstructured" value="#4c4c4c"/>
+                                                    <very-light-grey jcr:primaryType="nt:unstructured" value="#cccccc"/>
+                                                    <whisper jcr:primaryType="nt:unstructured" value="#e5e5e5"/>
+                                                    <white-smoke jcr:primaryType="nt:unstructured" value="#f2f2f2"/>
+                                                    <white jcr:primaryType="nt:unstructured" value="#ffffff"/>
+                                                </items>
+                                            </textColor>
+                                            <title
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                emptyText="Título."
+                                                fieldDescription="Título en h2."
+                                                fieldLabel="Title"
+                                                name="./title"
+                                                required="{Boolean}true"/>
+                                            <subtitle
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textarea"
+                                                emptyText="Subtítulo."
+                                                fieldDescription="Título en h3."
+                                                fieldLabel="SubTitle"
+                                                name="./subtitle"
+                                                required="{Boolean}true"/>
+                                            <nameLink
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                emptyText="Label de link"
+                                                fieldDescription="Inser Label para el link"
+                                                fieldLabel="Insert Label link"
+                                                name="./nameLink"
+                                                required="{Boolean}false"/>
+                                            <link
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                                                emptyText="Link"
+                                                fieldDescription="Inserir el link"
+                                                fieldLabel="link"
+                                                name="./link"
+                                                required="{Boolean}false"
+                                                rootPath="/content/enel-mx/mx"/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </properties>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

@@ -1,0 +1,88 @@
+<div class="cmp-categoryblog ">
+     <div class="cmp-categoryblog__container full-container">
+          <div class="cmp-categoryblog__menulink" data-root="${properties.rootpage}">
+               <a href="${properties.rootpage}">${properties.titleHeader}</a>
+          </div>
+          <div class="cmp-categoryblog__input">
+               <div class="cmp-categoryblog__input-label">
+                    <span>
+                         ${properties.titleCategorias}
+                         <span class="cmp-categoryblog__input-label-selected">
+                              ${properties.titleDropdown}
+                         </span>
+                    </span>
+               </div>
+               <div class="cmp-categoryblog__input-icon">
+                    <i class="fa fa-chevron-down"></i>
+               </div>
+          </div>
+          <ul class="cmp-categoryblog__list">
+               <li class="cmp-categoryblog__item --active" data-titlecategory="${properties.titleDropdown}">
+                    <a href="${properties.blogHomeUrl}">${properties.titleDropdown}</a>
+               </li>
+          </ul>
+     </div>
+</div>
+
+<div class="full-container cmp-blog" data-pagelength="${properties.numerPagination}"
+     data-endpointsearch="${properties.endpointSearch}">
+     <div class="title font-50 font-bold">
+          <div class="cmp-title --left aos-init aos-animate" data-aos="fade-up">
+               <h2 class="cmp-title__text">${properties.titleDropdown}</h2>
+          </div>
+     </div>
+     <div class="text font-22 cmp-blog-descrption">
+          <div class="cmp-text full-container aos-init aos-animate" data-aos="fade-up">
+               <p style="text-align: left;">${properties.descriptionBlog}</p>
+          </div>
+     </div>
+
+     <div class="cmp-sortblog no-abosulte">
+          <div class="cmp-categoryblog__container">
+               <div class="cmp-categoryblog__menulink" data-root="${properties.rootpage}">
+                    <span class="cmp-categoryblog__result-query"></span>
+                    <span class="cmp-categoryblog__result">&nbsp;${properties.textResult}</span>
+               </div>
+               <div class="cmp-categoryblog__input">
+                    <div class="cmp-categoryblog__input-label">
+                         <span>
+                              ${properties.textSee}
+                              <span class="cmp-categoryblog__input-label-selected">
+                                   ${properties.textPageNew}
+                              </span>
+                         </span>
+                    </div>
+                    <div class="cmp-categoryblog__input-icon">
+                         <i class="fa fa-chevron-down"></i>
+                    </div>
+               </div>
+               <ul class="cmp-categoryblog__list">
+                    <li class="cmp-categoryblog__item --active" data-sortby="desc"
+                         data-titlecategory="${properties.textPageNew}">
+                         <a href="#">${properties.textPageNew}</a>
+                    </li>
+                    <li class="cmp-categoryblog__item" data-sortby="asc" data-titlecategory="${properties.textPageOld}">
+                         <a href="#">${properties.textPageOld}</a>
+                    </li>
+               </ul>
+          </div>
+     </div>
+
+     <section class="cmp-search-result-blog" role="listbox" data-cmp-is="search-result" data-path="${resource.path}"
+     data-image-default="${properties.imageDafault}" data-category="${pageProperties['category']}">
+          <div class="cmp-search-result-blog__container">
+               <table id="cmp-search-result-blog-table" class="display" style="width:100%">
+                    <thead style="display: none;">
+                         <tr>
+                              <th>Blog header hide</th>
+                         </tr>
+                    </thead>
+                    <tbody class="cmp-search-result-blog__list">
+                    </tbody>
+               </table>
+               <div class="cmp-search-result-blog__noresult hide">
+                    <h3>${ 'No se encontraron resultados.' @ i18n}</h3>
+               </div>
+          </div>
+     </section>
+</div>

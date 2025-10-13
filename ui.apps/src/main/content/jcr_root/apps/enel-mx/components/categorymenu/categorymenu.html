@@ -1,0 +1,20 @@
+<div class="cmp-categorymenu">
+   <div class="cmp-categorymenu__container full-container" data-sly-list.categoryMenuListMultfield="${resource.getChildren}">
+       <div class="cmp-categorymenu__menulink" data-root="${properties.rootpage}">
+           <a href="${properties.rootpage}">${properties.rootpagename}</a>
+       </div>
+       <div class="cmp-categorymenu__input">
+           <div class="cmp-categorymenu__input-label">
+               <span>${properties.label}: <span class="cmp-categorymenu__input-label-selected">${'Seleccionar' @ i18n}</span></span>
+           </div>
+           <div class="cmp-categorymenu__input-icon">
+               <i class="fa fa-chevron-down"></i>
+           </div>
+       </div>
+       <ul class="cmp-categorymenu__list" data-sly-list.categoryMenuList="${categoryMenuListMultfield.getChildren}">
+            <li  class="cmp-categorymenu__item">
+                <a href="${categoryMenuList.url}">${categoryMenuList.linkName}</a>
+            </li>
+       </ul>
+   </div>
+</div>

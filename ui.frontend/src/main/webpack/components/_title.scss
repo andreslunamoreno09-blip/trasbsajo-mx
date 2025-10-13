@@ -1,0 +1,100 @@
+.cmp-title {
+    &.--left{
+        text-align: left;
+    }
+
+    &.--center{
+        text-align: center;
+    }
+    
+    &.--right{
+        text-align: right;
+    }
+
+    .font-70 & {
+        h1,h2,h3 {
+            font-size: 70px;
+            @media(max-width: 1023px) {
+                font-size: 30px;
+            }
+        }
+    }
+
+    .font-58 & {
+        h1,h2,h3 {
+            font-size: 58px;
+            @media(max-width: 1023px) {
+                font-size: 30px;
+            }
+        }
+    }
+
+    .font-50 & {
+        h1,h2,h3 {
+            font-size: 50px;
+            @media(max-width: 1023px) {
+                font-size: 30px;
+            }
+        }
+    }
+
+    .font-40 & {
+        h1,h2,h3 {
+            font-size: 40px;
+            @media(max-width: 1023px) {
+                font-size: 30px;
+            }
+        }
+    }
+
+    .font-35 & {
+        h1,h2,h3 {
+            font-size: 35px;
+            @media(max-width: 1023px) {
+                font-size: 16px;
+            }
+        }
+    }
+
+    .font-32 & {
+        h1,h2,h3 {
+            font-size: 32px;
+            @media(max-width: 1023px) {
+                font-size: 26px;
+            }
+        }
+    }
+
+    .font-28 & {
+        h1,h2,h3 {
+            font-size: 28px;
+            @media(max-width: 1023px) {
+                font-size: 22px;
+            }
+        }
+    }
+
+    .font-regular & {
+        h1,h2,h3 {
+            font-weight: 400;
+        }
+    }
+
+    .font-bold & {
+        h1,h2,h3 {
+            font-weight: bold;
+        }
+    }
+
+    .font-italic & {
+        h1,h2,h3 {
+            font-style: italic;
+        }
+    }
+
+}
+// .cmp-title__text {
+//     font-size: 50px;
+//     font-weight: bold;
+// }
+// .cmp-title__link {}

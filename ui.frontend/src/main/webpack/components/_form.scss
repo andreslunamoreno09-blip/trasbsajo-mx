@@ -1,0 +1,85 @@
+.cmp-form {
+
+
+    &-text {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        margin-bottom: 20px;
+
+        label{
+            font-size: 20px;
+            font-weight: normal;
+            @media(max-width: 1023px) {
+                padding-bottom: 5px;
+            }
+        }
+
+        input {
+            height: 40px;
+            font-size: 16px;
+            font-weight: 100;
+            padding-left: 10px;
+            border-radius: unset;
+            border: 1px solid #C2CDDD;
+        }
+
+        &__textarea {
+            padding-left: 10px;
+            padding-top: 10px;
+            border: 1px solid #C2CDDD;
+        }
+    }
+
+
+    .cmp-container {
+
+        .cmp-text {
+
+            p {
+                font-size: 18px;
+                font-weight: 300;
+                margin-bottom: 20px;
+                @media(max-width: 428px) {
+                   font-size: 14px;
+                 }
+            }
+        }
+
+        .button {
+            display: flex;
+            justify-content: flex-end;
+            @media(max-width: 500px) {
+               justify-content: center;
+               margin-top: 70px;
+            }
+            .cmp-form-button {
+                width: 192px;
+                height: 45px;
+                font-size: 20px;
+                color: $color-white;
+                background-color: $color-pink !important; 
+                border-radius: 6px;
+                border: 1px solid $color-pink;
+                cursor: pointer;
+                margin-top: 20px;
+                @media(max-width: 428px) {
+                    width: 192px;
+                    height: 45px;
+                }
+                &:hover {
+                    opacity: .8;
+                }
+                &:disabled {
+                    background: transparent !important;
+                    color: $color-pink !important;
+                    border: 1px solid $color-pink !important;
+                }
+            }
+        }
+
+    }
+ 
+}
+
+

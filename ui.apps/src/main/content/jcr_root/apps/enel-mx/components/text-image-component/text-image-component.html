@@ -1,0 +1,38 @@
+<!--/*
+    Copyright 2015 Adobe Systems Incorporated
+  
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+  
+        http://www.apache.org/licenses/LICENSE-2.0
+  
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+*/-->
+<section class="cmp-text-image-component ${properties.directionComponent}" data-cmp-is="text-image-component">
+    <div class="cmp-label-name" data-sly-test="${wcmmode.edit}">
+        <p>Text image Component</p>
+    </div>
+    <div class="cmp-text-image-component__container xcontainer">
+        <div class="cmp-text-image-component__text"  data-aos="fade-up">
+           ${properties.text @ context="html"}
+           <div class="cmp-text-image-component__text-link" data-sly-test="${properties.link}">
+                <a href="${properties.link}">${properties.nameLink}</a>
+            </div>
+        </div>
+        <div class="cmp-text-image-component__image" data-aos="fade-up">
+           <img src="${properties.image}" alt="${properties.altImage}">
+        </div>
+        
+   </div>
+</section>
+
+<script>
+    AOS.init({
+        duration: 1000,
+    });
+</script>

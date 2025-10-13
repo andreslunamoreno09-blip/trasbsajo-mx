@@ -1,0 +1,152 @@
+.cmp-jobfilter {
+    position: relative;
+    &__container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 30px;
+        @media(max-width: 1023px) {
+            flex-direction: column;
+            align-items: unset;
+        }
+    }
+    &__input {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        &--select {
+            display: flex;
+            justify-content: space-between;
+            border: 1px solid $color-gray-light;
+            border-radius: 5px;
+            padding:10px 10px 10px 13px;
+            margin-left: 20px;
+            cursor: pointer;
+            &-span {
+                color: $color-black;
+                font-size: 16px;
+            }
+            &-icon {
+                margin-left: 10px;
+            }
+        }
+    }
+    &__filter{
+        &-wrapper {
+            position: absolute;
+            background-color: $color-white;
+            visibility: 1;
+            opacity: 1;
+            border: 1px solid $color-gray-light;
+            box-shadow: 1px 1px 3px rgba(0,0,0,.1);
+            max-width: 284px;
+            margin-left: 62px;
+            transition: .5s ease-in-out;
+            z-index: 3;
+            top: 66px;
+            &.hidewrapper {
+                visibility: 0;
+                opacity: 0;
+                transition: .5s ease-in-out;
+            }
+        }
+        &-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            max-height: 236px;
+            overflow-y: scroll;
+        }
+        &-item {
+            display: flex;
+            flex-direction: row;
+            align-items: flex-start;
+            padding: 13px 20px;
+            justify-content: space-between;
+            span {
+                font-size: 16px;
+                margin-right: 10px;
+            }
+            input {
+                position: relative;
+                cursor: pointer;
+                -webkit-appearance: none;
+                -moz-appearance: none;
+                appearance: none;
+                outline: 0;
+                background: $color-white;
+                min-height: 20px;
+                min-width: 20px;
+                border: 2px solid $color-blue-scampi;
+                &:after {
+                    content: '';
+                    display: none;
+                    position: absolute;
+                    background: transparent;
+                    border-radius: 0;
+                    border-bottom: .15rem solid #fff;
+                    border-left: .15rem solid #fff;
+                    height: .35rem;
+                    width: .75rem;
+                    -webkit-transform: rotate(-45deg);
+                    transform: rotate(-45deg);
+                    top: .17rem;
+                    left: .15rem;
+                }
+                &:checked {
+                    background: $color-pink;
+                    &:after {
+                        display: block;
+                    }
+                }
+                &:disabled {
+                    &:after {
+                        border-color: #7b7b7b;
+                    }
+                }
+                &:hover {
+                    filter: brightness(90%);
+                }
+
+            }
+
+            &.active {
+                span {
+                    color: $color-pink;
+                }
+            }
+            &:hover {
+                background-color: $color-gray-ligthing;
+                transition: .5s ease-in-out;
+            }
+        }
+        &-buttons {
+            margin: 0 20px;
+            padding: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            border-top: 1px solid $color-gray-70;
+        }
+        &-button {
+            color: $color-gray-70;
+            font-size: 16px;
+            font-weight: 400;
+            &:hover {
+                text-decoration: underline !important;
+            }
+            &.apply {
+                color: $color-pink;
+            }
+        }
+    }
+    &__result {
+        margin-left: 50px;
+        white-space: nowrap;
+        span {
+            color: $color-blue-scampi;
+        }
+        @media(max-width: 1023px) {
+           display: none;
+        }
+    }
+}

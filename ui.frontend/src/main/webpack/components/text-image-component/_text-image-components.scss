@@ -1,0 +1,108 @@
+.cmp-text-image-component {
+    &__container {
+        display: flex;
+        justify-content: space-between;
+        @media(max-width: 1023px) {
+            flex-direction: column;
+        }
+    }
+
+    &__text {
+        max-width: 460px;
+        width: 460px;
+        margin-right: 50px;
+
+        &-link {
+            a {
+                position: relative;
+                color: #F2197E!important;
+                font-size: 22px;
+                @media(max-width: 1023px) {  
+                    font-size: 18px;
+                }
+            }
+        }
+
+        h1,h2,h3 {
+            font-size: 50px;
+            font-weight: bold;
+            @media(max-width: 1023px) {
+                font-size: 40px;
+            }
+        }
+        
+        span,p {
+            font-size: 20px;
+            font-weight: 400;
+            margin: 40px 0;
+
+            &:nth-child(2) {
+                margin: 24px 0px 40px 0px;
+            }
+
+            &:last-child {
+                margin: 40px 0px 0px 0px;
+            }
+            
+            @media(max-width: 1023px) {
+                margin: 14px 0;
+            }
+        }
+
+        @media(max-width: 1023px) {
+           width: 100%;
+           max-width: 100%;
+           text-align: center;
+           &:first-child {
+               span, p {
+                    margin: 14px 0;
+               }
+           }
+           
+        }
+    }
+
+    &__image {
+        img {
+            width: 588px;
+            height: 393px;
+            object-fit: cover;
+            @media(max-width: 1340px) {
+                width: 500px;
+            }
+
+            @media(max-width: 1200px) {
+                width: 440px;
+            }
+
+            @media(max-width: 1090px) {
+                width: 370px;
+                height: 337px;
+            }
+            @media(max-width: 960px) {
+                width: 100%;
+                height: auto;
+            }
+        }
+    }
+
+    &.--invert {
+        .cmp-text-image-component {
+            &__container {
+                flex-direction: row-reverse;
+                @media(max-width: 1023px) {
+                    flex-direction: column;
+                }
+            }
+
+            &__text {
+                margin-right: unset;
+                margin-left: 50px;
+                @media(max-width: 1023px) {
+                    margin-right: unset;
+                    margin-left: unset;
+                }
+            }
+        }
+    }
+}

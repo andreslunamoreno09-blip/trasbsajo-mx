@@ -1,0 +1,17 @@
+<script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "headline": "${currentPage.title @ context='text'}",
+      "image": [
+        "${request.scheme @ context='text'}://${request.serverName @ context='text'}${pageProperties['image/fileReference'] @ context='text'}"
+       ],
+      "datePublished": "${'yyyy-MM-dd' @ format=currentPage.jcr:created, context='text'}",
+      "dateModified": "${'yyyy-MM-dd' @ format=pageProperties['cq:lastModified'], context='text'}",
+      "author": [{
+          "@type": "Organization",
+          "name": "Enel",
+          "url": "https://www.enel.mx/"
+        }]
+    }
+    </script>

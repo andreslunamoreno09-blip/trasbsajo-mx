@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Properties"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/foundation/container"
+                rel="cq-siteadmin-admin-properties-tabs">
+                <layout
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="granite/ui/components/foundation/layouts/tabs"
+                    type="nav"/>
+                <items jcr:primaryType="nt:unstructured">
+                    <tab1
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Layout"
+                        sling:resourceType="granite/ui/components/foundation/section">
+                        <layout
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="granite/ui/components/foundation/layouts/fixedcolumns"/>
+                        <items jcr:primaryType="nt:unstructured">
+                            <column
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/container">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <titleLayout
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/foundation/form/select"
+                                        class="cq-dialog-dropdown-showhide"
+                                        cq-dialog-dropdown-showhide-target=".titleLayout"
+                                        fieldLabel="Layout"
+                                        name="./titleLayout"
+                                        required="{Boolean}true">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <textCentered
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Text Centered"
+                                                value="--center"/>
+                                            <textLeft
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Text Left"
+                                                value="--left"/>
+                                            <textRight
+                                                jcr:primaryType="nt:unstructured"
+                                                text="Text Right"
+                                                value="--right"/>
+                                        </items>
+                                    </titleLayout>
+                                    <textColor
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/form/colorfield"
+                                        showDefaultColors="{Boolean}false"
+                                        fieldLabel="Text Color"
+                                        fieldDescription="Escoja un color para alterar el texto"
+                                        name="./textColor"
+                                        showProperties="{Boolean}true"
+                                        showSwatches="{Boolean}true"
+                                        autogenerateColors="off">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <transparent jcr:primaryType="nt:unstructured" value="transparent"/>
+                                            <purple jcr:primaryType="nt:unstructured" value="#660099"/>
+                                            <burnt-orange jcr:primaryType="nt:unstructured" value="#fa6423"/>
+                                            <violet-red jcr:primaryType="nt:unstructured" value="#eb3c7d"/>
+                                            <chateau-green jcr:primaryType="nt:unstructured" value="#32a04b"/>
+                                            <dark-blue jcr:primaryType="nt:unstructured" value="#0e141a"/>
+                                            <black jcr:primaryType="nt:unstructured" value="#000000"/>
+                                            <nero jcr:primaryType="nt:unstructured" value="#262626"/>
+                                            <matterhorn jcr:primaryType="nt:unstructured" value="#4c4c4c"/>
+                                            <very-light-grey jcr:primaryType="nt:unstructured" value="#cccccc"/>
+                                            <whisper jcr:primaryType="nt:unstructured" value="#e5e5e5"/>
+                                            <white-smoke jcr:primaryType="nt:unstructured" value="#f2f2f2"/>
+                                            <white jcr:primaryType="nt:unstructured" value="#ffffff"/>
+                                        </items>
+                                    </textColor>
+                                </items>
+                            </column>
+                        </items>
+                    </tab1>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

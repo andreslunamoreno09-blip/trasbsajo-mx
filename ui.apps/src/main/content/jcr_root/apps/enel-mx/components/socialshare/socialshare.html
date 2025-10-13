@@ -1,0 +1,109 @@
+<div class="full-container" data-sly-list.itemListMultfield="${resource.getChildren}">
+  <sly data-sly-test="${itemListMultfield.getName == 'itemList'}">
+    <ul class="social-share-blog">
+      <li data-sly-repeat.itemList="${itemListMultfield.getChildren}" class="">
+        <sly data-sly-test="${itemList.image}">
+          <a href="${itemList.url}" role="button" data-share-with="${itemList.socialSelected}" target="_blank">
+            <img src="${itemList.image}" alt="${itemList.altImage}">
+          </a>
+        </sly>
+      </li>
+      <div aria-hidden="true" class="link-copy">
+        <img src="/content/dam/enel-mx/redes-sociales/check.svg" alt="">
+        <span>${properties.labelCopyText}</span>
+      </div>
+    </ul>
+    <textarea class="url-copy-textarea" style="display: none; position: absolute; left: -9999px;">URLREPLACE</textarea>
+  </sly>
+</div>
+
+<style>
+  .social-share-blog {
+    display: flex;
+    gap: 25px;
+    margin: 32px 0;
+    list-style: none;
+    padding: 0;
+    align-items: center;
+  }
+
+  .social-share-blog img {
+    height: 15px;
+  }
+
+  .link-copy {
+    background: #eff2f7;
+    border: 1px solid #c2cddd;
+    -webkit-box-shadow: 0 0 0.25rem 0 rgb(14 20 26 / 8%);
+    box-shadow: 0 0 0.25rem 0 rgb(14 20 26 / 8%);
+    display: inline-block;
+    line-height: .8rem;
+    margin: 0 .75rem;
+    opacity: 0;
+    padding: .5rem 1.4rem .5rem .75rem;
+    -webkit-transition: all .35s ease-in-out;
+    transition: all .35s ease-in-out;
+    vertical-align: middle;
+    white-space: nowrap;
+    color: #667790;
+    font-size: .8rem;
+  }
+
+  .link-copy>img {
+    margin-bottom: -2px;
+  }
+</style>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function (event) {
+
+    const titlePage = $('.cmp-title__text').first().text();
+    const urlQueryParamExtra = window.location.href + '?' + generateRandomString(1) + '=' + generateRandomString(2);
+    const emailRedirect = 'mailto:?Subject=' + titlePage + '&body=' + window.location.href;
+    const urlShareFacebook = $('[data-share-with="facebook"]').attr('href') + urlQueryParamExtra;
+    const urlShareTwitter = $('[data-share-with="twitter"]').attr('href') + window.location.href + '&via=enelgreenpower&text=' + titlePage;
+    const urlShareLinkedin = $('[data-share-with="linkedin"]').attr('href') + urlQueryParamExtra;
+
+    $('[data-share-with="email"]').attr('href', emailRedirect);
+    $('[data-share-with="facebook"]').attr('href', urlShareFacebook);
+    $('[data-share-with="twitter"]').attr('href', urlShareTwitter);
+    $('[data-share-with="linkedin"]').attr('href', urlShareLinkedin);
+    $('[data-share-with="copyUrl"]').on('click', function (evt) {
+      evt.preventDefault();
+      $('.link-copy').css('opacity', '1');
+      timeUrlCopyClick()
+    });
+
+    function timeUrlCopyClick() {
+      setTimeout(function () { urlCopyClick(); }, 1000);
+    }
+
+    function urlCopyClick() {
+      var copyTextarea = document.querySelector('.url-copy-textarea');
+      copyTextarea.style.display = "inline";
+      copyTextarea.select();
+      $('.link-copy').css('opacity', '0');
+
+      try {
+        document.execCommand('copy');
+        copyTextarea.style.display = "none";
+      } catch (err) {
+        console.log('Unable to copy');
+      }
+    }
+
+    function generateRandomString(num) {
+      const characters = 'abcdefghijklmnopqrstuvwxyz';
+      let result1= '';
+      for (let i = 0; i < num; i++) {
+        result1 += characters.charAt(Math.floor(Math.random() * characters.length));
+      }
+      return result1;
+    }
+
+    if ($(".url-copy-textarea").length > 0) {
+      $(".url-copy-textarea")[0].value = $(".url-copy-textarea")[0].value.replace('URLREPLACE', window.location.href);
+    }
+  });
+
+</script>

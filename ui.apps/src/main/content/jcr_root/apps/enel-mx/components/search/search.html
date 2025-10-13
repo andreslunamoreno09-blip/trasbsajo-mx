@@ -1,0 +1,35 @@
+<section data-sly-use.search="com.adobe.cq.wcm.core.components.models.Search" id="${search.id}" class="cmp-search"
+    role="search" data-cmp-is="search" data-cmp-min-length="${search.searchTermMinimumLength}"
+    data-cmp-results-size="${search.resultsSize}"
+    data-suggestion="${currentPage.path @ addSelectors=['searchresults'], extension='json', suffix = search.relativePath}">
+    <div class="cmp-search__search">
+        <!-- Lupa Icon-->
+        <svg class="cmp-search__imageicon"  xmlns="http://www.w3.org/2000/svg" xml:space="preserve"
+            role="img" id="icon-search" viewBox="0 0 20 20" aria-labelledby="titleSearch-1 contentSearch-1">
+            <title  id="titleSearch-1">Search Icon</title>
+            <desc  id="contentSearch-1"></desc>
+            <path 
+                d="M11.977,3A7.881,7.881,0,0,0,4,10.794a7.881,7.881,0,0,0,7.977,7.794,8.059,8.059,0,0,0,4.267-1.218L22.006,23,24,21.052l-5.689-5.544a7.626,7.626,0,0,0,1.642-4.713A7.881,7.881,0,0,0,11.977,3Zm0,1.834a6.019,6.019,0,0,1,6.1,5.96,6.019,6.019,0,0,1-6.1,5.96,6.019,6.019,0,0,1-6.1-5.96A6.019,6.019,0,0,1,11.977,4.834Z"
+                transform="translate(-4 -3)"></path>
+            <!-- Lupa Icon -->
+    </div>
+    <div class="cmp-search__bar">
+        <form class="cmp-search__form" data-cmp-hook-search="form" method="get" data-resource-path="${resource.path}"
+            action="${properties.searchPage}" autocomplete="off">
+            <div class="cmp-search__field">
+                <div class="cmp-search__input--container">
+                    <input class="cmp-search__input" data-cmp-hook-search="input" type="text" name="fulltext"
+                        placeholder="${'Search' @ i18n}" role="combobox" aria-autocomplete="list" aria-haspopup="true"
+                        aria-invalid="false" aria-expanded="false">
+                    <i class="fa fa-search cmp-search__inputsearch" arial-label="true"></i>
+                </div>
+
+                <!-- Clear Icon -->
+                <span class="cmp-search__clear-icon" aria-label="${'Clear' @ i18n}">
+                <!-- Clear Icon -->
+                   
+                </span>
+            </div>
+        </form>
+    </div>
+</section>

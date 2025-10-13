@@ -1,0 +1,21 @@
+<div class="cmp-modal-popup">
+  <div class="cmp-label-name" data-sly-test="${wcmmode.edit}">
+    <p>Modal Provedores Component</p>
+  </div>
+  <dialog class="container-dialog" data-sly-element="${wcmmode.edit ? 'div' : 'dialog'}" data-redirect="${properties.redirect}">
+    <form method="dialog">
+      <span tabindex="0" class="close">&times;</span>
+      <div class="cmp-modal-content">
+        <div data-sly-resource="${'container' @ resourceType='enel-mx/components/container'}"></div>
+
+        <div class="cmp-modal-content-footer">
+          <div data-sly-resource="${'button1' @ resourceType='enel-mx/components/form/button'}"></div>
+        </div>
+        <div data-sly-resource="${'container2' @ resourceType='enel-mx/components/container'}"></div>
+        <div class="cmp-modal-content-footer">
+          <div data-sly-resource="${'button2' @ resourceType='enel-mx/components/form/button'}"></div>
+        </div>
+      </div>
+    </form>
+  </dialog>
+</div>

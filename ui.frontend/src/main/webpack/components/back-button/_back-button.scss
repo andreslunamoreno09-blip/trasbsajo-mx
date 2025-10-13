@@ -1,0 +1,25 @@
+.cmp-back-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 30px;
+
+    &__continue {
+        margin-left: 20px;
+        background-color: $color-pink;
+        min-width: 197px;
+        min-height: 45px;
+        border-radius: 5px;
+        color: $color-white !important;
+        font-size:14px;
+        padding: 12px 20px;
+        text-decoration: none !important;
+        text-align: center;
+        transition: .5s cubic-bezier(0.075, 0.82, 0.165, 1);
+        &:hover {
+            background-color: $color-pink-dark-hover;
+            transition: .5s cubic-bezier(0.075, 0.82, 0.165, 1);
+        }
+    }
+
+}

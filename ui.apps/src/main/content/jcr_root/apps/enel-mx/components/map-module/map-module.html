@@ -1,0 +1,107 @@
+<div class="cmp-map-module" data-cmp-is="map-module">
+    <div class="cmp-map-module__container">
+        <div class="cmp-map-module__title">
+            <h2>${properties.text}</h2>
+        </div>
+
+        <div class="cmp-map-module__content">
+            <div class="cmp-map-module__countries">
+                <div class="cmp-map-module__countries--title">
+                    <h3>${'Países' @ i18n}</h3>
+                </div>
+                <div class="cmp-map-module__countries--content">
+                    <ul class="cmp-map-module__countries--list">
+                        <script id="cmp-map-module__countries--item" type="text/x-handlebars-template">
+                            {{#if countries}}
+                                {{#each countries}}
+                                    <li class="cmp-map-module__countries--item">
+                                        <a href="#" data-image="{{ image }}" data-name="{{ name }}" data-description="{{ description }}" data-lat="{{ lat }}" data-long="{{ long }}"  data-mw="{{ mw }}" data-gwh="{{ gwh }}" data-noc="{{ noc }}" data-links="{{ links }}">{{name}}</a>
+                                    </li>
+                                {{/each}}
+                            {{/if}}
+                        </script>
+                    </ul>
+                    <div class="cmp-map-module__countries--info">
+
+                        <script id="cmp-map-module__countries--info__content" type="text/x-handlebars-template">
+                            <!-- <div class="cmp-map-module__countries--info--close" onclick="toggleInfo()"></div>
+                            <div class="cmp-map-module__countries--info__content">
+                                <div class="cmp-map-module__countries--info__content--image"></div>
+                                <div class="cmp-map-module__countries--info__content--title">
+                                    <h2>{{ name }}</h2>
+                                </div>
+                                <div class="cmp-map-module__countries--info__content--description">
+                                    {{ description }}
+                                </div>
+                                <div class="cmp-map-module__countries--info__content--data">
+                                    <ul class="cmp-map-module__countries--info__content--data-list">
+                                        <li class="cmp-map-module__countries--info__content--data-list--item">Net Installed Capacity (MW): <span>{{ mw }}</span></li>
+                                        <li class="cmp-map-module__countries--info__content--data-list--item">Production (GWh): <span>{{ gwh }}</span></li>
+                                        <li class="cmp-map-module__countries--info__content--data-list--item">Number of customers: <span>{{ noc }}</span></li>
+                                    </ul>
+                                </div>
+                                <div class="cmp-map-module__countries--info__content--links">
+                                    {{ links }}
+                                </div>
+                            </div> -->
+                        </script>
+                    </div>
+                </div>
+            </div>
+            <div class="cmp-map-module__map">
+                <!--The div element for the map -->
+                <!-- <div id="mapid"></div> -->
+                <div id="map"></div>
+            </div>
+        </div>
+
+        <div class="cmp-map-module__content--mobile xcontainer">
+            <div class="cmp-map-module__content--mobile__title">
+                <h3>${'Selecciona tu ubicación en el mapa' @ i18n}</h3>
+            </div>
+            <div class="cmp-map-module__content--mobile__select">
+                <div class="cmp-map-module__content--mobile__select-control">
+                    <select class="cmp-map-module__content--mobile__select--input">
+                        <script id="cmp-map-module__content--mobile__select--input--options" type="text/x-handlebars-template">
+                            {{#if countries}}
+                                {{#each countries}}
+                                    <option value="{{ name }}" data-image="{{ image }}" data-name="{{name}}" data-description="{{ description }}" data-lat="{{lat}}" data-long="{{long}}"  data-mw="{{mw}}" data-gwh="{{gwh}}" data-noc="{{ noc }}" data-links="{{ links }}">{{name}}</option>
+                                {{/each}}                        
+                            {{/if}}
+                        </script>
+                    </select>
+
+                    <!-- <i class="fa fa-chevron-down cmp-map-module__content--mobile__select-icon"></i> -->
+                </div>
+
+               
+              
+            </div>
+
+            <div class="cmp-map-module__content--mobile__info">
+                <!-- <div class="cmp-map-module__content--mobile__info__content">
+                    <div class="cmp-map-module__content--mobile__info__content--image"></div>
+                    <div class="cmp-map-module__content--mobile__info__content--title">
+                        <h2>Argentina</h2>
+                    </div>
+                    <div class="cmp-map-module__content--mobile__info__content--description">
+                        <p>The Enel Group is present in every part of the energy chain in Argentina: generation, transmission, distribution and trading. We manage hydroelectric and thermoelectric plants for power generation. As regards power distribution, we are present in the city and province of Buenos Aires. Furthermore, we are active in the energy efficiency, home services and e-mobility sectors.</p>
+                    </div>
+                    <div class="cmp-map-module__content--mobile__info__content--data">
+                        <ul class="cmp-map-module__content--mobile__info__content--data-list">
+                            <li class="cmp-map-module__content--mobile__info__content--data-list--item">Net Installed Capacity (MW): <span>12</span></li>
+                            <li class="cmp-map-module__content--mobile__info__content--data-list--item">Production (GWh): <span>12</span></li>
+                            <li class="cmp-map-module__content--mobile__info__content--data-list--item">Number of customers: <span>12</span></li>
+                        </ul>
+                    </div>
+                    <div class="cmp-map-module__content--mobile__info__content--links">
+                        <p>
+                            <a href="#">Endesa</a>
+                        </p>
+                    </div>
+                </div>  -->
+            </div>
+        </div>
+        
+    </div>
+</div>

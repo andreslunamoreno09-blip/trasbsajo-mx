@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/apps/enel-mx/clientlibs"/>
+    <filter root="/apps/enel-mx/components"/>
+    <filter root="/apps/enel-mx/i18n"/>
+</workspaceFilter>

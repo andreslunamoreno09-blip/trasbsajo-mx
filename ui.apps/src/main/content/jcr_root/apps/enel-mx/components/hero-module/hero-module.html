@@ -1,0 +1,30 @@
+<section class="cmp-hero-module" data-hero-module-desktop data-cmp-is="hero-module" data-sly-list.heroModulesMultifield="${resource.getChildren}">
+    <div class="cmp-hero-module__container xcontainer">
+        <div class="cmp-hero-module__list" data-sly-list.heroModules="${heroModulesMultifield.getChildren}">
+            <div class="cmp-hero-module__item"  data-aos="fade-up">
+                <div class="cmp-hero-module__item--title" style="border-bottom-color: ${properties.textColor @ context='styleToken'};">
+                    <h3 style="color: ${properties.textColor @ context='styleToken'};">${heroModules.title}</h3>
+                </div>
+                <div class="cmp-hero-module__item--subtitle">
+                        <h2 style="color: ${properties.textColor @ context='styleToken'};">${heroModules.subtitle}</h2>
+                </div>
+                <div class="cmp-hero-module__item--description">
+                    <p style="color: ${properties.textColor @ context='styleToken'};">${heroModules.text}</p>
+                </div>
+                <div class="cmp-hero-module__item--link">
+                    <a href="${heroModules.url}">${heroModules.button}</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cmp-hero-module__mobile" data-hero-module-mobile data-cmp-is="hero-module" data-sly-list.heroModulesMultifield="${resource.getChildren}">
+    <div class="cmp-hero-module__container xcontainer">
+        <ul class="cmp-hero-module__list" data-sly-list.heroModules="${heroModulesMultifield.getChildren}">
+            <li class="cmp-hero-module__item" data-anchor="${heroModules.url}">
+                <a href="${heroModules.url}">${heroModules.title} ${heroModules.subtitle}</a>
+            </li>
+        </ul>
+    </div>
+</section>

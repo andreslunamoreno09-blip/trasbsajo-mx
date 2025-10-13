@@ -1,0 +1,198 @@
+.cmp-languagenavigation {
+  height: $menu-height;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+
+  &__thumbnail {
+    display: none;
+  }
+  &__group--container {
+    display: none;
+    position: absolute;
+    top: $menu-height;
+    left: 17px;
+    list-style-type: none;
+    background-color: #f9f9f9;
+    min-width: 250px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 30;
+    padding: 10px 0;
+   
+    :hover > & {
+      display: block;
+    }
+
+    &--label {
+      display: none;
+      color: $color-black;
+      text-decoration: none;
+      margin: 0px 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid $color-gray-light;
+      margin-bottom: 10px;
+      font-size: 16px;
+      font-weight: 400;
+    }
+  }
+
+  &__group {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  &__item {
+    &--active {
+      position: relative;
+      &:before {
+        content: '';
+        position: absolute;
+        width: 3px;
+        height: 100%;
+        background-color: rgb(131, 125, 125);
+        left: 0;
+      }
+    
+      background-color: #f1f1f1;
+      color: $color-black;
+      // border-left-color: $color-black;
+      // border-left-style: solid;
+    }
+  }
+  a {
+    color: #667790;
+    text-decoration: none;
+    display: block;
+    padding: 10px 17px;
+    @media(max-width: 1023px) {
+      padding: 0;
+    }
+  }
+
+  &__dropbtn {
+    padding: 0;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 1s cubic-bezier(0.23, 1, 0.320, 1);
+  }
+
+  &:hover {
+    .chevron {
+      fill: $color-black;
+      transform: rotate(-180deg);
+      transition: transform 0.3s linear;
+    }
+  }
+
+  #header-transparent & {
+    .cmp-languagenavigation {
+      &__dropbtn {
+        color: $color-white;
+        svg {
+          fill: $color-white;
+        }
+      }
+    }
+  }
+
+  .language-flag & {
+    height: unset;
+    @media(max-width: 1023px) {
+          flex-direction: row-reverse;
+    }
+    .cmp-languagenavigation {
+      &__thumbnail {
+        display: block;
+        width: 20px;
+        height: 20px;
+        background-size: cover;
+        border-radius: 2px;
+        margin-right: 5px;
+        @media(max-width: 1023px) {
+          width: 28px;
+          height: 28px;
+          margin-right: unset;
+          margin-left: 5px;
+        }
+        &.fa-es {
+          background-image: url(../resources/images/flags/es.png);
+        }
+        &.fa-en {
+          background-image: url(../resources/images/flags/en.png);
+        }
+      }
+      &__dropbtn {
+        font-size: 16px;
+        text-transform: unset;
+        padding: 0;
+        color: $color-black;
+        svg {
+          display: none;
+        }
+      }
+
+      &__group--container {
+        display: none;
+        top: -200px;
+        left: calc(50% - 125px);
+        @media(max-width: 1023px) {
+          width: 100%;
+          position: fixed;
+          left: 0;
+          bottom: 0;
+          right: 0;
+          top: unset;
+          padding-bottom: 50px;
+        }
+        &--label {
+          display: block;
+          @media(max-width: 1023px) {
+            margin: 0 20px;
+            font-size: 18px;
+          }
+        }
+        &.show {
+          display: block;
+        }
+        &:before {
+          content: '';
+          position: absolute;
+          width: 0;
+          height: 0;
+          border-style: solid;
+          border-width: 10px 10px 0 10px;
+          border-color: #f9f9f9 transparent transparent transparent;
+          bottom: -10px;
+          left: calc(50% - 5px);
+        }
+      }
+
+      &__item {
+        position: relative;
+        &--active {
+          &:after {
+            color: #0047cc;
+            position: absolute;
+            right: 20px;
+            top: calc(50% - 7.5px);
+            content: "";
+            display: inline-block;
+            width: 7px;
+            height: 15px;
+            border-top: 1px solid;
+            border-left: 1px solid;
+            -webkit-transform: rotate(225deg);
+            transform: rotate(225deg);
+          }
+        }
+        &-link {
+          font-size: 18px;
+          padding: 20px;
+        }
+      }
+    }
+  }
+}

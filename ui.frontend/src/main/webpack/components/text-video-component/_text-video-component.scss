@@ -1,0 +1,71 @@
+.cmp-text-video-component {
+    &__container {
+        display: flex;
+        justify-content: space-between;
+        @media(max-width: 1023px) {
+            flex-direction: column;
+        }
+    }
+
+    &__text {
+        max-width: 460px;
+        width: 460px;
+
+        h1,h2,h3 {
+            font-size: 50px;
+            font-weight: bold;
+            @media(max-width: 1023px) {
+                font-size: 40px;
+            }
+        }
+        
+        span,p {
+            font-size: 20px;
+            font-weight: 400;
+            margin: 40px 0;
+
+            &:nth-child(2) {
+                margin: 24px 0px 40px 0px;
+            }
+
+            &:last-child {
+                margin: 40px 0px 0px 0px;
+            }
+            
+            @media(max-width: 1023px) {
+                margin: 14px 0;
+            }
+        }
+
+        @media(max-width: 1023px) {
+           width: 100%;
+           max-width: 100%;
+           text-align: center;
+           &:first-child {
+               span, p {
+                    margin: 14px 0;
+               }
+           }
+           
+        }
+    }
+
+    &__video {
+       iframe {
+            width: 732px;
+            max-width: 732px;
+            height: 425px;
+            @media(max-width: 1024px) {
+                max-width: 500px;
+                width: 500px;
+            }
+            @media(max-width: 1023px) {
+                width: 100%;
+                max-width: 100%;
+            }
+            @media(max-width: 428px) {
+                height: 230px;
+            }
+       }
+    }
+}

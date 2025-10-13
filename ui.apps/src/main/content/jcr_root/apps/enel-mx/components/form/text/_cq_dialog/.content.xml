@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    xmlns:granite="http://www.adobe.com/jcr/granite/1.0"
+    xmlns:cq="http://www.day.com/jcr/cq/1.0"
+    xmlns:jcr="http://www.jcp.org/jcr/1.0"
+    xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="Form Text"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content jcr:primaryType="nt:unstructured">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs jcr:primaryType="nt:unstructured">
+                <items jcr:primaryType="nt:unstructured">
+                    <text jcr:primaryType="nt:unstructured"
+                        jcr:title="Validator"
+                        sling:orderBefore="asset"
+                        sling:resourceType="granite/ui/components/coral/foundation/container"
+                        margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <textGroupMin granite:hide="${cqDesign.titleHidden}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <minLength jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                        fieldDescription="Min lenght input"
+                                                        fieldLabel="Min lenght input"
+                                                        name="./lengthMin" />
+                                                </items>
+                                            </textGroupMin>
+                                            <textGroupMax granite:hide="${cqDesign.titleHidden}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <maxLength jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                        fieldDescription="Max lenght input"
+                                                        fieldLabel="Max lenght input"
+                                                        name="./lengthMax" />
+                                                </items>
+                                            </textGroupMax>
+                                            <errorLength granite:hide="${cqDesign.titleHidden}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <maxLength jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="Max lenght input"
+                                                        fieldLabel="Label error Min Length"
+                                                        name="./errorLength" />
+                                                </items>
+                                            </errorLength>
+                                            <errorGeneral granite:hide="${cqDesign.titleHidden}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <error jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                        fieldDescription="Max lenght input"
+                                                        fieldLabel="Label error input"
+                                                        name="./errorGeneral" />
+                                                </items>
+                                            </errorGeneral>
+                                            <autocomplete jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/foundation/form/select"
+                                                class="cq-dialog-dropdown-showhide"
+                                                cq-dialog-dropdown-showhide-target=".autocomplete"
+                                                fieldLabel="Autocomplete field"
+                                                name="./autocomplete"
+                                                emptyOption="{Boolean}false">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <textHorizontal
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="autocomplete ON" value="on" />
+                                                    <textVertical jcr:primaryType="nt:unstructured"
+                                                        text="autocomplete OFF" value="new-password" />
+                                                </items>
+                                            </autocomplete>
+                                            <accordionLayout jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/foundation/form/select"
+                                                class="cq-dialog-dropdown-showhide"
+                                                cq-dialog-dropdown-showhide-target=".textValidate"
+                                                fieldLabel="Validator text input"
+                                                name="./textValidate"
+                                                emptyOption="{Boolean}true">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <textHorizontal
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Alpha with space"
+                                                        value="alphawithspace" />
+                                                    <alphanumericwithspace
+                                                        jcr:primaryType="nt:unstructured"
+                                                        text="Alpha Numeric with space"
+                                                        value="alphanumericwithspace" />
+                                                    <textVertical jcr:primaryType="nt:unstructured"
+                                                        text="Numeric"
+                                                        value="numeric" />
+                                                    <company jcr:primaryType="nt:unstructured"
+                                                        text="Company"
+                                                        value="company" />
+                                                </items>
+                                            </accordionLayout>
+                                            <emailReject granite:hide="${cqDesign.titleHidden}"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="granite/ui/components/coral/foundation/well">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <emailRejectText
+                                                        jcr:primaryType="nt:unstructured"
+                                                        sling:resourceType="granite/ui/components/coral/foundation/form/textarea"
+                                                        fieldDescription="Services Email allowed separated by semicolon"
+                                                        fieldLabel="Services Email allowed"
+                                                        name="./emailReject" />
+                                                </items>
+                                            </emailReject>
+
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </text>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

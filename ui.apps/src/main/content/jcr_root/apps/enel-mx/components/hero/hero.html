@@ -1,0 +1,41 @@
+<!--/* hero.html */-->
+<sly data-sly-use.hero="com.enel.mx.core.models.Hero"></sly>
+<div
+    data-sly-use.placeholderTemplate="core/wcm/components/commons/v1/templates.html"
+    class="cmp-hero"
+    data-cmp-is="hero"
+    style="background-image: url(${hero.image @ context='uri'})"
+>
+    <div class="cmp-label-name" data-sly-test="${wcmmode.edit}">
+        <p>Hero Component</p>
+    </div>
+<!-- 
+    <div class="cmp-hero__image" data-sly-resource="${ '.' @ resourceType = 'core/wcm/components/image/v2/image' }">
+    </div> -->
+    <div class="cmp-hero__text">
+        <div class="cmp-hero__content ${hero.heroLayout}" >
+            <h2 style="color:${hero.textColor @ context='styleToken'};" data-aos="fade-up" class="t-white b cmp-hero__text-title">
+                ${hero.title}
+            </h2>
+            <div style="color:${hero.textColor @ context='styleToken'};" data-aos="fade-up" class="t-white cmp-hero__text-subtitle">
+                <p>${hero.subtitle}</p>
+            </div>
+            <div data-aos="fade-up" class="cmp-hero__text-link" data-sly-test="${hero.link}">
+                <a href="${hero.link}">${hero.nameLink}</a>
+            </div>
+        </div>
+        <div class="cmp-hero__modules">
+            <div data-sly-resource="${'container' @ resourceType='enel-mx/components/container'}"></div>
+        </div>
+</div>
+   
+</div>
+
+
+<script>
+    AOS.init({
+        duration: 1000,
+    });
+</script>
+  
+<sly data-sly-call="${placeholderTemplate.placeholder @ isEmpty=true}"></sly>

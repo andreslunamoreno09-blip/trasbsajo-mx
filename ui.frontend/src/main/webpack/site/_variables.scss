@@ -1,0 +1,63 @@
+//== Font
+
+@font-face {
+    font-family: "Roobert";
+    src: url("../resources/fonts/Roobert/RoobertENEL-Light.woff2") format("woff2");
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roobert";
+    src: url("../resources/fonts/Roobert/RoobertENEL-Bold.woff2") format("woff2");
+    font-weight: bold;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roobert";
+    src: url("../resources/fonts/Roobert/RoobertENEL-Regular.woff2") format("woff2");
+    font-weight: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roobert";
+    src: url("../resources/fonts/Roobert/RoobertENEL-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+
+
+$font-family:           'Roobert', sans-serif;
+$font-size:             16px;
+$font-height:           1.5;
+
+//== Color
+
+// Normal mode
+$color-foreground:      #202020;
+$color-background:      #fff;
+$color-link:            #202020;
+
+// Dark mode
+$color-foreground-dark: invert($color-foreground);
+$color-background-dark: invert($color-background);
+$color-link-dark:       invert($color-link);
+
+//Enel Components
+$color-pink: #d3135a;
+$color-pink-hover: #ff58a6;
+$color-pink-dark-hover: #ad1457;
+$color-gray-70: #707070;
+$color-black: #0e141a;
+$color-white: #fff;
+$color-gray-light: #c2cddd;
+$color-gray-ligthing: #eff2f7;
+$color-pink-light: #eff2f7;
+$color-blue-night: #4174E6;
+$color-blue-light: #41B9E6;
+$color-blue-scampi: #667790;
+$color-nobel: #9B9696;
+$menu-height: 60px;
+$menu-height-sm: 57px;

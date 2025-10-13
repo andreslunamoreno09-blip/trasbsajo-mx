@@ -1,0 +1,331 @@
+<!--/*~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  ~ Copyright 2016 Adobe
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/-->
+<script src="https://unpkg.com/@popperjs/core@2"></script>
+<script src="https://unpkg.com/tippy.js@6"></script>
+<section data-sly-use.container="com.adobe.cq.wcm.core.components.models.form.Container"
+     data-sly-use.grid="com.day.cq.wcm.foundation.model.responsivegrid.ResponsiveGrid" class="container-new-form">
+
+     <div data-sly-test="${container.errorMessages}" data-sly-list.item="${container.errorMessages}"
+          class="cmp-form-error">
+          <p class="cmp-form-error__item">${item}</p>
+     </div>
+
+     <div class="img-container">
+          <picture class="main">
+               <source media="(max-width: 767px)" srcset="${properties.backgroundImageRef}">
+               <source media="(min-width: 768px) and (max-width: 1024px)" srcset="${properties.backgroundImageRef}">
+               <img class="img-full lazy initial" data-src="${properties.backgroundImageRef}"
+                    alt="Contáctanos en las oficinas de ENEL X en la ciudad de Bogotá"
+                    src="${properties.backgroundImageRef}" data-was-processed="true">
+          </picture>
+     </div>
+
+     <div class="form-overlay">
+          <div class="form--container">
+               <div class="col-md-6">
+                    <div class="text-form">
+                         <h1 class="title">${properties.titleGeneral}</h1>
+                         <ul class="items-form">
+                              <sly data-sly-list.child="${resource.listChildren}">
+                                   <sly data-sly-list.multifield="${child.listChildren}"
+                                        data-sly-test="${child.name == 'itemListForm'}">
+                                        <li>
+                                             <img src="${multifield.image}" alt="${multifield.altImage}">
+                                             <div>
+                                                  <div class="title-item">${multifield.title}</div>
+                                                  <div class="text-item">${multifield.SubTitle}</div>
+                                             </div>
+                                        </li>
+
+                                   </sly>
+                              </sly>
+                         </ul>
+                         <div class="text-fnal-items">${properties.textFooterForm}</div>
+                    </div>
+
+               </div>
+               <div class="col-md-6 no-padding-mb">
+                    <div class="content-form" data-aos="fade-up">
+                         <form method="${container.method}" action="${properties.externalServiceEndPointUrl}"
+                              id="${container.id}" name="${container.name}" class="cmp-form contact ${grid.cssClass}"
+                              novalidate="novalidate">
+                              <input data-sly-test="${container.redirect}" type="hidden" name=":redirect"
+                                   value="${container.redirect}" />
+                              <sly data-sly-repeat.paragraph="${grid.paragraphs}"
+                                   data-sly-resource="${paragraph.path @ resourceType=paragraph.resourceType, decorationTagName='div', cssClassName=paragraph.cssClass}">
+                              </sly>
+                              <sly data-sly-resource="${resource.path @ resourceType=container.resourceTypeForDropArea, appendPath='/*', decorationTagName='div', cssClassName='new section aem-Grid-newComponent'}"
+                                   data-sly-test="${wcmmode.edit || wcmmode.preview}"></sly>
+                         </form>
+
+                    </div>
+               </div>
+          </div>
+     </div>
+
+
+</section>
+
+<script>
+
+     window.addEventListener("load", calcImageBackground)
+     window.addEventListener("resize", calcImageBackground);
+
+     function calcImageBackground() {
+          if (window.innerWidth < 768) {
+               const topForm = document.querySelector('.content-form').getBoundingClientRect().top;
+               const topBackground = document.querySelector('.img-container').getBoundingClientRect().top;
+               const heightImage = topForm - topBackground;
+               document.querySelector('.img-container').style.height = heightImage + 'px';
+          }
+     }
+
+     window.addEventListener("load", function () {
+          let toltips = tippy('#contactenos-form input, #become-proveedores-form input', {
+               content: 'Este campo es requerido',
+               placement: 'bottom-start',
+               theme: 'light',
+               arrow: true,
+               trigger: 'manual',
+               duration: [100, 1000],
+          });
+     });
+
+     const button = document.querySelector('[name="input-submit"]');
+     button.disabled = true;
+</script>
+
+<style>
+     h1.title {
+          font-weight: bold;
+     }
+
+     .container-new-form {
+          overflow: hidden;
+          position: relative;
+          background-color: #040306;
+          /* #040306 #d3135a*/
+     }
+
+     .img-container {
+          position: absolute;
+          width: 100%;
+          height: 100%;
+          /* bottom: 0; */
+     }
+
+     .img-container img {
+          object-fit: cover;
+          width: 100%;
+          height: 100%;
+          display: block;
+     }
+
+     .form--container {
+          display: block;
+          max-width: 1200px;
+          width: 88%;
+          padding: 64px 0;
+          margin: 0 auto;
+          position: relative;
+     }
+
+     @media (min-width: 768px) {
+          .form--container {
+               display: flex
+          }
+     }
+
+     .form-overlay:before {
+          content: "";
+          width: 100%;
+          height: 100%;
+          background: linear-gradient(1turn, rgba(0, 0, 0, .276), transparent), rgba(50, 50, 50, .1);
+          position: absolute;
+          top: 0;
+          left: 0
+     }
+
+     .form-overlay {
+          position: relative;
+     }
+
+     .text-form {
+          color: #fff;
+          padding-top: 40px;
+     }
+
+     .content-form {
+          background-color: #fff;
+          border-radius: 36px;
+          padding: 32px 16px;
+          max-width: 578px;
+     }
+
+     input[type=radio],
+     input[type=radio]:checked {
+          display: none;
+     }
+
+     input[type=radio]+p {
+          display: inline-block;
+          border: 1px solid #C7C7C7;
+          padding: 6px 0;
+          margin-right: 10px;
+          color: #fff;
+          min-width: 44px;
+          background-color: #C7C7C7;
+     }
+
+     input[type=radio]:checked+p {
+          background: #FF0666;
+          color: #fff;
+     }
+
+     .cmp-form-options--radio .cmp-form-options__field-description {
+          font-size: 20px;
+          font-weight: bold;
+          text-align: center;
+     }
+
+     .options__field-label {
+          margin-right: 15px;
+     }
+
+     ul.items-form {
+          padding: 0;
+          margin: 40px 0;
+     }
+
+     ul.items-form li {
+          list-style: none;
+          display: flex;
+          align-items: center;
+          margin: 20px 0;
+     }
+
+     ul.items-form li img {
+          /* margin-top: 16px; */
+          width: 50px;
+          margin-right: 16px;
+     }
+
+     .text-fnal-items {
+          font-size: 32px;
+          font-weight: bold;
+     }
+
+     .title-item {
+          font-weight: bold;
+          line-height: 20px;
+          font-size: 20px;
+
+     }
+
+     .text-item {
+          line-height: 20px;
+          font-size: 20px;
+
+     }
+
+     .cmp-form-options--radio .cmp-form-options__field-label {
+          margin-right: 16px;
+          cursor: pointer;
+     }
+
+     .cmp-form-text {
+
+          margin: 0 15px 8px 15px;
+     }
+
+     .cmp-form-text label {
+          line-height: 25px;
+          font-weight: bold;
+     }
+
+     .cmp-form-options {
+          margin: 15px 15px;
+     }
+
+     .cmp-form .cmp-container .button {
+          justify-content: center;
+          margin: 0 15px;
+     }
+
+     .cmp-form .cmp-container .button .cmp-form-button {
+          width: 100%;
+          margin-top: 0px;
+          border: 2px;
+          font-weight: bold;
+          min-height: 45px;
+          height: auto;
+
+     }
+
+     .cmp-form .cmp-container .button .cmp-form-button:disabled {
+          border: 2px solid #d3135a !important;
+     }
+
+     textarea {
+          resize: vertical;
+     }
+
+     @media (max-width: 767px) {
+          h1.title {
+               font-size: 2.2em;
+          }
+
+          .content-form {
+               border-radius: 0;
+               padding: 0;
+               max-width: 100%;
+               padding: 40px 0;
+          }
+
+          .form--container {
+
+               width: 100%;
+               padding: 16px 0;
+          }
+
+          .no-padding-mb {
+               padding: 0;
+          }
+
+          .title-item {
+               font-size: 16px;
+          }
+
+          .text-item {
+               font-size: 16px;
+
+          }
+
+          .text-fnal-items {
+               font-size: 24px;
+          }
+
+          .text-form {
+               padding-bottom: 40px;
+          }
+     }
+
+     @media (max-width: 1023px) {
+          .cmp-form-text label {
+               padding-bottom: 0;
+          }
+     }
+</style>

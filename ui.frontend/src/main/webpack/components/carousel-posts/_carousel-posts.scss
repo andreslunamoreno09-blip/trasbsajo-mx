@@ -1,0 +1,184 @@
+
+.cmp-carousel-posts_all{
+    margin: 30px 62px;
+    p {
+        font-size: 26px;
+        font-weight: bold;
+        color: $color-black;
+        @media(max-width: 1023px) {
+            font-size: 26px;
+        }
+    }
+}
+
+
+
+.cmp-carousel-posts {
+    width: 100%;
+    @media(max-width: 1023px) {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    &__container {
+        position: relative;
+        width: 100%;
+        padding: 0% 4% ;
+        margin-left: 1%;
+    }
+    &__item {
+        cursor: pointer;
+        margin: 0px;
+        @media(max-width: 428px) {
+            margin: 0 30px;
+        }
+        @media(min-width: 1600px) {
+            margin: 0 50px;
+        }
+    }
+    &__image {
+        width: 100%;
+        img {
+            width: 88%;
+            height: 210px;
+            object-fit: cover;
+            @media(min-width: 1600px) {
+                height: 250px;
+            }
+            @media(max-width: 768px) {
+                margin-left: 6%;
+            }
+        }
+    }
+
+    &__title {
+        margin-top: 22px;
+        margin-left: 1%;
+        h2 {
+            font-size: 20px;
+            font-weight: bold;
+            color: $color-black;
+            @media(max-width: 1023px) {
+                font-size: 20px;
+            }&:hover {
+                color: $color-pink;
+                text-decoration: underline;
+            }
+        }
+
+        @media(min-width: 768px) {
+            width: 88%;
+        }
+    }
+
+    &__link {
+        margin-top: 20px;
+        margin-left: 1%;
+        span {
+            position: relative;
+            font-size: 20px;
+            font-weight: 200;
+            color: $color-gray-70;
+            @media(max-width: 1280px) {
+                font-size: 16px;
+            }
+            @media(max-width: 1023px) {
+                width: 120px;
+            }
+            
+        }
+
+        @media(min-width: 768px) {
+            width: 88%;
+        }
+    }
+    .slick-arrow {
+        z-index: 9;
+        width: 40px;
+        height: 40px;
+        top: 96px;
+        &::before {
+            color: $color-gray-70;
+        }
+    }
+    .slick-prev {
+        left: 0%;
+        @media(max-width: 1023px) {
+            left: 10px;
+        }
+        @media(max-width: 768px) {
+            right: 100%;
+        }
+    }
+    .slick-next {
+        left: 95%;
+        @media(max-width: 1023px) {
+            right: 10px;
+        }
+        @media(max-width: 768px) {
+            left: 91%;
+        }
+        @media(max-width: 428px) {
+            left: 86%;
+        }
+    }
+    .slick-dots {
+        bottom: -40px;
+    }
+
+    &.--single-item {
+        .cmp-carousel-posts {
+            &__container {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            &__item {
+                width: 500px;
+            }
+            &__image {
+                img {
+                    height: auto;
+                }
+            }
+        }
+    }
+
+    .page-carousel & {
+        .cmp-carousel-posts {
+            &__item {
+                &:hover > .cmp-carousel-posts__image {
+                    img {
+                        transform: scale(1.1);
+                        transition: all .4s ease-in-out;
+                    }
+                }
+                &:hover > .cmp-carousel-posts__title {
+                    h2 {
+                        color: $color-pink;
+                    }
+                }
+            }
+            &__title {
+                 h2 {
+                    font-weight: 400;
+                    font-size: 22px;
+                 }
+            }
+            &__image {
+                overflow: hidden;
+                img {
+                    height: 300px;
+                    transition: all .4s ease-in-out;
+                    @media(max-width: 1023px) {
+                        height: 200px;
+                    }
+                    @media(max-width: 428px) {
+                        height: 300px;
+                    }
+                }
+            }
+        }
+
+    }
+}
