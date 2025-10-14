@@ -33,7 +33,7 @@
 
                         <!-- /apps root -->
                         <filter><root>/apps</root></filter>
-                        <filter><root>/apps/enel</root></filter>
+                        <filter><root>/apps/enel-mx</root></filter>
 
                         <!-- Common overlay roots -->
                         <filter><root>/apps/sling</root></filter>
