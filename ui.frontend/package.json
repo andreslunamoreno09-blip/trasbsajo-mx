@@ -25,7 +25,7 @@
     "@typescript-eslint/eslint-plugin": "^2.14.0",
     "@typescript-eslint/parser": "^2.14.0",
     "acorn": "^6.1.0",
-    "aem-clientlib-generator": "^1.7.5",
+    "aem-clientlib-generator": "1.7.5",
     "aemsync": "^4.0.1",
     "autoprefixer": "^9.2.1",
     "browserslist": "^4.2.1",
@@ -53,7 +53,8 @@
     "webpack-cli": "^3.1.2",
     "webpack-dev-server": "^3.9.0",
     "webpack-import-glob-loader": "^1.6.3",
-    "webpack-merge": "^4.2.1"
+    "webpack-merge": "^4.2.1",
+    "yargs-parser": "20.2.9"
   },
   "dependencies": {
     "aos": "^3.0.0-beta.6",
@@ -63,5 +64,16 @@
   "browserslist": [
     "last 2 version",
     "> 1%"
-  ]
+  ],
+  "overrides": {
+    "yargs-parser": "20.2.9",
+    "yargs": {
+      "yargs-parser": "20.2.9"
+    },
+    "aem-clientlib-generator": {
+      "yargs": {
+        "yargs-parser": "20.2.9"
+      }
+    }
+  }
 }
