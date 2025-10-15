@@ -1,9 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:mix="http://www.jcp.org/jcr/mix/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
     jcr:primaryType="cq:Page">
     <jcr:content
+        cq:lastModified="{Date}2021-07-30T15:20:13.720Z"
+        cq:lastModifiedBy="thiago.o.a.silva@accenture.com"
+        cq:lastReplicated="{Date}2021-07-30T15:22:11.776Z"
+        cq:lastReplicated_publish="{Date}2021-07-30T15:22:11.776Z"
+        cq:lastReplicated_scene7="{Date}2021-07-30T15:22:11.776Z"
+        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+        cq:lastReplicatedBy_publish="thiago.o.a.silva@accenture.com"
+        cq:lastReplicatedBy_scene7="thiago.o.a.silva@accenture.com"
+        cq:lastReplicationAction="Activate"
+        cq:lastReplicationAction_publish="Activate"
+        cq:lastReplicationAction_scene7="Activate"
         cq:policy="enel-mx/components/page/policy"
+        jcr:isCheckedOut="{Boolean}true"
+        jcr:mixinTypes="[cq:ReplicationStatus,mix:versionable]"
         jcr:primaryType="nt:unstructured"
+        jcr:uuid="85246d5b-676c-4d42-949e-85dcc58f62fa"
         sling:resourceType="wcm/core/components/policies/mappings">
         <root
             cq:policy="enel-mx/components/container/policy_1575040440977"
@@ -33,6 +47,18 @@
                         sling:resourceType="wcm/core/components/policies/mapping"/>
                 </components>
             </mysite>
+            <enel-mx jcr:primaryType="nt:unstructured">
+                <components jcr:primaryType="nt:unstructured">
+                    <categorymenu
+                        cq:policy="enel-mx/components/categorymenu/policy_1626793816051"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="wcm/core/components/policies/mapping"/>
+                    <image
+                        cq:policy="enel-mx/components/image/policy_19033215907600"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="wcm/core/components/policies/mapping"/>
+                </components>
+            </enel-mx>
         </root>
     </jcr:content>
 </jcr:root>

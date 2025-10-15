@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2021-06-15T21:00:12.252Z"
+        cq:lastModifiedBy="thiago.o.a.silva@accenture.com"
+        cq:template="/conf/enel-mx/settings/wcm/templates/page-content1"
+        jcr:primaryType="cq:PageContent"
+        sling:resourceType="enel-mx/components/page">
+        <root
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="enel-mx/components/container"
+            layout="responsiveGrid">
+            <container_1343883433
+                jcr:lastModified="{Date}2021-02-26T05:55:11.244-05:00"
+                jcr:lastModifiedBy="admin"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="enel-mx/components/container"/>
+        </root>
+    </jcr:content>
+</jcr:root>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:mix="http://www.jcp.org/jcr/mix/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:deviceGroups="[mobile/groups/responsive]"
+        cq:lastModified="{Date}2021-08-27T19:52:41.671Z"
+        cq:lastModifiedBy="thiago.o.a.silva@accenture.com"
+        cq:lastReplicated="{Date}2021-08-27T19:52:53.501Z"
+        cq:lastReplicated_publish="{Date}2021-08-27T19:52:53.501Z"
+        cq:lastReplicated_scene7="{Date}2021-08-27T19:52:53.501Z"
+        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+        cq:lastReplicatedBy_publish="thiago.o.a.silva@accenture.com"
+        cq:lastReplicatedBy_scene7="thiago.o.a.silva@accenture.com"
+        cq:lastReplicationAction="Activate"
+        cq:lastReplicationAction_publish="Activate"
+        cq:lastReplicationAction_scene7="Activate"
+        cq:template="/conf/enel-mx/settings/wcm/templates/page-content1"
+        jcr:isCheckedOut="{Boolean}true"
+        jcr:mixinTypes="[mix:versionable]"
+        jcr:primaryType="cq:PageContent"
+        jcr:uuid="0500e65f-8915-4e9b-bfe0-bcf4320d9e10"
+        sling:resourceType="enel-mx/components/page">
+        <root
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="enel-mx/components/container"
+            layout="responsiveGrid">
+            <container
+                jcr:lastModified="{Date}2021-02-26T06:08:17.721-05:00"
+                jcr:lastModifiedBy="admin"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="enel-mx/components/container">
+                <container
+                    jcr:lastModified="{Date}2021-02-26T05:29:26.580-05:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="enel-mx/components/container">
+                    <experiencefragment
+                        jcr:lastModified="{Date}2021-08-27T19:52:41.666Z"
+                        jcr:lastModifiedBy="thiago.o.a.silva@accenture.com"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="enel-mx/components/experiencefragment"
+                        fragmentVariationPath="/content/experience-fragments/enel-mx/mx/es/site/newheader/transparent-header"
+                        id="header-transparent"
+                        text="Quiénes somos Grupo Enel Enel México Socios Comerciales Productos Enel Energía Nuestro Modelo de Negocio MEM Soluciones Energéticas CELS I-RECS CERs Representación Contratos PPA Físico PPA Virtual Renovables Contáctanos Únete a nosotros Blog de enel Conociendo el mercado energético Consumo de energía, hacia un camino sustentable Energía verde, soluciones disponibles en México Si es energía limpia, es Enel Energía abierta al mundo Big data y energía. ¿Cómo se relacionan? ¿Qué es la Energía Abierta? Open Power, la energía de las personas Enel en tu día a día ¿Cómo afecta la Guerra de Ucrania al suministro energético? De aquí viene la energía de tu día a día Choose your language Español English Área Cliente T User D User Search Icon"/>
+                </container>
+            </container>
+            <container_1343883433
+                jcr:lastModified="{Date}2021-02-26T05:54:44.016-05:00"
+                jcr:lastModifiedBy="admin"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="enel-mx/components/container"
+                editable="{Boolean}true"/>
+            <experiencefragment
+                jcr:lastModified="{Date}2021-06-01T18:39:57.774Z"
+                jcr:lastModifiedBy="thiago.o.a.silva@accenture.com"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="enel-mx/components/experiencefragment"
+                fragmentVariationPath="/content/experience-fragments/enel-mx/mx/es/site/footer/master"
+                text="Quiénes somos Grupo Enel Historia y visión Enel en el mundo Nuestro compromiso Enel México Nuestra historia Socios comerciales Productos Enel Energía Nuestro modelo de negocios Conoce MEM Soluciones energéticas Representación Contratos Renovables Enel Green Power Contáctanos Datos de contacto Acércate a nosotros Proveedores Enel Únete a nosotros Ofertas de empleo Convertirse en Proveedor Blog de Enel Blog de Enel Otros sitios de Enel Grupo Enel Enel Green Power Enel Global Trading Aviso de privacidad Aviso de cookies Legales Choose your language Español English © 2021 Enel México"/>
+        </root>
+        <cq:responsive jcr:primaryType="nt:unstructured">
+            <breakpoints jcr:primaryType="nt:unstructured">
+                <phone
+                    jcr:primaryType="nt:unstructured"
+                    title="Smaller Screen"
+                    width="{Long}768"/>
+                <tablet
+                    jcr:primaryType="nt:unstructured"
+                    title="Tablet"
+                    width="{Long}1200"/>
+            </breakpoints>
+        </cq:responsive>
+    </jcr:content>
+</jcr:root>

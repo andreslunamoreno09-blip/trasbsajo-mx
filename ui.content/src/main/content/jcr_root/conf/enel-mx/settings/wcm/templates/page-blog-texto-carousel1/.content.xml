@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0"
+    jcr:primaryType="cq:Template">
+    <jcr:content
+        cq:lastModified="{Date}2022-08-11T15:19:10.772+02:00"
+        cq:lastModifiedBy="mary.nomezque@accenture.com"
+        cq:lastReplicated="{Date}2022-08-02T00:38:24.435+02:00"
+        cq:lastReplicated_publish="{Date}2022-08-02T00:38:24.435+02:00"
+        cq:lastReplicated_scene7="{Date}2022-07-15T16:11:34.924+02:00"
+        cq:lastReplicatedBy="mary.nomezque@accenture.com"
+        cq:lastReplicatedBy_publish="mary.nomezque@accenture.com"
+        cq:lastReplicatedBy_scene7="mary.nomezque@accenture.com"
+        cq:lastReplicationAction="Activate"
+        cq:lastReplicationAction_publish="Activate"
+        cq:lastReplicationAction_scene7="Activate"
+        cq:templateType="/conf/enel-mx/settings/wcm/template-types/page"
+        jcr:description="Blog Page contenido texto y carousel"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="OTRO"
+        fileReference="/content/dam/enel-mx/enel-search.png"
+        status="enabled"/>
+</jcr:root>

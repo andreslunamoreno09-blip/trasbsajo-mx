@@ -1,15 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<jcr:root
-    xmlns:cq="http://www.day.com/jcr/cq/1.0"
-    xmlns:jcr="http://www.jcp.org/jcr/1.0"
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0"
     jcr:primaryType="cq:Template">
     <jcr:content
-        cq:lastModified="{Date}2022-07-07T06:08:42.976-05:00"
-        cq:lastModifiedBy="admin"
+        cq:isDelivered="{Boolean}false"
+        cq:lastModified="{Date}2023-03-14T17:38:07.374+01:00"
+        cq:lastModifiedBy="juan.diego.cardona@accenture.com"
+        cq:lastReplicated="{Date}2024-09-06T18:52:41.972+02:00"
+        cq:lastReplicated_publish="{Date}2024-09-06T18:52:41.972+02:00"
+        cq:lastReplicated_scene7="{Date}2023-03-14T17:37:28.216+01:00"
+        cq:lastReplicated_solr_indexer="{Date}2022-07-13T06:39:25.630+02:00"
+        cq:lastReplicatedBy="hneria@increnta.com"
+        cq:lastReplicatedBy_publish="hneria@increnta.com"
+        cq:lastReplicatedBy_scene7="juan.diego.cardona@accenture.com"
+        cq:lastReplicatedBy_solr_indexer="admin"
+        cq:lastReplicationAction="Activate"
+        cq:lastReplicationAction_publish="Activate"
+        cq:lastReplicationAction_scene7="Activate"
+        cq:lastReplicationAction_solr_indexer="Activate"
         cq:templateType="/conf/enel-mx/settings/wcm/template-types/page"
         jcr:description="Blog Page contenido solo texto"
+        jcr:mixinTypes="[cq:ReplicationStatus2]"
         jcr:primaryType="cq:PageContent"
         jcr:title="Blog solo texto"
-        status="enabled" />
-</jcr:root> 
- 
+        fileReference="/content/dam/enel-mx/enel-search.png"
+        status="enabled"/>
+</jcr:root>

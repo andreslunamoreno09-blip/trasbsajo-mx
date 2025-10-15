@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0"
+    jcr:primaryType="cq:Template">
+    <jcr:content
+        cq:isDelivered="{Boolean}false"
+        cq:lastModified="{Date}2021-09-22T17:38:14.448Z"
+        cq:lastModifiedBy="thiago.o.a.silva@accenture.com"
+        cq:lastReplicated="{Date}2024-11-27T05:07:50.607+01:00"
+        cq:lastReplicated_publish="{Date}2024-11-27T05:07:50.607+01:00"
+        cq:lastReplicated_scene7="{Date}2024-11-27T05:07:50.607+01:00"
+        cq:lastReplicatedBy="juan.diego.cardona@accenture.com"
+        cq:lastReplicatedBy_publish="juan.diego.cardona@accenture.com"
+        cq:lastReplicatedBy_scene7="juan.diego.cardona@accenture.com"
+        cq:lastReplicationAction="Activate"
+        cq:lastReplicationAction_publish="Activate"
+        cq:lastReplicationAction_scene7="Activate"
+        cq:templateType="/conf/enel-mx/settings/wcm/template-types/page"
+        jcr:description="My Site Page Template"
+        jcr:mixinTypes="[cq:ReplicationStatus2]"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Header Transparent"
+        status="enabled"/>
+</jcr:root>

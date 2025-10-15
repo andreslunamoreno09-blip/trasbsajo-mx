@@ -1,16 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<jcr:root
-    xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
-    xmlns:cq="http://www.day.com/jcr/cq/1.0"
-    xmlns:jcr="http://www.jcp.org/jcr/1.0"
-    xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:mix="http://www.jcp.org/jcr/mix/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
     jcr:primaryType="cq:Page">
     <jcr:content
         cq:deviceGroups="[mobile/groups/responsive]"
-        cq:lastModified="{Date}2021-02-26T06:08:42.976-05:00"
-        cq:lastModifiedBy="admin"
+        cq:lastModified="{Date}2022-07-13T15:10:20.225+02:00"
+        cq:lastModifiedBy="juan.diego.cardona@accenture.com"
+        cq:lastReplicated="{Date}2022-07-13T19:24:24.283+02:00"
+        cq:lastReplicated_publish="{Date}2022-07-13T19:24:24.283+02:00"
+        cq:lastReplicatedBy="mary.nomezque@accenture.com"
+        cq:lastReplicatedBy_publish="mary.nomezque@accenture.com"
+        cq:lastReplicationAction="Activate"
+        cq:lastReplicationAction_publish="Activate"
         cq:template="/conf/enel-mx/settings/wcm/templates/page-blog-texto-video"
+        jcr:isCheckedOut="{Boolean}true"
+        jcr:mixinTypes="[mix:versionable]"
         jcr:primaryType="cq:PageContent"
+        jcr:uuid="f8fc2a1b-81db-4b67-b9fd-28efc30e5888"
         sling:resourceType="enel-mx/components/page">
         <root
             jcr:primaryType="nt:unstructured"
@@ -22,50 +27,48 @@
                 jcr:primaryType="nt:unstructured"
                 sling:resourceType="enel-mx/components/container">
                 <container
-                    jcr:created="{Date}2021-02-26T05:29:26.580-05:00"
-                    jcr:createdBy="admin"
                     jcr:lastModified="{Date}2021-02-26T05:29:26.580-05:00"
                     jcr:lastModifiedBy="admin"
                     jcr:primaryType="nt:unstructured"
                     sling:resourceType="enel-mx/components/container">
+                    <main_navigation
+                        jcr:lastModified="{Date}2021-02-26T06:08:42.966-05:00"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        sling:resourceType="enel-mx/components/main_navigation"/>
                     <experiencefragment
-                        jcr:created="{Date}2021-02-26T06:08:42.966-05:00"
-                        jcr:createdBy="admin"
                         jcr:lastModified="{Date}2021-02-26T06:08:42.966-05:00"
                         jcr:lastModifiedBy="admin"
                         jcr:primaryType="nt:unstructured"
                         sling:resourceType="enel-mx/components/experiencefragment"
-                        fragmentVariationPath="/content/experience-fragments/enel-mx/mx/en/site/newheader/master" />
+                        fragmentVariationPath="/content/experience-fragments/enel-mx/mx/en/site/newheader/master"
+                        text="Who we are Enel Group Enel Mexico Trade partners Products Enel Energía Our business model Find out about the MEM Energy solutions CELS I-RECS CERs Representation Agreements Physical PPA Virtual PPA Renewables Contact us Join us Blog's Enel Getting to know the energy market Green energy solutions available in Mexico Energy consumption, towards a sustainable future If it's clean energy, it's Enel Green Power Energy open to the world Big Data and energy: How are they related? Enel in your daily life Choose your language Español English Client Area T User D User Search Icon"/>
                 </container>
             </container>
             <container_1343883433
-                jcr:created="{Date}2021-02-26T05:54:44.016-05:00"
-                jcr:createdBy="admin"
                 jcr:lastModified="{Date}2021-02-26T05:54:44.016-05:00"
                 jcr:lastModifiedBy="admin"
                 jcr:primaryType="nt:unstructured"
                 sling:resourceType="enel-mx/components/container"
-                editable="{Boolean}true" />
+                editable="{Boolean}true"/>
             <experiencefragment
-                jcr:created="{Date}2021-02-25T17:17:39.647-05:00"
-                jcr:createdBy="admin"
                 jcr:lastModified="{Date}2021-02-25T17:17:39.647-05:00"
                 jcr:lastModifiedBy="admin"
                 jcr:primaryType="nt:unstructured"
                 sling:resourceType="enel-mx/components/experiencefragment"
                 fragmentVariationPath="/content/experience-fragments/enel-mx/mx/es/site/footer/master"
-                text="Quiénes somos Grupo Enel Historia y visión Enel en el mundo Nuestro compromiso Enel México Nuestra historia Socios comerciales Productos Enel Energía Nuestro modelo de negocios Conoce MEM Soluciones energéticas Representación Contratos Renovables Enel Green Power Conoce el Sello Verde Contáctanos Datos de contacto Acércate a nosotros Únete a nosotros Ofertas de empleo Enel Blog Enel Blog Otros sitios de Enel Grupo Enel Enel Green Power Enel Global Trading Aviso de privacidad Aviso de cookies Legales Choose your language Español English © 2021 Enel México" />
+                text="Quiénes somos Grupo Enel Historia y visión Enel en el mundo Nuestro compromiso Enel México Nuestra historia Socios comerciales Productos Enel Energía Nuestro modelo de negocios Conoce MEM Soluciones energéticas Representación Contratos Renovables Enel Green Power Contáctanos Datos de contacto Acércate a nosotros Proveedores Enel Únete a nosotros Ofertas de empleo Convertirse en Proveedor Blog de Enel Blog de Enel Otros sitios de Enel Grupo Enel Enel Green Power Enel Global Trading Aviso de privacidad Aviso de cookies Legales Choose your language Español English © 2021 Enel México"/>
         </root>
         <cq:responsive jcr:primaryType="nt:unstructured">
             <breakpoints jcr:primaryType="nt:unstructured">
                 <phone
                     jcr:primaryType="nt:unstructured"
                     title="Smaller Screen"
-                    width="{Long}768" />
+                    width="{Long}768"/>
                 <tablet
                     jcr:primaryType="nt:unstructured"
                     title="Tablet"
-                    width="{Long}1200" />
+                    width="{Long}1200"/>
             </breakpoints>
         </cq:responsive>
     </jcr:content>

@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<jcr:root xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0"
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0"
     jcr:primaryType="cq:Template">
     <jcr:content
+        cq:lastModified="{Date}2021-07-30T15:20:13.721Z"
+        cq:lastModifiedBy="thiago.o.a.silva@accenture.com"
+        cq:lastReplicated="{Date}2021-07-30T15:29:48.505Z"
+        cq:lastReplicated_publish="{Date}2021-07-30T15:29:48.505Z"
+        cq:lastReplicated_scene7="{Date}2021-07-30T15:29:48.505Z"
+        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+        cq:lastReplicatedBy_publish="thiago.o.a.silva@accenture.com"
+        cq:lastReplicatedBy_scene7="thiago.o.a.silva@accenture.com"
+        cq:lastReplicationAction="Activate"
+        cq:lastReplicationAction_publish="Activate"
+        cq:lastReplicationAction_scene7="Activate"
         cq:templateType="/conf/enel-mx/settings/wcm/template-types/xf"
         jcr:description="My Site Experience Fragment Template"
         jcr:primaryType="cq:PageContent"

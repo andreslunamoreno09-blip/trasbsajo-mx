@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:rep="internal"
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:rep="internal" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
     jcr:mixinTypes="[rep:AccessControllable]"
     jcr:primaryType="cq:Page">
-    <rep:policy/>
-    <enel jcr:primaryType="nt:unstructured">
+    <enel-mx jcr:primaryType="nt:unstructured">
         <components jcr:primaryType="nt:unstructured">
             <form jcr:primaryType="nt:unstructured">
                 <container jcr:primaryType="nt:unstructured">
@@ -13,16 +12,64 @@
                         jcr:title="Content Form"
                         sling:resourceType="wcm/core/components/policy/policy"
                         components="[/apps/enel-mx/components/form/button,/apps/enel-mx/components/form/hidden,/apps/enel-mx/components/form/options,/apps/enel-mx/components/form/text]">
-                        <jcr:content jcr:primaryType="nt:unstructured"/>
+                        <jcr:content
+                            cq:lastReplicated="{Date}2021-04-22T13:11:44.510Z"
+                            cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                            cq:lastReplicationAction="Activate"
+                            jcr:mixinTypes="[cq:ReplicationStatus]"
+                            jcr:primaryType="nt:unstructured"/>
                     </form-container>
                 </container>
+                <options jcr:primaryType="nt:unstructured">
+                    <policy_1622236712187
+                        jcr:lastModified="{Date}2021-05-28T21:34:06.719Z"
+                        jcr:lastModifiedBy="thiago.o.a.silva@accenture.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="FormOptionsPolicy"
+                        sling:resourceType="wcm/core/components/policy/policy">
+                        <jcr:content
+                            cq:lastReplicated="{Date}2021-05-28T21:40:55.650Z"
+                            cq:lastReplicatedBy="maria.f.garces.cala@accenture.com"
+                            cq:lastReplicationAction="Activate"
+                            jcr:mixinTypes="[cq:ReplicationStatus]"
+                            jcr:primaryType="nt:unstructured"/>
+                        <cq:styleGroups jcr:primaryType="nt:unstructured">
+                            <item0
+                                cq:styleGroupMultiple="true"
+                                jcr:primaryType="nt:unstructured">
+                                <cq:styles jcr:primaryType="nt:unstructured">
+                                    <item0
+                                        cq:styleClasses="--link"
+                                        cq:styleId="1622236892701"
+                                        cq:styleLabel="Link"
+                                        jcr:primaryType="nt:unstructured"/>
+                                </cq:styles>
+                            </item0>
+                        </cq:styleGroups>
+                    </policy_1622236712187>
+                </options>
+                <text jcr:primaryType="nt:unstructured">
+                    <policy_1622236925227
+                        jcr:lastModified="{Date}2021-05-28T21:22:46.142Z"
+                        jcr:lastModifiedBy="maria.f.garces.cala@accenture.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="FormTextPolicy"
+                        sling:resourceType="wcm/core/components/policy/policy">
+                        <jcr:content
+                            cq:lastReplicated="{Date}2021-05-28T21:40:55.650Z"
+                            cq:lastReplicatedBy="maria.f.garces.cala@accenture.com"
+                            cq:lastReplicationAction="Activate"
+                            jcr:mixinTypes="[cq:ReplicationStatus]"
+                            jcr:primaryType="nt:unstructured"/>
+                    </policy_1622236925227>
+                </text>
             </form>
             <languagenavigation jcr:primaryType="nt:unstructured">
                 <policy_xfm
                     jcr:primaryType="nt:unstructured"
                     jcr:title="Enel MX Language Navigation - Experience Fragment"
                     sling:resourceType="wcm/core/components/policy/policy"
-                    navigationRoot="/content/enel-mx"
+                    navigationRoot="/content/enel"
                     structureDepth="1">
                     <jcr:content jcr:primaryType="nt:unstructured"/>
                 </policy_xfm>
@@ -42,7 +89,12 @@
                     jpegQuality="{Long}85"
                     titleValueFromDAM="true"
                     uuidDisabled="true">
-                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-04-22T13:11:44.510Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
                     <plugins jcr:primaryType="nt:unstructured">
                         <crop
                             jcr:primaryType="nt:unstructured"
@@ -74,13 +126,114 @@
                             features="-"/>
                     </plugins>
                 </policy_651483963895698>
+                <policy_19033215907600
+                    jcr:lastModified="{Date}2021-08-06T14:55:09.358Z"
+                    jcr:lastModifiedBy="thiago.o.a.silva@accenture.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Image Policy"
+                    sling:resourceType="wcm/core/components/policy/policy"
+                    allowUpload="true"
+                    altValueFromDAM="true"
+                    disableLazyLoading="true"
+                    displayPopupTitle="true"
+                    isDecorative="true"
+                    jpegQuality="{Long}100"
+                    titleValueFromDAM="true"
+                    uuidDisabled="false">
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-08-06T15:10:05.331Z"
+                        cq:lastReplicated_publish="{Date}2021-08-06T15:10:05.331Z"
+                        cq:lastReplicated_scene7="{Date}2021-08-06T15:10:05.331Z"
+                        cq:lastReplicatedBy="carlos.bejarano@accenture.com"
+                        cq:lastReplicatedBy_publish="carlos.bejarano@accenture.com"
+                        cq:lastReplicatedBy_scene7="carlos.bejarano@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        cq:lastReplicationAction_publish="Activate"
+                        cq:lastReplicationAction_scene7="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
+                    <plugins jcr:primaryType="nt:unstructured">
+                        <crop
+                            jcr:primaryType="nt:unstructured"
+                            features="-">
+                            <aspectRatios jcr:primaryType="nt:unstructured">
+                                <item0
+                                    jcr:primaryType="nt:unstructured"
+                                    name="Wide Landscape"
+                                    ratio="0.6180"/>
+                                <item1
+                                    jcr:primaryType="nt:unstructured"
+                                    name="Landscape"
+                                    ratio="0.8284"/>
+                                <item2
+                                    jcr:primaryType="nt:unstructured"
+                                    name="Square"
+                                    ratio="1"/>
+                                <item3
+                                    jcr:primaryType="nt:unstructured"
+                                    name="Portrait"
+                                    ratio="1.6180"/>
+                            </aspectRatios>
+                        </crop>
+                        <rotate
+                            jcr:primaryType="nt:unstructured"
+                            features="right"/>
+                        <flip
+                            jcr:primaryType="nt:unstructured"
+                            features="-"/>
+                    </plugins>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0
+                            cq:styleGroupLabel="Image"
+                            cq:styleGroupMultiple="true"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="--hero-overlay"
+                                    cq:styleId="1620073380183"
+                                    cq:styleLabel="Image Hero Overlay"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item1
+                                    cq:styleClasses="--margin-40"
+                                    cq:styleId="1620665725867"
+                                    cq:styleLabel="Margin 40px"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item2
+                                    cq:styleClasses="icon"
+                                    cq:styleId="1621616449914"
+                                    cq:styleLabel="Icon"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item3
+                                    cq:styleClasses="icon-ppa"
+                                    cq:styleId="1624465406119"
+                                    cq:styleLabel="Icon PPA"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item4
+                                    cq:styleClasses="colorful-logo"
+                                    cq:styleId="1626899105804"
+                                    cq:styleLabel="Colorful Logo"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item5
+                                    cq:styleClasses="overlay-image"
+                                    cq:styleId="1628261690328"
+                                    cq:styleLabel="Overlay Image"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_19033215907600>
             </image>
             <text jcr:primaryType="nt:unstructured">
                 <policy_641562756958017
                     jcr:primaryType="nt:unstructured"
                     jcr:title="Content Text"
                     sling:resourceType="wcm/core/components/policy/policy">
-                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-04-22T13:11:44.510Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
                     <rtePlugins jcr:primaryType="nt:unstructured">
                         <paraformat
                             jcr:primaryType="nt:unstructured"
@@ -163,6 +316,193 @@
                             features="-"/>
                     </rtePlugins>
                 </policy_641562756958017>
+                <policy_4875864809712477
+                    jcr:lastModified="{Date}2021-09-01T19:29:41.291Z"
+                    jcr:lastModifiedBy="thiago.o.a.silva@accenture.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="TextPolicy"
+                    sling:resourceType="wcm/core/components/policy/policy">
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-09-01T19:29:51.444Z"
+                        cq:lastReplicated_publish="{Date}2021-09-01T19:29:51.444Z"
+                        cq:lastReplicated_scene7="{Date}2021-09-01T19:29:51.444Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicatedBy_publish="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicatedBy_scene7="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        cq:lastReplicationAction_publish="Activate"
+                        cq:lastReplicationAction_scene7="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
+                    <rtePlugins jcr:primaryType="nt:unstructured">
+                        <paraformat
+                            jcr:primaryType="nt:unstructured"
+                            features="*">
+                            <formats
+                                jcr:primaryType="nt:unstructured"
+                                override="true">
+                                <item0
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Paragraph"
+                                    tag="p"/>
+                                <item1
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Heading 1"
+                                    tag="h1"/>
+                                <item2
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Heading 2"
+                                    tag="h2"/>
+                                <item3
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Heading 3"
+                                    tag="h3"/>
+                                <item4
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Heading 4"
+                                    tag="h4"/>
+                                <item5
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Heading 5"
+                                    tag="h5"/>
+                                <item6
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Heading 6"
+                                    tag="h6"/>
+                                <item7
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Quote"
+                                    tag="blockquote"/>
+                                <item8
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Horizontal Rule (visual line break)"
+                                    tag="hr"/>
+                                <item9
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Preformatted"
+                                    tag="pre"/>
+                            </formats>
+                        </paraformat>
+                        <misctools
+                            jcr:primaryType="nt:unstructured"
+                            features="-">
+                            <specialCharsConfig jcr:primaryType="nt:unstructured">
+                                <chars
+                                    jcr:primaryType="nt:unstructured"
+                                    override="true">
+                                    <item0
+                                        jcr:primaryType="nt:unstructured"
+                                        entity="&amp;copy;"
+                                        name="copyright"/>
+                                    <item1
+                                        jcr:primaryType="nt:unstructured"
+                                        entity="&amp;euro;"
+                                        name="euro"/>
+                                    <item2
+                                        jcr:primaryType="nt:unstructured"
+                                        entity="&amp;reg;"
+                                        name="registered"/>
+                                    <item3
+                                        jcr:primaryType="nt:unstructured"
+                                        entity="&amp;trade;"
+                                        name="trademark"/>
+                                </chars>
+                            </specialCharsConfig>
+                        </misctools>
+                        <edit
+                            jcr:primaryType="nt:unstructured"
+                            features="-"/>
+                        <findreplace
+                            jcr:primaryType="nt:unstructured"
+                            features="-"/>
+                        <undo
+                            jcr:primaryType="nt:unstructured"
+                            features="-"/>
+                        <spellcheck
+                            jcr:primaryType="nt:unstructured"
+                            features="-"/>
+                        <image
+                            jcr:primaryType="nt:unstructured"
+                            features="-"/>
+                        <lists
+                            jcr:primaryType="nt:unstructured"
+                            features="*"/>
+                        <format
+                            jcr:primaryType="nt:unstructured"
+                            features="bold,italic,underline"/>
+                        <justify
+                            jcr:primaryType="nt:unstructured"
+                            features="*"/>
+                        <links
+                            jcr:primaryType="nt:unstructured"
+                            features="modifylink,unlink,anchor"/>
+                        <subsuperscript
+                            jcr:primaryType="nt:unstructured"
+                            features="*"/>
+                        <table
+                            jcr:primaryType="nt:unstructured"
+                            features="*"/>
+                    </rtePlugins>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0
+                            cq:styleGroupLabel="Text"
+                            cq:styleGroupMultiple="true"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="font-33"
+                                    cq:styleId="1630524530131"
+                                    cq:styleLabel="Font Size 33px"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item1
+                                    cq:styleClasses="font-22"
+                                    cq:styleId="1620940558093"
+                                    cq:styleLabel="Font Size 22px"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item2
+                                    cq:styleClasses="font-20"
+                                    cq:styleId="1620940565696"
+                                    cq:styleLabel="Font Size 20px"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item3
+                                    cq:styleClasses="font-18"
+                                    cq:styleId="1620940569083"
+                                    cq:styleLabel="Font Size 18px"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item4
+                                    cq:styleClasses="linkExterno"
+                                    cq:styleId="1620940576576"
+                                    cq:styleLabel="Link Externo"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item5
+                                    cq:styleClasses="linkInterno"
+                                    cq:styleId="1622235902274"
+                                    cq:styleLabel="Link Interno"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item6
+                                    cq:styleClasses="d-align-center"
+                                    cq:styleId="1622037885280"
+                                    cq:styleLabel="Align Center"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item7
+                                    cq:styleClasses="icon-list"
+                                    cq:styleId="1624299296140"
+                                    cq:styleLabel="Icon List"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item8
+                                    cq:styleClasses="d-align-center"
+                                    cq:styleId="1624465373449"
+                                    cq:styleLabel="Align Center Icon"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item9
+                                    cq:styleClasses="icon-list"
+                                    cq:styleId="1624568049905"
+                                    cq:styleLabel="Icon List"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_4875864809712477>
             </text>
             <title jcr:primaryType="nt:unstructured">
                 <policy_641475696923109
@@ -173,7 +513,12 @@
                     allowedTypes="h1"
                     linkDisabled="true"
                     type="h1">
-                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-04-22T13:11:44.510Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
                 </policy_641475696923109>
                 <policy_641528232375303
                     jcr:description="Allows all sizes, but not H1, which is reserved for the main page title."
@@ -183,8 +528,96 @@
                     allowedTypes="[h2,h3,h4,h5,h6]"
                     linkDisabled="false"
                     type="h2">
-                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-04-22T13:11:44.510Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
                 </policy_641528232375303>
+                <policy_504187725121632
+                    cq:styleDefaultClasses="font-50 font-bold"
+                    jcr:lastModified="{Date}2024-05-09T18:52:50.190+02:00"
+                    jcr:lastModifiedBy="juan.diego.cardona@accenture.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Title Policy"
+                    sling:resourceType="wcm/core/components/policy/policy"
+                    allowedTypes="[h1,h2,h3,h4,h5,h6]"
+                    linkDisabled="false"
+                    type="h1">
+                    <jcr:content
+                        cq:isDelivered="{Boolean}false"
+                        cq:lastReplicated="{Date}2024-05-09T18:52:59.535+02:00"
+                        cq:lastReplicated_publish="{Date}2024-05-09T18:52:59.535+02:00"
+                        cq:lastReplicated_scene7="{Date}2024-05-09T18:52:59.535+02:00"
+                        cq:lastReplicatedBy="juan.diego.cardona@accenture.com"
+                        cq:lastReplicatedBy_publish="juan.diego.cardona@accenture.com"
+                        cq:lastReplicatedBy_scene7="juan.diego.cardona@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        cq:lastReplicationAction_publish="Activate"
+                        cq:lastReplicationAction_scene7="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus,cq:ReplicationStatus2]"
+                        jcr:primaryType="nt:unstructured"/>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0
+                            cq:styleGroupLabel="Title"
+                            cq:styleGroupMultiple="true"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="font-70"
+                                    cq:styleId="1620940375461"
+                                    cq:styleLabel="Font Size 70"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item1
+                                    cq:styleClasses="font-58"
+                                    cq:styleId="1620940377077"
+                                    cq:styleLabel="Font Size 58"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item2
+                                    cq:styleClasses="font-50"
+                                    cq:styleId="1620940392263"
+                                    cq:styleLabel="Font Size 50"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item3
+                                    cq:styleClasses="font-40"
+                                    cq:styleId="1620940393633"
+                                    cq:styleLabel="Font Size 40"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item4
+                                    cq:styleClasses="font-35"
+                                    cq:styleId="1620940394201"
+                                    cq:styleLabel="Font Size 35"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item5
+                                    cq:styleClasses="font-32"
+                                    cq:styleId="1715273549400"
+                                    cq:styleLabel="Font Size 32"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item6
+                                    cq:styleClasses="font-28"
+                                    cq:styleId="1715273555379"
+                                    cq:styleLabel="Font Size 28"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item7
+                                    cq:styleClasses="font-regular"
+                                    cq:styleId="1620940403704"
+                                    cq:styleLabel="Font Regular"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item8
+                                    cq:styleClasses="font-bold"
+                                    cq:styleId="1620940404914"
+                                    cq:styleLabel="Font Bold"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item9
+                                    cq:styleClasses="font-italic"
+                                    cq:styleId="1621361161842"
+                                    cq:styleLabel="Font Italic"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_504187725121632>
             </title>
             <experiencefragment jcr:primaryType="nt:unstructured">
                 <policy_header
@@ -193,7 +626,12 @@
                     jcr:primaryType="nt:unstructured"
                     jcr:title="Page Header"
                     sling:resourceType="wcm/core/components/policy/policy">
-                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-04-22T13:11:44.510Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
                 </policy_header>
                 <policy_footer
                     cq:styleDefaultElement="footer"
@@ -201,8 +639,39 @@
                     jcr:primaryType="nt:unstructured"
                     jcr:title="Page Footer"
                     sling:resourceType="wcm/core/components/policy/policy">
-                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-04-22T13:11:44.510Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
                 </policy_footer>
+                <policy_141608355614295
+                    jcr:lastModified="{Date}2021-07-20T15:48:50.835Z"
+                    jcr:lastModifiedBy="thiago.o.a.silva@accenture.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="XFPolicy"
+                    sling:resourceType="wcm/core/components/policy/policy">
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-07-20T15:50:14.816Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0
+                            cq:styleGroupLabel="XF"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="transparent-menu"
+                                    cq:styleId="1626796100283"
+                                    cq:styleLabel="Transparent Menu"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_141608355614295>
             </experiencefragment>
             <container jcr:primaryType="nt:unstructured">
                 <policy_1574694950110
@@ -211,7 +680,12 @@
                     jcr:title="Page Root"
                     sling:resourceType="wcm/core/components/policy/policy"
                     components="[group:Enel MX - Content,/apps/enel-mx/components/form/container,group:Enel MX - Structure]">
-                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-04-22T13:11:44.510Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
                     <cq:authoring jcr:primaryType="nt:unstructured">
                         <assetToComponentMapping jcr:primaryType="nt:unstructured">
                             <mapping_1575024218483
@@ -237,14 +711,25 @@
                 </policy_1574694950110>
                 <policy_1574695586800
                     jcr:description="Allows the page components and defines the component mapping (this configures what components should be automatically created when authors drop assets from the content finder to the page editor)."
-                    jcr:lastModified="{Date}2021-02-26T06:02:55.881-05:00"
-                    jcr:lastModifiedBy="admin"
+                    jcr:lastModified="{Date}2022-11-17T14:49:28.449+01:00"
+                    jcr:lastModifiedBy="juan.diego.cardona@accenture.com"
                     jcr:primaryType="nt:unstructured"
                     jcr:title="Page Content 2"
                     sling:resourceType="wcm/core/components/policy/policy"
-                    components="[group:Enel MX - Content,/apps/enel-mx/components/form/container]"
+                    components="[group:General,/libs/foundation/components/parsys/colctrl/virtual/2cols,/libs/foundation/components/parsys/colctrl,group:componentEnel,/libs/core/wcm/components/pdfviewer/v1/pdfviewer,/apps/enel-common/components/content/html-module,/apps/enel-gt/components/content/html-module,group:Enel MX - Content,group:Enel MX - Form,/apps/enel-mx/components/search,/apps/enel-mx/components/searchresult]"
                     layoutDisabled="false">
-                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <jcr:content
+                        cq:lastReplicated="{Date}2022-11-17T14:58:39.998+01:00"
+                        cq:lastReplicated_publish="{Date}2022-11-17T14:58:39.998+01:00"
+                        cq:lastReplicated_scene7="{Date}2022-11-17T14:58:39.998+01:00"
+                        cq:lastReplicatedBy="juan.diego.cardona@accenture.com"
+                        cq:lastReplicatedBy_publish="juan.diego.cardona@accenture.com"
+                        cq:lastReplicatedBy_scene7="juan.diego.cardona@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        cq:lastReplicationAction_publish="Activate"
+                        cq:lastReplicationAction_scene7="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
                     <cq:authoring jcr:primaryType="nt:unstructured">
                         <assetToComponentMapping jcr:primaryType="nt:unstructured">
                             <mapping_1575030255082
@@ -278,15 +763,28 @@
                     sling:resourceType="wcm/core/components/policy/policy"
                     components="[group:General,group:Enel Latam - Co,group:Enel Latam - Form - Co,group:Enel Latam - Private Area Components Group,group:Enel Latam - Private Area Components Group - Special Colombia,group:Enel Latam CO - Private Area Components Group,group:Enel MX - Content,group:Enel MX - Form,group:Enel MX - Structure]"
                     layoutDisabled="false">
-                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-04-22T13:11:44.510Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
                 </policy_649128221558427>
                 <policy_1575040440977
                     jcr:description="Allows the template components and defines the component mapping (this configures what components should be automatically created when authors drop assets from the content finder to the page editor)."
+                    jcr:lastModified="{Date}2021-05-25T20:54:48.610Z"
+                    jcr:lastModifiedBy="thiago.o.a.silva@accenture.com"
                     jcr:primaryType="nt:unstructured"
                     jcr:title="XF Root"
                     sling:resourceType="wcm/core/components/policy/policy"
-                    components="[group:Enel MX - Content,/apps/enel-mx/components/form/container]">
-                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    components="[group:componentEnel,group:Enel MX - Content,/apps/enel-mx/components/form/container]"
+                    layoutDisabled="false">
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-05-25T20:57:17.842Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
                     <cq:authoring jcr:primaryType="nt:unstructured">
                         <assetToComponentMapping jcr:primaryType="nt:unstructured">
                             <mapping_1575024218483
@@ -310,6 +808,157 @@
                         </assetToComponentMapping>
                     </cq:authoring>
                 </policy_1575040440977>
+                <policy_541612264976099
+                    jcr:lastModified="{Date}2021-03-29T19:40:03.402-03:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Footer Policy"
+                    sling:resourceType="wcm/core/components/policy/policy"
+                    components="/apps/enel-mx/components/accordion-footer"
+                    layoutDisabled="false">
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-04-22T13:11:44.510Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
+                </policy_541612264976099>
+                <policy_19071808608800
+                    jcr:lastModified="{Date}2021-09-22T17:38:14.433Z"
+                    jcr:lastModifiedBy="thiago.o.a.silva@accenture.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Container Policy"
+                    sling:resourceType="wcm/core/components/policy/policy"
+                    backgroundColorEnabled="true"
+                    backgroundImageEnabled="true"
+                    layoutDisabled="false">
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-09-22T17:39:36.578Z"
+                        cq:lastReplicated_publish="{Date}2021-09-22T17:39:36.578Z"
+                        cq:lastReplicated_scene7="{Date}2021-09-22T17:39:36.578Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicatedBy_publish="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicatedBy_scene7="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        cq:lastReplicationAction_publish="Activate"
+                        cq:lastReplicationAction_scene7="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0
+                            cq:styleGroupLabel="Container"
+                            cq:styleGroupMultiple="true"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="--socios_comerciales"
+                                    cq:styleId="1620073878575"
+                                    cq:styleLabel="Socios Comerciales"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item1
+                                    cq:styleClasses="--counter"
+                                    cq:styleId="1620073884402"
+                                    cq:styleLabel="Counter"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item2
+                                    cq:styleClasses="--text-image-left"
+                                    cq:styleId="1620073869741"
+                                    cq:styleLabel="Text Image Left"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item3
+                                    cq:styleClasses="--text-image-right"
+                                    cq:styleId="1620074183307"
+                                    cq:styleLabel="Text image Right"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item4
+                                    cq:styleClasses="--d-flex-between"
+                                    cq:styleId="1620154639371"
+                                    cq:styleLabel="Flex Space Between"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item5
+                                    cq:styleClasses="--d-flex-center"
+                                    cq:styleId="1621616582370"
+                                    cq:styleLabel="Flex Center"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item6
+                                    cq:styleClasses="--hide"
+                                    cq:styleId="1620219918076"
+                                    cq:styleLabel="Hide"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item7
+                                    cq:styleClasses="mg-10"
+                                    cq:styleId="1620998152494"
+                                    cq:styleLabel="Margin 10px"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item8
+                                    cq:styleClasses="mg-hor-25"
+                                    cq:styleId="1621364956985"
+                                    cq:styleLabel="Margin Horizontal 25px"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item9
+                                    cq:styleClasses="--flex-direction-column"
+                                    cq:styleId="1621616704809"
+                                    cq:styleLabel="Flex Directiono Column"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item10
+                                    cq:styleClasses="mobile-align-image-top"
+                                    cq:styleId="1622555861499"
+                                    cq:styleLabel="Mobile Image Align Top"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item11
+                                    cq:styleClasses="mobile-align-image-center"
+                                    cq:styleId="1622842433442"
+                                    cq:styleLabel="Mobile Image Align Center"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item12
+                                    cq:styleClasses="mobile-align-image-left"
+                                    cq:styleId="1622842453082"
+                                    cq:styleLabel="Mobile Image Align Left"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item13
+                                    cq:styleClasses="mobile-align-image-right"
+                                    cq:styleId="1622842467845"
+                                    cq:styleLabel="Mobile Image Align Right"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item14
+                                    cq:styleClasses="doorway-left"
+                                    cq:styleId="1624455460706"
+                                    cq:styleLabel="Doorway Left"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item15
+                                    cq:styleClasses="doorway-right"
+                                    cq:styleId="1624455470709"
+                                    cq:styleLabel="Doorway Right"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item16
+                                    cq:styleClasses="d-align-items-center"
+                                    cq:styleId="1624568118188"
+                                    cq:styleLabel="Align Items Center"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item17
+                                    cq:styleClasses="mobile-align-image-70"
+                                    cq:styleId="1624908280733"
+                                    cq:styleLabel="Mobile Align Image 70%"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item18
+                                    cq:styleClasses="contact-icons"
+                                    cq:styleId="1628633370867"
+                                    cq:styleLabel="Contactos Iconos"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item19
+                                    cq:styleClasses="desktop-align-image-center"
+                                    cq:styleId="1629308257106"
+                                    cq:styleLabel="Desktop align center"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <item20
+                                    cq:styleClasses="desktop-align-image-right"
+                                    cq:styleId="1632332285566"
+                                    cq:styleLabel="Desktop align right"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_19071808608800>
             </container>
             <teaser jcr:primaryType="nt:unstructured">
                 <policy_1575031387650
@@ -318,7 +967,12 @@
                     jcr:title="Content Teaser"
                     sling:resourceType="wcm/core/components/policy/policy"
                     titleType="h3">
-                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-04-22T13:11:44.510Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
                 </policy_1575031387650>
             </teaser>
             <download jcr:primaryType="nt:unstructured">
@@ -332,7 +986,12 @@
                     displayFormat="true"
                     displaySize="true"
                     titleType="h3">
-                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-04-22T13:11:44.510Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
                 </policy_1575032193319>
             </download>
             <page jcr:primaryType="nt:unstructured">
@@ -343,9 +1002,121 @@
                     sling:resourceType="wcm/core/components/policy/policy"
                     clientlibs="[enel.dependencies,enel.site]"
                     clientlibsJsHead="enel.dependencies">
-                    <jcr:content jcr:primaryType="nt:unstructured"/>
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-04-22T13:11:44.510Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
                 </policy>
             </page>
+            <submenu jcr:primaryType="nt:unstructured">
+                <policy_1621003976027
+                    jcr:lastModified="{Date}2021-05-14T14:53:23.755Z"
+                    jcr:lastModifiedBy="maria.f.garces.cala@accenture.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Submenu Policy"
+                    sling:resourceType="wcm/core/components/policy/policy">
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-05-18T15:59:23.491Z"
+                        cq:lastReplicatedBy="maria.f.garces.cala@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0 jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="--transparent-menu"
+                                    cq:styleId="1621003980441"
+                                    cq:styleLabel="Transparent menu"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_1621003976027>
+            </submenu>
+            <carousel-component jcr:primaryType="nt:unstructured">
+                <policy_1622126112955
+                    jcr:lastModified="{Date}2021-05-27T14:35:32.712Z"
+                    jcr:lastModifiedBy="thiago.o.a.silva@accenture.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Carousel Policy"
+                    sling:resourceType="wcm/core/components/policy/policy">
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-05-27T14:36:32.344Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0 jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="page-carousel"
+                                    cq:styleId="1622126117306"
+                                    cq:styleLabel="Page Carousel"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_1622126112955>
+            </carousel-component>
+            <focus-module jcr:primaryType="nt:unstructured">
+                <policy_1625058656299
+                    jcr:lastModified="{Date}2021-06-30T13:11:35.765Z"
+                    jcr:lastModifiedBy="maria.f.garces.cala@accenture.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Focus Module Policy"
+                    sling:resourceType="wcm/core/components/policy/policy">
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-06-30T13:17:51.315Z"
+                        cq:lastReplicatedBy="maria.f.garces.cala@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0 jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="-bold-description"
+                                    cq:styleId="1625058674539"
+                                    cq:styleLabel="Bold Description"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_1625058656299>
+            </focus-module>
+            <categorymenu jcr:primaryType="nt:unstructured">
+                <policy_1626793816051
+                    jcr:lastModified="{Date}2021-07-20T15:35:45.274Z"
+                    jcr:lastModifiedBy="thiago.o.a.silva@accenture.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="CategoryMenuPolicy"
+                    sling:resourceType="wcm/core/components/policy/policy">
+                    <jcr:content
+                        cq:lastReplicated="{Date}2021-07-20T15:50:14.816Z"
+                        cq:lastReplicatedBy="thiago.o.a.silva@accenture.com"
+                        cq:lastReplicationAction="Activate"
+                        jcr:mixinTypes="[cq:ReplicationStatus]"
+                        jcr:primaryType="nt:unstructured"/>
+                    <cq:styleGroups jcr:primaryType="nt:unstructured">
+                        <item0
+                            cq:styleGroupLabel="Category Menu"
+                            jcr:primaryType="nt:unstructured">
+                            <cq:styles jcr:primaryType="nt:unstructured">
+                                <item0
+                                    cq:styleClasses="transparent-menu"
+                                    cq:styleId="1626793821455"
+                                    cq:styleLabel="Transparent Menu"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </cq:styles>
+                        </item0>
+                    </cq:styleGroups>
+                </policy_1626793816051>
+            </categorymenu>
         </components>
-    </enel>
+    </enel-mx>
+    <rep:policy/>
 </jcr:root>

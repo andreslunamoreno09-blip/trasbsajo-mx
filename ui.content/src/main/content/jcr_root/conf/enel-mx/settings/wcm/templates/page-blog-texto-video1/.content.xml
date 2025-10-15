@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0"
+    jcr:primaryType="cq:Template">
+    <jcr:content
+        cq:lastModified="{Date}2023-03-14T17:39:38.050+01:00"
+        cq:lastModifiedBy="juan.diego.cardona@accenture.com"
+        cq:lastReplicated="{Date}2023-03-14T17:39:59.178+01:00"
+        cq:lastReplicated_publish="{Date}2023-03-14T17:39:59.178+01:00"
+        cq:lastReplicated_scene7="{Date}2023-03-14T17:39:59.178+01:00"
+        cq:lastReplicatedBy="juan.diego.cardona@accenture.com"
+        cq:lastReplicatedBy_publish="juan.diego.cardona@accenture.com"
+        cq:lastReplicatedBy_scene7="juan.diego.cardona@accenture.com"
+        cq:lastReplicationAction="Activate"
+        cq:lastReplicationAction_publish="Activate"
+        cq:lastReplicationAction_scene7="Activate"
+        cq:templateType="/conf/enel-mx/settings/wcm/template-types/page"
+        jcr:description="Blog Page contenido texto y video"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Blog texto y video EN"
+        status="enabled"/>
+</jcr:root>
