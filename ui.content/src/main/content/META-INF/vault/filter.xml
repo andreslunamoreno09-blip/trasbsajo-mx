@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <workspaceFilter version="1.0">
-    <filter root="/conf/enel-mx" mode="replace"/>
+    <filter root="/conf/enel-mx" mode="merge"/>
     <filter root="/content/enel-mx" mode="merge"/>
     <filter root="/content/dam/enel-mx" mode="merge"/>
     <filter root="/content/experience-fragments/enel-mx" mode="merge"/>
