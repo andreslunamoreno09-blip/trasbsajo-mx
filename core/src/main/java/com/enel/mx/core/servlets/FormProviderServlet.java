@@ -110,7 +110,7 @@ public class FormProviderServlet extends SlingAllMethodsServlet {
 
     private void sendDownloadDocumentsMail(SlingHttpServletRequest request, HtmlEmail mail, Node nodo, Double score) throws Exception {
         mail.addTo(getMailToAddresses(nodo));
-        mail.setFrom(getPropertyValue(nodo, "from", "robot.reemxwebs001@enel.com"));
+        mail.setFrom(getPropertyValue(nodo, "from", "AEM.Portal@enel.com"));
         mail.setSubject(getPropertyValue(nodo, "subject", "Enel"));
         mail.setMsg(createDownloadDocumentsEmailText(request, score));
         mailService.send(mail);
@@ -118,7 +118,7 @@ public class FormProviderServlet extends SlingAllMethodsServlet {
 
     private void sendBecomeProviderMail(SlingHttpServletRequest request, HtmlEmail mail, Node nodo, Double score) throws Exception {
         mail.addTo(getMailToAddresses(nodo));
-        mail.setFrom(getPropertyValue(nodo, "from", "robot.reemxwebs001@enel.com"));
+        mail.setFrom(getPropertyValue(nodo, "from", "AEM.Portal@enel.com"));
         mail.setSubject(getPropertyValue(nodo, "subject", "Enel"));
         mail.setMsg(createBecomeProviderEmailText(request, score));
 

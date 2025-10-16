@@ -91,7 +91,7 @@ public class FormVideoServlet extends SlingAllMethodsServlet {
                     }
                 }
 
-                mail.setFrom(nodo.hasProperty("from") ? nodo.getProperty("from").getValue().getString() : "robot.reemxwebs001@enel.com");
+                mail.setFrom(nodo.hasProperty("from") ? nodo.getProperty("from").getValue().getString() : "AEM.Portal@enel.com");
                 mail.setMsg(createEmailTextForEvents(request, validCaptcha.getScore()));
                 mail.setSubject(nodo.hasProperty("mailto") ? nodo.getProperty("subject").getValue().getString() : "Enel MX");
 
