@@ -51,8 +51,8 @@
                 speed: 300,
                 slidesToShow: 4,
                 slidesToScroll: 1,
-                prevArrow:"<img class='a-left control-c prev slick-prev' src='/content/dam/enel-mx/conoce-enel-mx/arrow-left.png'>",
-                nextArrow:"<img class='a-right control-c next slick-next' src='/content/dam/enel-mx/conoce-enel-mx/arrow-right.png'>",
+                prevArrow:"<img class='a-left control-c prev slick-prev' src='/content/dam/enel-mx/conoce-enel/arrow-left.png'>",
+                nextArrow:"<img class='a-right control-c next slick-next' src='/content/dam/enel-mx/conoce-enel/arrow-right.png'>",
                 responsive: [
                     {
                         breakpoint: 768,
