@@ -1,0 +1,67 @@
+<sly data-sly-use.clientLib="/libs/granite/sightly/templates/clientlib.html"
+     data-sly-call="${clientLib.all @ categories='basic-auth-custom-mx'}"></sly>
+
+<div class="component-authoring" data-sly-test="${wcmmode.edit}">
+    Login
+</div>
+
+<div class="container">
+    <div class="col-12 col-md-10 col-lg-8 offset-md-1 offset-lg-2 gutter-bottom-xl">
+        <form class="basicauthform">
+            <div class="form-container justify-content-between">
+                <!--/* USERNAME INPUT TEXT */-->
+                <input-text inline-template>
+                    <div class="InputText"
+                         aem-id="input_username"
+                         data-anchor-id="#"
+                         aem-comp="input-text">
+
+                        <div class="text-group">
+                            <div class="input--text">
+                                <label class="label label-text" for="input_username">
+                                    ${properties.inputLabelUsername || 'Username *'}
+                                </label>
+                                <div class="field-wrapper">
+                                    <input id="input_username" class="form-control form-control--text" type="text" name="j_username"
+                                           placeholder="${properties.textPlaceHolderUsername || 'username'}" required/>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </input-text>
+
+                <!--/* PASSWORD INPUT TEXT */-->
+                <input-text inline-template>
+                    <div class="InputText"
+                         aem-id="input_password"
+                         data-anchor-id="#"
+                         aem-comp="input-text">
+
+                        <div class="text-group">
+                            <div class="input--password">
+                                <label class="label label-text" for="input_password">
+                                    ${properties.inputLabelPassword || 'Password *'}
+                                </label>
+                                <div class="field-wrapper">
+                                    <input id="input_password" class="form-control form-control--password" type="password" name="j_password"
+                                           placeholder="${properties.textPlaceHolderPassword || 'password'}" required/>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </input-text>
+
+                <input type="hidden" name="charset" value="UTF-8" />
+                <input type="hidden" name="j_validate" value="false" />
+                <!--/* Optional: Redirect after login */-->
+                <input type="hidden" name="resource" data-sly-attribute.value="${properties.redirectPagePath || properties.redirect}"/>
+
+                <div class="submit">
+                    <button type="submit" class="cta cta-button">
+                        <span>${properties.labelButton || 'Login'}</span>
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
