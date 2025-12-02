@@ -4,8 +4,7 @@
           jcr:primaryType="nt:unstructured"
           jcr:title="Basic Authentication"
           jcr:description="Basic Authentication Dialog"
-          sling:resourceType="cq/gui/components/authoring/dialog"
-          extraClientlibs="[enel-common.widgets]">
+          sling:resourceType="cq/gui/components/authoring/dialog">
     <content
             jcr:primaryType="nt:unstructured"
             sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
@@ -32,6 +31,11 @@
                                     jcr:primaryType="nt:unstructured"
                                     sling:resourceType="granite/ui/components/foundation/container">
                                 <items jcr:primaryType="nt:unstructured">
+                                    <logoPath
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/foundation/form/pathbrowser"
+                                            fieldLabel="Logo Path"
+                                            name="./logoPath"/>
                                     <inputLabelUsername
                                             jcr:primaryType="nt:unstructured"
                                             sling:resourceType="granite/ui/components/foundation/form/textfield"
@@ -52,11 +56,7 @@
                                             sling:resourceType="granite/ui/components/foundation/form/textfield"
                                             fieldLabel="Placeholder password"
                                             name="./textPlaceHolderPassword"/>
-                                    <errorMessage
-                                            jcr:primaryType="nt:unstructured"
-                                            sling:resourceType="granite/ui/components/foundation/form/textfield"
-                                            fieldLabel="Error message"
-                                            name="./errorMessage"/>
+
                                     <labelButton
                                             jcr:primaryType="nt:unstructured"
                                             sling:resourceType="granite/ui/components/foundation/form/textfield"
@@ -64,12 +64,9 @@
                                             name="./labelButton"/>
                                     <redirectPage
                                             jcr:primaryType="nt:unstructured"
-                                            sling:resourceType="enel-common/widgets/pathbrowser"
-                                            currentPath="${empty param.item ? requestPathInfo.suffix : param.item }"
+                                            sling:resourceType="granite/ui/components/foundation/form/pathbrowser"
                                             fieldLabel="Redirect page"
-                                            name="./redirectPagePath"
-                                            required="{Boolean}true"
-                                            rootPath="/content/{currentSite}"/>
+                                            name="./redirectPagePath"/>
                                 </items>
                             </column>
                         </items>
