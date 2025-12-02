@@ -133,6 +133,15 @@
      * @returns {string|null} - The redirect URL or null
      */
     function getRedirectUrl(xhr) {
+
+        let form = document.querySelector('form.basicauthform');
+        if (form) {
+            let resourceInput = form.querySelector('input[name="resource"]');
+            if (resourceInput && resourceInput.value.trim()) {
+                return resourceInput.value.trim();
+            }
+        }
+
         let qsparams = new URLSearchParams(window.location.search);
         const resourceParam = qsparams.get('resource');
         if(resourceParam){

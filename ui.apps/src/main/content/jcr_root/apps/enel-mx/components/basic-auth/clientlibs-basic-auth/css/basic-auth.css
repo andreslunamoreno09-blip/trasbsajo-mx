@@ -297,3 +297,13 @@
         transform: none;
     }
 }
+
+
+.flex-logo{
+    display: flex;
+}
+
+.flex-logo img{
+    margin:0 auto;
+    min-height:100px;
+}

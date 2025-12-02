@@ -6,6 +6,9 @@
 </div>
 
 <div class="container">
+    <div class="col-12 text-center mb-4 flex-logo">
+        <img src="${properties.logoPath || '/content/dam/enel-mx/resources-icon/logo.png'}" alt="Logo" class="img-fluid">
+    </div>
     <div class="col-12 col-md-10 col-lg-8 offset-md-1 offset-lg-2 gutter-bottom-xl">
         <form class="basicauthform">
             <div class="form-container justify-content-between">
@@ -54,7 +57,7 @@
                 <input type="hidden" name="charset" value="UTF-8" />
                 <input type="hidden" name="j_validate" value="false" />
                 <!--/* Optional: Redirect after login */-->
-                <input type="hidden" name="resource" data-sly-attribute.value="${properties.redirectPagePath || properties.redirect}"/>
+                <input type="hidden" name="resource" data-sly-attribute.value="${properties.redirectPagePath}"/>
 
                 <div class="submit">
                     <button type="submit" class="cta cta-button">
