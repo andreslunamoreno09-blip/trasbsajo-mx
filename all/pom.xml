@@ -191,17 +191,14 @@
         <dependency>
             <groupId>com.adobe.acs</groupId>
             <artifactId>acs-aem-commons-ui.content</artifactId>
-            <version>5.0.14</version>
+            <version>6.11.0</version>
             <type>zip</type>
-            <classifier>min</classifier>
         </dependency>
-
         <dependency>
             <groupId>com.adobe.acs</groupId>
             <artifactId>acs-aem-commons-ui.apps</artifactId>
-            <version>5.0.14</version>
+            <version>6.11.0</version>
             <type>zip</type>
-            <classifier>min</classifier>
         </dependency>
     </dependencies>
 </project>
