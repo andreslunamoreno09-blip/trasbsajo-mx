@@ -1,0 +1,36 @@
+<section data-sly-use.model="com.enel.mx.core.models.DarksiteContentModel"
+         data-sly-test="${!model.empty || model.title || wcmmode.edit}"
+         class="cmp-darksite-content"
+         data-cmp-is="darksite-content"
+         data-initial="${model.initialItems}"
+         data-step="${model.itemsPerPage}"
+         data-edit="${wcmmode.edit ? 'true' : 'false'}">
+
+    <div class="cmp-label-name" data-sly-test="${wcmmode.edit}">
+        <p>DarkSite Content Component ${model.empty ? '(no press releases found: check Base path)' : ''}</p>
+    </div>
+
+    <div class="cmp-darksite-content__header" data-sly-test="${model.title}">
+        <p class="cmp-darksite-content__date" data-sly-test="${model.dateText}">${model.dateText}</p>
+        <h2 class="cmp-darksite-content__title" data-sly-element="${model.titleHeading}">${model.title}</h2>
+        <p class="cmp-darksite-content__copy" data-sly-test="${model.copy}">${model.copy}</p>
+    </div>
+
+    <ol class="cmp-darksite-content__list" data-sly-test="${!model.empty}">
+        <li class="cmp-darksite-content__item" data-sly-repeat="${model.items}">
+            <p class="cmp-darksite-content__date" data-sly-test="${item.date}">${item.date}</p>
+            <h3 class="cmp-darksite-content__item-title">${item.title}</h3>
+            <p class="cmp-darksite-content__copy" data-sly-test="${item.description}">${item.description}</p>
+            <a class="cmp-darksite-content__link"
+               href="${item.url}"
+               aria-label="${model.ctaLabel}: ${item.title}">${model.ctaLabel}</a>
+        </li>
+    </ol>
+
+    <button class="cmp-darksite-content__more"
+            data-sly-test="${model.showLoadMore}"
+            type="button"
+            hidden
+            aria-label="${model.loadMoreAriaLabel}">${model.loadMoreLabel}</button>
+
+</section>
