@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+          xmlns:cq="http://www.day.com/jcr/cq/1.0"
+          xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="nt:unstructured"
+    jcr:title="DarkSite Content"
+    sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+        jcr:primaryType="nt:unstructured"
+        sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="granite/ui/components/coral/foundation/tabs"
+                maximized="{Boolean}true">
+                <items jcr:primaryType="nt:unstructured">
+                    <configuration
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Configuration"
+                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                        <items jcr:primaryType="nt:unstructured">
+                            <basePath
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                                fieldLabel="Base path"
+                                fieldDescription="Main node of the press releases. Pages without child pages are listed, newest first."
+                                required="{Boolean}true"
+                                rootPath="/content"
+                                name="./basePath"/>
+                            <initialItems
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                fieldLabel="Initial items"
+                                fieldDescription="Default: 6"
+                                min="1"
+                                name="./initialItems"/>
+                            <itemsPerPage
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                fieldLabel="Items per page"
+                                fieldDescription="Items added on each click. Default: 6"
+                                min="1"
+                                name="./itemsPerPage"/>
+                            <maxItems
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                fieldLabel="Maximum press releases"
+                                fieldDescription="Default: 50. Limit: 200."
+                                min="1"
+                                max="200"
+                                name="./maxItems"/>
+                            <ctaLabel
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                fieldLabel="CTA label"
+                                name="./ctaLabel"/>
+                            <loadMoreLabel
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                fieldLabel="Load more label"
+                                name="./loadMoreLabel"/>
+                            <loadMoreAriaLabel
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                fieldLabel="Load more aria-label"
+                                name="./loadMoreAriaLabel"/>
+                        </items>
+                    </configuration>
+                    <header
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Header"
+                        sling:resourceType="granite/ui/components/coral/foundation/container">
+                        <items jcr:primaryType="nt:unstructured">
+                            <titleHeading
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                fieldLabel="Title Heading"
+                                name="./titleHeading">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <default jcr:primaryType="nt:unstructured" text="Default" value=""/>
+                                    <h2 jcr:primaryType="nt:unstructured" text="H2" value="h2"/>
+                                    <h3 jcr:primaryType="nt:unstructured" text="H3" value="h3"/>
+                                    <h4 jcr:primaryType="nt:unstructured" text="H4" value="h4"/>
+                                    <h5 jcr:primaryType="nt:unstructured" text="H5" value="h5"/>
+                                    <h6 jcr:primaryType="nt:unstructured" text="H6" value="h6"/>
+                                </items>
+                            </titleHeading>
+                            <title
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                fieldLabel="Title"
+                                fieldDescription="When empty, the newest press release is used."
+                                name="./title"/>
+                            <dateText
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                fieldLabel="Date"
+                                fieldDescription="When empty, the newest press release is used."
+                                name="./dateText"/>
+                            <copy
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/textarea"
+                                fieldLabel="Copy"
+                                fieldDescription="When empty, the newest press release is used."
+                                name="./copy"/>
+                        </items>
+                    </header>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>
