@@ -1,62 +1,100 @@
-<section class="cmp-darksite"
-         data-sly-use.model="com.enel.mx.core.models.DarksiteModel"
+<section data-sly-use.model="com.enel.mx.core.models.DarksiteModel"
          data-sly-test="${model.visible || wcmmode.edit}"
+         id="${model.anchorId}"
+         class="cmp-darksite cmp-darksite--${model.modalSize} cmp-darksite--pt-${model.paddingTop} cmp-darksite--pb-${model.paddingBottom} ${wcmmode.edit ? 'cmp-darksite--edit' : ''}"
+         aria-label="${model.mainAriaLabel}"
          data-cmp-is="darksite"
          data-size="${model.modalSize}"
-         data-auto-open="${model.autoOpen && !wcmmode.edit}"
+         data-auto-open="${model.autoOpen ? 'true' : 'false'}"
          data-storage-key="${model.storageKey}">
 
     <div class="cmp-label-name" data-sly-test="${wcmmode.edit}">
-        <p>DarkSite Component &mdash; ${model.modalSize}</p>
+        <p>DarkSite Component &mdash; ${model.modalSize} ${model.visible ? '' : '(deactivated)'}</p>
     </div>
 
     <button class="cmp-darksite__trigger"
             type="button"
-            aria-haspopup="dialog"
-            aria-controls="cmp-darksite-dialog-${resource.name}"
+            aria-expanded="false"
+            aria-controls="${model.uniqueId}-dialog"
             aria-label="${model.triggerAriaLabel}">
-        <img data-sly-test="${model.iconPath}" src="${model.iconPath}" alt="${model.iconAlt}"/>
+        <img data-sly-test="${model.iconPath}" src="${model.iconPath}" alt=""/>
+        <svg data-sly-test="${!model.iconPath}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 3a6 6 0 0 0-6 6v5l-2 3h16l-2-3V9a6 6 0 0 0-6-6zM10 20a2 2 0 0 0 4 0"/>
+        </svg>
     </button>
 
-    <dialog id="cmp-darksite-dialog-${resource.name}" class="cmp-darksite__dialog">
-        <form method="dialog" class="cmp-darksite__form">
+    <dialog id="${model.uniqueId}-dialog"
+            class="cmp-darksite__dialog"
+            data-sly-attribute.open="${wcmmode.edit}"
+            aria-labelledby="${model.uniqueId}-title">
+        <div class="cmp-darksite__inner">
 
             <button class="cmp-darksite__close"
-                    value="close"
+                    type="button"
                     aria-label="${model.closeAriaLabel}">&times;</button>
 
-            <div class="cmp-darksite__header">
-                <img data-sly-test="${model.logoPath}"
+            <div class="cmp-darksite__main">
+                <img data-sly-test="${model.big && model.logoPath}"
                      class="cmp-darksite__logo"
                      src="${model.logoPath}"
                      alt="${model.logoAlt}"/>
 
+                <sly data-sly-test="${!model.big}">
+                    <img data-sly-test="${model.iconPath}"
+                         class="cmp-darksite__icon"
+                         src="${model.iconPath}"
+                         alt="${model.iconAlt}"/>
+                    <svg data-sly-test="${!model.iconPath}" class="cmp-darksite__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M12 3a6 6 0 0 0-6 6v5l-2 3h16l-2-3V9a6 6 0 0 0-6-6zM10 20a2 2 0 0 0 4 0"/>
+                    </svg>
+                </sly>
+
                 <p class="cmp-darksite__date" data-sly-test="${model.dateText}">${model.dateText}</p>
 
-                <h2 class="cmp-darksite__title">${model.title}</h2>
+                <h2 id="${model.uniqueId}-title"
+                    class="cmp-darksite__title"
+                    data-sly-element="${model.titleHeading}">${model.title}</h2>
 
-                <p class="cmp-darksite__description">${model.description @ context='html'}</p>
+                <div class="cmp-darksite__description" data-sly-test="${model.description}">${model.description @ context='html'}</div>
+
+                <div class="cmp-darksite__actions" data-sly-test="${model.linkUrl || model.showCta}">
+                    <a class="cmp-darksite__cta"
+                       data-sly-test="${model.showCta}"
+                       href="${model.ctaUrl}"
+                       target="${model.ctaNewWindow ? '_blank' : ''}"
+                       rel="${model.ctaNewWindow ? 'noopener noreferrer' : ''}"
+                       aria-label="${model.ctaAriaLabel}">${model.ctaLabel}</a>
+                    <a class="cmp-darksite__link"
+                       data-sly-test="${model.linkUrl}"
+                       href="${model.linkUrl}"
+                       target="${model.linkNewWindow ? '_blank' : ''}"
+                       rel="${model.linkNewWindow ? 'noopener noreferrer' : ''}"
+                       aria-label="${model.linkAriaLabel}">${model.linkLabel}</a>
+                </div>
             </div>
 
-            <ul class="cmp-darksite__items" data-sly-test="${model.itemList}">
+            <ul class="cmp-darksite__items" data-sly-test="${model.itemList.size > 0}">
                 <li class="cmp-darksite__item" data-sly-repeat="${model.itemList}">
-                    <img data-sly-test="${item.icon}" src="${item.icon}" alt="${item.iconAlt}"/>
-                    <p class="cmp-darksite__item-title">${item.title}</p>
+                    <img data-sly-test="${item.icon}" class="cmp-darksite__item-icon" src="${item.icon}" alt="${item.iconAlt}"/>
+                    <h3 class="cmp-darksite__item-title"
+                        data-sly-test="${item.title}"
+                        data-sly-element="${item.titleHeading}">${item.title}</h3>
                     <p class="cmp-darksite__item-subtitle" data-sly-test="${item.subtitle}">${item.subtitle}</p>
-                    <a data-sly-test="${item.linkUrl}"
+                    <!--/* tel: may be filtered by the uri context; the model only emits digits for phones */-->
+                    <a class="cmp-darksite__item-link"
+                       data-sly-test="${item.phone && item.linkUrl}"
+                       href="${item.linkUrl @ context='attribute'}"
+                       aria-label="${item.linkAriaLabel}">${item.linkLabel}</a>
+                    <a class="cmp-darksite__item-link"
+                       data-sly-test="${!item.phone && item.linkUrl}"
                        href="${item.linkUrl}"
+                       target="${item.linkNewWindow ? '_blank' : ''}"
+                       rel="${item.linkNewWindow ? 'noopener noreferrer' : ''}"
                        aria-label="${item.linkAriaLabel}">${item.linkLabel}</a>
                 </li>
             </ul>
 
-            <div class="cmp-darksite__footer">
-                <a class="cmp-darksite__cta"
-                   data-sly-test="${model.linkUrl}"
-                   href="${model.linkUrl}"
-                   aria-label="${model.linkAriaLabel}">${model.linkLabel}</a>
-            </div>
-
-        </form>
+        </div>
     </dialog>
 
 </section>

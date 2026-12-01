@@ -1,19 +1,23 @@
 package com.enel.mx.core.models;
 
+import org.apache.commons.lang3.StringUtils;
 import org.apache.sling.api.resource.Resource;
 import org.apache.sling.models.annotations.DefaultInjectionStrategy;
 import org.apache.sling.models.annotations.Model;
 import org.apache.sling.models.annotations.injectorspecific.Self;
-import org.apache.commons.lang3.StringUtils;
 
 import javax.inject.Inject;
 import java.util.Collections;
 import java.util.List;
+import java.util.Locale;
 
 @Model(adaptables = Resource.class, defaultInjectionStrategy = DefaultInjectionStrategy.OPTIONAL)
 public class DarksiteModel {
 
-    private static final String DEFAULT_SIZE = "small";
+    private static final String SIZE_SMALL = "small";
+    private static final String SIZE_MEDIUM = "medium";
+    private static final String SIZE_BIG = "big";
+    private static final String DEFAULT_KEY = "darksite";
 
     @Self
     private Resource resource;
@@ -28,7 +32,22 @@ public class DarksiteModel {
     private String modalSize;
 
     @Inject
+    private String titleHeading;
+
+    @Inject
+    private String paddingTop;
+
+    @Inject
+    private String paddingBottom;
+
+    @Inject
     private String eventId;
+
+    @Inject
+    private String anchorId;
+
+    @Inject
+    private String mainAriaLabel;
 
     @Inject
     private String dateText;
@@ -47,6 +66,21 @@ public class DarksiteModel {
 
     @Inject
     private String linkAriaLabel;
+
+    @Inject
+    private boolean linkNewWindow;
+
+    @Inject
+    private String ctaUrl;
+
+    @Inject
+    private String ctaLabel;
+
+    @Inject
+    private String ctaAriaLabel;
+
+    @Inject
+    private boolean ctaNewWindow;
 
     @Inject
     private String iconPath;
@@ -78,12 +112,47 @@ public class DarksiteModel {
     }
 
     public String getModalSize() {
-        return StringUtils.defaultIfBlank(modalSize, DEFAULT_SIZE);
+        String size = StringUtils.trimToEmpty(modalSize).toLowerCase(Locale.ROOT);
+        if (SIZE_MEDIUM.equals(size) || SIZE_BIG.equals(size)) {
+            return size;
+        }
+        return SIZE_SMALL;
+    }
+
+    public boolean isBig() {
+        return SIZE_BIG.equals(getModalSize());
+    }
+
+    public String getTitleHeading() {
+        return DarksiteLinks.toHeading(titleHeading, "h2");
+    }
+
+    public String getPaddingTop() {
+        return DarksiteLinks.toPadding(paddingTop);
+    }
+
+    public String getPaddingBottom() {
+        return DarksiteLinks.toPadding(paddingBottom);
     }
 
     public String getStorageKey() {
-        String base = StringUtils.defaultIfBlank(eventId, "darksite");
-        return base.replaceAll("[^a-zA-Z0-9_-]", "-").toLowerCase();
+        String base = StringUtils.defaultIfBlank(eventId, DEFAULT_KEY);
+        return base.replaceAll("[^a-zA-Z0-9_-]", "-").toLowerCase(Locale.ROOT);
+    }
+
+    /**
+     * Unique id prefix: several components may share the same node name in different containers.
+     */
+    public String getUniqueId() {
+        return "cmp-darksite-" + Integer.toHexString(resource.getPath().hashCode());
+    }
+
+    public String getAnchorId() {
+        return StringUtils.trimToNull(StringUtils.removeStart(StringUtils.trimToEmpty(anchorId), "#"));
+    }
+
+    public String getMainAriaLabel() {
+        return mainAriaLabel;
     }
 
     public String getDateText() {
@@ -99,15 +168,42 @@ public class DarksiteModel {
     }
 
     public String getLinkUrl() {
-        return linkUrl;
+        return DarksiteLinks.toHref(linkUrl);
     }
 
     public String getLinkLabel() {
-        return linkLabel;
+        return StringUtils.defaultIfBlank(linkLabel, "Leer más");
     }
 
     public String getLinkAriaLabel() {
-        return StringUtils.defaultIfBlank(linkAriaLabel, linkLabel);
+        return linkAriaLabel;
+    }
+
+    public boolean isLinkNewWindow() {
+        return linkNewWindow;
+    }
+
+    public String getCtaUrl() {
+        return DarksiteLinks.toHref(ctaUrl);
+    }
+
+    public String getCtaLabel() {
+        return ctaLabel;
+    }
+
+    public String getCtaAriaLabel() {
+        return ctaAriaLabel;
+    }
+
+    public boolean isCtaNewWindow() {
+        return ctaNewWindow;
+    }
+
+    /**
+     * The call to action is only part of the Big (Homepage Takeover) layout.
+     */
+    public boolean isShowCta() {
+        return isBig() && StringUtils.isNotBlank(ctaUrl) && StringUtils.isNotBlank(ctaLabel);
     }
 
     public String getIconPath() {
@@ -115,7 +211,7 @@ public class DarksiteModel {
     }
 
     public String getIconAlt() {
-        return iconAlt;
+        return StringUtils.defaultString(iconAlt);
     }
 
     public String getLogoPath() {
@@ -123,7 +219,7 @@ public class DarksiteModel {
     }
 
     public String getLogoAlt() {
-        return logoAlt;
+        return StringUtils.defaultString(logoAlt);
     }
 
     public String getTriggerAriaLabel() {
@@ -134,7 +230,13 @@ public class DarksiteModel {
         return StringUtils.defaultIfBlank(closeAriaLabel, "Cerrar aviso de contingencia");
     }
 
+    /**
+     * Contact items belong to the Medium and Big layouts only.
+     */
     public List<DarksiteItemDetails> getItemList() {
-        return itemList == null ? Collections.emptyList() : itemList;
+        if (itemList == null || SIZE_SMALL.equals(getModalSize())) {
+            return Collections.emptyList();
+        }
+        return Collections.unmodifiableList(itemList);
     }
 }
